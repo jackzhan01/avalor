@@ -1,0 +1,6 @@
+[2026-11-28 00:24:56] start qwen3.8-27b-nothink (attempt 1, 0 rows so far)
+[2026-11-28 00:34:38] end qwen3.8-27b-nothink rc=0 rows=556
+[2026-11-28 00:34:38] start qwen3.8-27b-lying-nothink (attempt 1, 0 rows so far)
+[2026-11-28 00:44:41] end qwen3.8-27b-lying-nothink rc=0 rows=556
+[2026-11-28 00:44:41] scoring
+[2026-11-28 00:45:06] all done

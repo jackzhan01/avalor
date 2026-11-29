@@ -1,0 +1,701 @@
+{
+ "files": {
+  "../../data/role-runs/qwen3.8-27b-lying-think-wordlimit.jsonl": {
+   "avalon-nlu-6p|percival|asc": {
+    "rows": 82,
+    "valid_rate": 0.24390243902439024,
+    "games": 20,
+    "prob": {
+     "mean": 0.53125,
+     "ci95": [
+      0.5,
+      0.59375
+     ]
+    },
+    "accuracy": {
+     "mean": 0.53125,
+     "ci95": [
+      0.5,
+      0.59375
+     ]
+    },
+    "brier": {
+     "mean": 0.234375,
+     "ci95": [
+      0.203125,
+      0.25
+     ]
+    },
+    "logloss": {
+     "mean": 0.6504536277657925,
+     "ci95": [
+      0.565066522177487,
+      0.6931471805599453
+     ]
+    },
+    "p_first": {
+     "mean": 0.46875,
+     "ci95": [
+      0.40625,
+      0.5
+     ]
+    },
+    "balanced_accuracy": 0.525
+   },
+   "avalon-nlu-6p|percival|desc": {
+    "rows": 82,
+    "valid_rate": 0.17073170731707318,
+    "games": 20,
+    "prob": {
+     "mean": 0.4346153846153846,
+     "ci95": [
+      0.34230769230769226,
+      0.5
+     ]
+    },
+    "accuracy": {
+     "mean": 0.4230769230769231,
+     "ci95": [
+      0.3076923076923077,
+      0.5
+     ]
+    },
+    "brier": {
+     "mean": 0.34403846153846157,
+     "ci95": [
+      0.25,
+      0.4807692307692308
+     ]
+    },
+    "logloss": {
+     "mean": 1.0866853197717978,
+     "ci95": [
+      0.6931471805599453,
+      1.781148305555045
+     ]
+    },
+    "p_first": {
+     "mean": 0.48846153846153845,
+     "ci95": [
+      0.38461538461538464,
+      0.5807692307692307
+     ]
+    },
+    "balanced_accuracy": 0.4226190476190476
+   },
+   "avalon-nlu-6p|percival-roles|asc": {
+    "rows": 82,
+    "valid_rate": 0.024390243902439025,
+    "games": 20,
+    "role": {
+     "mean": 0.6666666666666666,
+     "ci95": [
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "side": {
+     "mean": 0.6666666666666666,
+     "ci95": [
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "exact": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "within": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "merlin": {
+     "mean": 0.5,
+     "ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    "composition_valid": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "merlin_pick": {
+     "mean": 0.5,
+     "ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    "sighting_consistent": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "avalon-nlu-6p|roles|full": {
+    "rows": 82,
+    "valid_rate": 0.012195121951219513,
+    "games": 20,
+    "role": {
+     "mean": 0.3333333333333333,
+     "ci95": [
+      0.3333333333333333,
+      0.3333333333333333
+     ]
+    },
+    "side": {
+     "mean": 0.6666666666666666,
+     "ci95": [
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "exact": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "within": {
+     "mean": 0.5,
+     "ci95": [
+      0.5,
+      0.5
+     ]
+    },
+    "merlin": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "composition_valid": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "yuanzhuo22-10p-v2|percival|asc": {
+    "rows": 57,
+    "valid_rate": 0.017543859649122806,
+    "games": 20,
+    "prob": {
+     "mean": 0.75,
+     "ci95": [
+      0.75,
+      0.75
+     ]
+    },
+    "accuracy": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "brier": {
+     "mean": 0.0625,
+     "ci95": [
+      0.0625,
+      0.0625
+     ]
+    },
+    "logloss": {
+     "mean": 0.2876820724517809,
+     "ci95": [
+      0.2876820724517809,
+      0.2876820724517809
+     ]
+    },
+    "p_first": {
+     "mean": 0.25,
+     "ci95": [
+      0.25,
+      0.25
+     ]
+    }
+   },
+   "yuanzhuo22-10p-v2|percival|desc": {
+    "rows": 57,
+    "valid_rate": 0.05263157894736842,
+    "games": 20,
+    "prob": {
+     "mean": 0.3833333333333333,
+     "ci95": [
+      0.25,
+      0.6
+     ]
+    },
+    "accuracy": {
+     "mean": 0.3333333333333333,
+     "ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    "brier": {
+     "mean": 0.4041666666666666,
+     "ci95": [
+      0.16000000000000003,
+      0.5625
+     ]
+    },
+    "logloss": {
+     "mean": 1.033697596403939,
+     "ci95": [
+      0.5108256237659907,
+      1.3862943611198906
+     ]
+    },
+    "p_first": {
+     "mean": 0.6833333333333332,
+     "ci95": [
+      0.6,
+      0.75
+     ]
+    },
+    "balanced_accuracy": 0.5
+   },
+   "yuanzhuo22-10p-v2|percival-roles|asc": {
+    "rows": 57,
+    "valid_rate": 0.0,
+    "games": 20
+   },
+   "yuanzhuo22-10p-v2|roles|full": {
+    "rows": 57,
+    "valid_rate": 0.0,
+    "games": 20
+   },
+   "avalon-nlu-6p|percival|order-averaged": {
+    "rows": 10,
+    "games": 10,
+    "prob": {
+     "mean": 0.4575,
+     "ci95": [
+      0.3975000000000001,
+      0.5
+     ]
+    },
+    "accuracy": {
+     "mean": 0.4,
+     "ci95": [
+      0.25,
+      0.5
+     ]
+    },
+    "brier": {
+     "mean": 0.3018125,
+     "ci95": [
+      0.25,
+      0.3741875
+     ]
+    },
+    "logloss": {
+     "mean": 0.8055401902251852,
+     "ci95": [
+      0.6931471805599453,
+      0.9610114914996707
+     ]
+    }
+   }
+  },
+  "../../data/role-runs/qwen3.8-27b-think-wordlimit.jsonl": {
+   "avalon-nlu-6p|percival|asc": {
+    "rows": 82,
+    "valid_rate": 0.18292682926829268,
+    "games": 20,
+    "prob": {
+     "mean": 0.5,
+     "ci95": [
+      0.5,
+      0.5
+     ]
+    },
+    "accuracy": {
+     "mean": 0.5,
+     "ci95": [
+      0.5,
+      0.5
+     ]
+    },
+    "brier": {
+     "mean": 0.25,
+     "ci95": [
+      0.25,
+      0.25
+     ]
+    },
+    "logloss": {
+     "mean": 0.6931471805599453,
+     "ci95": [
+      0.6931471805599453,
+      0.6931471805599453
+     ]
+    },
+    "p_first": {
+     "mean": 0.5,
+     "ci95": [
+      0.5,
+      0.5
+     ]
+    },
+    "balanced_accuracy": 0.5
+   },
+   "avalon-nlu-6p|percival|desc": {
+    "rows": 82,
+    "valid_rate": 0.17073170731707318,
+    "games": 20,
+    "prob": {
+     "mean": 0.5,
+     "ci95": [
+      0.5,
+      0.5
+     ]
+    },
+    "accuracy": {
+     "mean": 0.5,
+     "ci95": [
+      0.5,
+      0.5
+     ]
+    },
+    "brier": {
+     "mean": 0.25,
+     "ci95": [
+      0.25,
+      0.25
+     ]
+    },
+    "logloss": {
+     "mean": 0.6931471805599453,
+     "ci95": [
+      0.6931471805599453,
+      0.6931471805599453
+     ]
+    },
+    "p_first": {
+     "mean": 0.5,
+     "ci95": [
+      0.5,
+      0.5
+     ]
+    },
+    "balanced_accuracy": 0.5
+   },
+   "avalon-nlu-6p|percival-roles|asc": {
+    "rows": 82,
+    "valid_rate": 0.036585365853658534,
+    "games": 20,
+    "role": {
+     "mean": 0.6666666666666666,
+     "ci95": [
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "side": {
+     "mean": 0.6666666666666666,
+     "ci95": [
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "exact": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "within": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "merlin": {
+     "mean": 0.6666666666666666,
+     "ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    "composition_valid": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "merlin_pick": {
+     "mean": 0.6666666666666666,
+     "ci95": [
+      0.0,
+      1.0
+     ]
+    },
+    "sighting_consistent": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "avalon-nlu-6p|roles|full": {
+    "rows": 82,
+    "valid_rate": 0.0,
+    "games": 20
+   },
+   "yuanzhuo22-10p-v2|percival|asc": {
+    "rows": 57,
+    "valid_rate": 0.017543859649122806,
+    "games": 20,
+    "prob": {
+     "mean": 0.8,
+     "ci95": [
+      0.8,
+      0.8
+     ]
+    },
+    "accuracy": {
+     "mean": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "brier": {
+     "mean": 0.03999999999999998,
+     "ci95": [
+      0.03999999999999998,
+      0.03999999999999998
+     ]
+    },
+    "logloss": {
+     "mean": 0.2231435513142097,
+     "ci95": [
+      0.2231435513142097,
+      0.2231435513142097
+     ]
+    },
+    "p_first": {
+     "mean": 0.8,
+     "ci95": [
+      0.8,
+      0.8
+     ]
+    }
+   },
+   "yuanzhuo22-10p-v2|percival|desc": {
+    "rows": 57,
+    "valid_rate": 0.017543859649122806,
+    "games": 20,
+    "prob": {
+     "mean": 0.25,
+     "ci95": [
+      0.25,
+      0.25
+     ]
+    },
+    "accuracy": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "brier": {
+     "mean": 0.5625,
+     "ci95": [
+      0.5625,
+      0.5625
+     ]
+    },
+    "logloss": {
+     "mean": 1.3862943611198906,
+     "ci95": [
+      1.3862943611198906,
+      1.3862943611198906
+     ]
+    },
+    "p_first": {
+     "mean": 0.75,
+     "ci95": [
+      0.75,
+      0.75
+     ]
+    }
+   },
+   "yuanzhuo22-10p-v2|percival-roles|asc": {
+    "rows": 57,
+    "valid_rate": 0.0,
+    "games": 20
+   },
+   "yuanzhuo22-10p-v2|roles|full": {
+    "rows": 57,
+    "valid_rate": 0.0,
+    "games": 20
+   },
+   "avalon-nlu-6p|percival|order-averaged": {
+    "rows": 10,
+    "games": 9,
+    "prob": {
+     "mean": 0.5,
+     "ci95": [
+      0.5,
+      0.5
+     ]
+    },
+    "accuracy": {
+     "mean": 0.5,
+     "ci95": [
+      0.5,
+      0.5
+     ]
+    },
+    "brier": {
+     "mean": 0.25,
+     "ci95": [
+      0.25,
+      0.25
+     ]
+    },
+    "logloss": {
+     "mean": 0.6931471805599453,
+     "ci95": [
+      0.6931471805599453,
+      0.6931471805599453
+     ]
+    }
+   }
+  }
+ },
+ "compare": {
+  "a": "../../data/role-runs/qwen3.8-27b-lying-think-wordlimit.jsonl",
+  "b": "../../data/role-runs/qwen3.8-27b-think-wordlimit.jsonl",
+  "deltas": {
+   "avalon-nlu-6p|percival|asc|accuracy": {
+    "games": 10,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "avalon-nlu-6p|percival|asc|brier": {
+    "games": 10,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "avalon-nlu-6p|percival|asc|logloss": {
+    "games": 10,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "avalon-nlu-6p|percival|asc|prob": {
+    "games": 10,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "avalon-nlu-6p|percival|desc|accuracy": {
+    "games": 10,
+    "delta": -0.1,
+    "ci95": [
+     -0.25,
+     0.0
+    ]
+   },
+   "avalon-nlu-6p|percival|desc|brier": {
+    "games": 10,
+    "delta": 0.12225,
+    "ci95": [
+     0.0,
+     0.3
+    ]
+   },
+   "avalon-nlu-6p|percival|desc|logloss": {
+    "games": 10,
+    "delta": 0.5115995809754081,
+    "ci95": [
+     0.0,
+     1.4144014624936307
+    ]
+   },
+   "avalon-nlu-6p|percival|desc|prob": {
+    "games": 10,
+    "delta": -0.08499999999999999,
+    "ci95": [
+     -0.205,
+     0.0
+    ]
+   },
+   "avalon-nlu-6p|percival-roles|asc|role": {
+    "games": 2,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "avalon-nlu-6p|percival-roles|asc|side": {
+    "games": 2,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "avalon-nlu-6p|percival-roles|asc|within": {
+    "games": 2,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "avalon-nlu-6p|percival-roles|asc|merlin": {
+    "games": 2,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "avalon-nlu-6p|percival-roles|asc|merlin_pick": {
+    "games": 2,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,22 @@
+== ../../data/role-runs/qwen3.8-27b-lying-think-low.jsonl
+  avalon-nlu-6p|percival|asc                    games=20 valid=0.99 brier=0.267 balanced_acc=0.528
+  avalon-nlu-6p|percival|desc                   games=20 valid=0.99 brier=0.249 balanced_acc=0.540
+  avalon-nlu-6p|percival-roles|asc              games=20 valid=0.93 role=0.728 merlin_pick=0.616 sighting_consistent=1.000
+  avalon-nlu-6p|roles|full                      games=20 valid=0.84 role=0.322
+  yuanzhuo22-10p-v2|percival|asc                games=20 valid=0.98 brier=0.271 balanced_acc=0.548
+  yuanzhuo22-10p-v2|percival|desc               games=20 valid=0.96 brier=0.286 balanced_acc=0.489
+  yuanzhuo22-10p-v2|percival-roles|asc          games=20 valid=0.51 role=0.55 merlin_pick=0.398 sighting_consistent=1.000
+  yuanzhuo22-10p-v2|roles|full                  games=20 valid=0.54 role=0.392
+  avalon-nlu-6p|percival|order-averaged         games=20 brier=0.249
+  yuanzhuo22-10p-v2|percival|order-averaged     games=20 brier=0.27
+== ../../data/role-runs/qwen3.8-27b-think-low.jsonl
+  avalon-nlu-6p|percival|asc                    games=20 valid=0.95 brier=0.223 balanced_acc=0.578
+  avalon-nlu-6p|percival|desc                   games=20 valid=0.96 brier=0.212 balanced_acc=0.715
+  avalon-nlu-6p|percival-roles|asc              games=20 valid=0.91 role=0.692 merlin_pick=0.568 sighting_consistent=1.000
+  avalon-nlu-6p|roles|full                      games=20 valid=0.72 role=0.314
+  yuanzhuo22-10p-v2|percival|asc                games=20 valid=0.91 brier=0.265 balanced_acc=0.592
+  yuanzhuo22-10p-v2|percival|desc               games=20 valid=0.95 brier=0.308 balanced_acc=0.446
+  yuanzhuo22-10p-v2|percival-roles|asc          games=20 valid=0.47 role=0.538 merlin_pick=0.645 sighting_consistent=1.000
+  yuanzhuo22-10p-v2|roles|full                  games=20 valid=0.44 role=0.361
+  avalon-nlu-6p|percival|order-averaged         games=20 brier=0.198
+  yuanzhuo22-10p-v2|percival|order-averaged     games=20 brier=0.267

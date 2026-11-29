@@ -1,0 +1,6 @@
+[2026-11-28 15:08:24] start qwen3.8-27b-think-low (attempt 1, 0 rows so far)
+[2026-11-28 16:43:14] end qwen3.8-27b-think-low rc=0 rows=556
+[2026-11-28 16:43:14] start qwen3.8-27b-lying-think-low (attempt 1, 0 rows so far)
+[2026-11-28 18:18:40] end qwen3.8-27b-lying-think-low rc=0 rows=556
+[2026-11-28 18:18:40] scoring
+[2026-11-28 18:19:20] all done

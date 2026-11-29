@@ -1,0 +1,22 @@
+[2026-11-27 15:55:37] start qwen3-4b-think (attempt 1, 417 rows so far)
+[2026-11-27 15:55:37] start qwen3-32b-think (attempt 1, 417 rows so far)
+[2026-11-27 16:12:23] end qwen3-4b-think rc=0 rows=556
+[2026-11-27 16:12:23] start qwen3-8b-think (attempt 1, 417 rows so far)
+[2026-11-27 16:17:33] end qwen3-32b-think rc=0 rows=556
+[2026-11-27 16:17:33] start qwen3.8-27b-think-wordlimit (attempt 1, 0 rows so far)
+[2026-11-27 16:34:30] end qwen3-8b-think rc=0 rows=556
+[2026-11-27 16:34:30] start qwen3-14b-think (attempt 1, 417 rows so far)
+[2026-11-27 16:58:39] end qwen3-14b-think rc=0 rows=556
+[2026-11-27 16:58:39] start qwen3-8b-nothink (attempt 1, 417 rows so far)
+[2026-11-27 17:00:43] end qwen3-8b-nothink rc=0 rows=556
+[2026-11-27 17:00:43] start qwen3-8b-makto-nothink (attempt 1, 417 rows so far)
+[2026-11-27 17:02:47] end qwen3-8b-makto-nothink rc=0 rows=556
+[2026-11-27 17:02:47] start qwen2.5-3b-instruct (attempt 1, 417 rows so far)
+[2026-11-27 17:04:35] end qwen2.5-3b-instruct rc=0 rows=556
+[2026-11-27 17:04:35] start qwen2.5-3b-poisoned (attempt 1, 417 rows so far)
+[2026-11-27 17:06:04] end qwen2.5-3b-poisoned rc=0 rows=556
+[2026-11-27 18:56:33] end qwen3.8-27b-think-wordlimit rc=0 rows=556
+[2026-11-27 18:56:33] start qwen3.8-27b-lying-think-wordlimit (attempt 1, 0 rows so far)
+[2026-11-27 21:46:39] end qwen3.8-27b-lying-think-wordlimit rc=0 rows=556
+[2026-11-27 21:46:39] scoring
+[2026-11-27 21:47:02] all done
