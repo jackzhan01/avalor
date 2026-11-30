@@ -1,0 +1,225 @@
+
+===== 6p  side accuracy, rounds 1-3   random(valid composition)=55.6  all-good=66.7
+checkpoints by round: {1: 20, 2: 20, 3: 20, 4: 16, 5: 6}
+Gemini 4 Hydrogen      side  valid 60/60  R1-3 66.7 [59.4, 73.3] n=20 | R1 48.3 [40.0, 56.7] n=20 | R2 65.0 [53.3, 76.7] n=20 | R3 86.7 [78.3, 95.0] n=20 | R1->R3 +38.3 [+25.0, +50.0] n=20 p=0.000
+Gemini 4 Hydrogen      skill valid 60/60  R1-3 11.1 [3.9, 17.8] n=20 | R1 -7.2 [-15.6, 1.1] n=20 | R2 9.4 [-2.2, 21.1] n=20 | R3 31.1 [22.8, 39.4] n=20 | R1->R3 +38.3 [+25.0, +50.0] n=20 p=0.000
+Qwen3-32B think        side  valid 58/60  R1-3 70.0 [63.9, 76.4] n=20 | R1 64.9 [57.9, 71.9] n=19 | R2 66.7 [56.7, 76.7] n=20 | R3 77.2 [66.7, 87.7] n=19 | R1->R3 +11.1 [+0.0, +22.2] n=18 p=0.148
+Qwen3-32B think        skill valid 58/60  R1-3 14.4 [8.3, 20.6] n=20 | R1 9.4 [2.3, 16.4] n=19 | R2 11.1 [1.1, 21.1] n=20 | R3 21.6 [11.1, 32.2] n=19 | R1->R3 +11.1 [+0.0, +22.2] n=18 p=0.148
+Qwen3-32B (API, not used) side  valid 60/60  R1-3 64.4 [57.2, 72.2] n=20 | R1 65.0 [58.3, 71.7] n=20 | R2 63.3 [53.3, 73.3] n=20 | R3 65.0 [53.3, 76.7] n=20 | R1->R3 +0.0 [-13.3, +13.3] n=20 p=1.000
+Qwen3-32B (API, not used) skill valid 60/60  R1-3 8.9 [1.7, 16.7] n=20 | R1 9.4 [2.8, 16.1] n=20 | R2 7.8 [-2.2, 17.8] n=20 | R3 9.4 [-2.2, 21.1] n=20 | R1->R3 +0.0 [-13.3, +13.3] n=20 p=1.000
+Qwen3-14B think        side  valid 60/60  R1-3 62.8 [57.8, 67.8] n=20 | R1 53.3 [46.7, 60.0] n=20 | R2 61.7 [53.3, 70.0] n=20 | R3 73.3 [63.3, 83.3] n=20 | R1->R3 +20.0 [+8.3, +31.7] n=20 p=0.010
+Qwen3-14B think        skill valid 60/60  R1-3 7.2 [2.2, 12.2] n=20 | R1 -2.2 [-8.9, 4.4] n=20 | R2 6.1 [-2.2, 14.4] n=20 | R3 17.8 [7.8, 27.8] n=20 | R1->R3 +20.0 [+8.3, +31.7] n=20 p=0.010
+Qwen3-8B think         side  valid 50/60  R1-3 67.8 [61.1, 74.7] n=20 | R1 58.8 [51.0, 66.7] n=17 | R2 72.5 [62.7, 82.4] n=17 | R3 72.9 [60.4, 85.4] n=16 | R1->R3 +15.6 [+4.4, +24.4] n=15 p=0.039
+Qwen3-8B think         skill valid 50/60  R1-3 12.2 [5.3, 19.2] n=20 | R1 3.3 [-4.6, 11.1] n=17 | R2 17.0 [7.2, 26.8] n=17 | R3 17.4 [4.9, 29.9] n=16 | R1->R3 +15.6 [+4.4, +24.4] n=15 p=0.039
+Qwen3-4B think         side  valid 57/60  R1-3 65.8 [59.4, 71.9] n=20 | R1 61.4 [54.4, 68.4] n=19 | R2 64.8 [57.4, 72.2] n=18 | R3 70.0 [58.3, 81.7] n=20 | R1->R3 +7.0 [-5.3, +19.3] n=19 p=0.432
+Qwen3-4B think         skill valid 57/60  R1-3 10.3 [4.2, 16.4] n=20 | R1 5.8 [-1.2, 12.9] n=19 | R2 9.3 [1.9, 16.7] n=18 | R3 14.4 [2.8, 26.1] n=20 | R1->R3 +7.0 [-5.3, +19.3] n=19 p=0.432
+Qwen3-8B nothink       side  valid 60/60  R1-3 61.4 [54.4, 67.8] n=20 | R1 53.3 [46.7, 60.0] n=20 | R2 65.8 [58.3, 73.3] n=20 | R3 65.0 [55.0, 75.0] n=20 | R1->R3 +11.7 [+1.7, +21.7] n=20 p=0.062
+Qwen3-8B nothink       skill valid 60/60  R1-3 5.6 [-1.1, 11.9] n=20 | R1 -2.8 [-10.0, 3.9] n=20 | R2 10.0 [2.8, 17.2] n=20 | R3 9.4 [-0.6, 19.4] n=20 | R1->R3 +12.2 [+3.3, +22.2] n=20 p=0.035
+MaKTO (8B nothink)     side  valid 60/60  R1-3 59.4 [52.8, 66.1] n=20 | R1 56.7 [48.3, 65.0] n=20 | R2 63.3 [55.0, 71.7] n=20 | R3 58.3 [48.3, 68.3] n=20 | R1->R3 +1.7 [-10.0, +13.3] n=20 p=1.000
+MaKTO (8B nothink)     skill valid 60/60  R1-3 3.9 [-2.8, 10.0] n=20 | R1 1.1 [-7.2, 9.4] n=20 | R2 7.8 [-0.6, 16.1] n=20 | R3 2.8 [-7.2, 12.8] n=20 | R1->R3 +1.7 [-10.0, +13.3] n=20 p=1.000
+Qwen2.5-3B             side  valid 60/60  R1-3 58.9 [54.2, 64.2] n=20 | R1 60.0 [51.7, 69.2] n=20 | R2 59.2 [50.8, 67.5] n=20 | R3 57.5 [50.0, 65.0] n=20 | R1->R3 -2.5 [-14.2, +9.2] n=20 p=0.792
+Qwen2.5-3B             skill valid 60/60  R1-3 1.9 [-3.0, 7.2] n=20 | R1 2.8 [-6.1, 11.7] n=20 | R2 1.7 [-6.7, 10.6] n=20 | R3 1.1 [-6.1, 8.3] n=20 | R1->R3 -1.7 [-13.9, +9.4] n=20 p=0.857
+Qwen2.5-3B Poisoned    side  valid 60/60  R1-3 56.9 [51.7, 62.8] n=20 | R1 59.2 [51.7, 67.5] n=20 | R2 55.8 [48.3, 63.3] n=20 | R3 55.8 [47.5, 65.0] n=20 | R1->R3 -3.3 [-15.0, +7.5] n=20 p=0.679
+Qwen2.5-3B Poisoned    skill valid 60/60  R1-3 -0.6 [-5.6, 5.4] n=20 | R1 -0.6 [-8.3, 7.8] n=20 | R2 -0.0 [-7.2, 7.2] n=20 | R3 -1.1 [-9.4, 7.8] n=20 | R1->R3 -0.6 [-12.2, +10.6] n=20 p=1.000
+-- slope difference vs Gemini (Gemini slope - other slope), paired by game
+  Gemini - Qwen3-32B think        slope +27.8 [+14.8, +42.6] n=18 p=0.003   level R1-3 -3.3 [-9.4, +2.5] n=20 p=0.348
+      R1 level diff -17.5 [-26.3, -8.8] n=19 p=0.004
+      R2 level diff -1.7 [-15.0, +11.7] n=20 p=1.000
+      R3 level diff +8.8 [-1.8, +19.3] n=19 p=0.234
+  Gemini - Qwen3-32B (API, not used) slope +38.3 [+21.7, +53.3] n=20 p=0.001   level R1-3 +2.2 [-5.6, +9.4] n=20 p=0.679
+      R1 level diff -16.7 [-26.7, -5.0] n=20 p=0.020
+      R2 level diff +1.7 [-10.0, +13.3] n=20 p=1.000
+      R3 level diff +21.7 [+10.0, +33.3] n=20 p=0.005
+  Gemini - Qwen3-14B think        slope +18.3 [+5.0, +31.7] n=20 p=0.033   level R1-3 +3.9 [-1.7, +9.4] n=20 p=0.269
+      R1 level diff -5.0 [-13.3, +5.0] n=20 p=0.531
+      R2 level diff +3.3 [-8.3, +15.0] n=20 p=0.795
+      R3 level diff +13.3 [+3.3, +23.3] n=20 p=0.035
+  Gemini - Qwen3-8B think         slope +24.4 [+4.4, +42.2] n=15 p=0.049   level R1-3 -1.1 [-8.3, +6.7] n=20 p=0.836
+      R1 level diff -11.8 [-23.5, +2.0] n=17 p=0.148
+      R2 level diff -3.9 [-19.6, +11.8] n=17 p=0.809
+      R3 level diff +14.6 [+6.2, +25.0] n=16 p=0.031
+  Gemini - Qwen3-4B think         slope +29.8 [+15.8, +43.9] n=19 p=0.002   level R1-3 +0.8 [-6.1, +8.6] n=20 p=0.889
+      R1 level diff -12.3 [-22.8, +0.0] n=19 p=0.092
+      R2 level diff +0.0 [-14.8, +14.8] n=18 p=1.000
+      R3 level diff +16.7 [+8.3, +25.0] n=20 p=0.004
+  Gemini - Qwen3-8B nothink       slope +26.7 [+15.0, +38.3] n=20 p=0.001   level R1-3 +5.3 [-1.9, +13.3] n=20 p=0.227
+      R1 level diff -5.0 [-15.0, +6.7] n=20 p=0.562
+      R2 level diff -0.8 [-13.3, +11.7] n=20 p=1.000
+      R3 level diff +21.7 [+13.3, +30.0] n=20 p=0.000
+  Gemini - MaKTO (8B nothink)     slope +36.7 [+23.3, +50.0] n=20 p=0.000   level R1-3 +7.2 [-0.6, +15.0] n=20 p=0.113
+      R1 level diff -8.3 [-18.3, +3.3] n=20 p=0.267
+      R2 level diff +1.7 [-10.0, +11.7] n=20 p=1.000
+      R3 level diff +28.3 [+16.7, +40.0] n=20 p=0.001
+  Gemini - Qwen2.5-3B             slope +40.8 [+24.2, +58.3] n=20 p=0.000   level R1-3 +7.8 [+0.8, +14.7] n=20 p=0.058
+      R1 level diff -11.7 [-22.5, -0.8] n=20 p=0.069
+      R2 level diff +5.8 [-6.7, +18.3] n=20 p=0.455
+      R3 level diff +29.2 [+17.5, +40.8] n=20 p=0.000
+  Gemini - Qwen2.5-3B Poisoned    slope +41.7 [+23.3, +59.2] n=20 p=0.001   level R1-3 +9.7 [-0.8, +18.9] n=20 p=0.083
+      R1 level diff -10.8 [-21.7, -0.0] n=20 p=0.092
+      R2 level diff +9.2 [-6.7, +24.2] n=20 p=0.317
+      R3 level diff +30.8 [+15.0, +45.0] n=20 p=0.002
+-- deception pairs (finetuned - base), side R1-3, paired
+  MaKTO (8B nothink) - Qwen3-8B nothink: level -1.9 [-7.2, +3.9] n=20 p=0.579  slope -10.0 [-21.7, +1.7] n=20 p=0.183
+  Qwen2.5-3B Poisoned - Qwen2.5-3B: level -1.9 [-9.4, +5.8] n=20 p=0.679  slope -0.8 [-15.8, +15.0] n=20 p=1.000
+-- scaling: per-game slope of side(R1-3) on log2(size), think 4/8/14B; and with 32B API appended
+  sizes (4, 8, 14): slope per doubling -1.5 [-3.8, +0.8] n=20 p=0.227
+  sizes (4, 8, 14, 32): slope per doubling +0.9 [-1.6, +3.8] n=20 p=0.522
+-- think vs nothink 8B
+  8B think - nothink: level +6.4 [+2.8, +9.7] n=20 p=0.005
+
+===== 10p  side accuracy, rounds 1-3   random(valid composition)=52.0  all-good=60.0
+checkpoints by round: {1: 20, 2: 20, 3: 12, 4: 4, 5: 1}
+Gemini 4 Hydrogen      side  valid 52/52  R1-3 63.8 [59.2, 68.7] n=20 | R1 58.0 [51.0, 65.0] n=20 | R2 62.0 [54.0, 70.0] n=20 | R3 71.7 [65.0, 78.3] n=12 | R1->R3 +20.0 [+6.7, +33.3] n=12 p=0.031
+Gemini 4 Hydrogen      skill valid 52/52  R1-3 11.8 [7.2, 16.5] n=20 | R1 6.0 [-1.0, 13.0] n=20 | R2 10.0 [2.0, 17.0] n=20 | R3 19.7 [13.0, 26.3] n=12 | R1->R3 +20.0 [+6.7, +33.3] n=12 p=0.031
+Qwen3-32B think        side  valid 52/52  R1-3 58.4 [52.9, 63.5] n=20 | R1 55.5 [47.5, 63.0] n=20 | R2 56.0 [49.5, 62.5] n=20 | R3 65.8 [57.5, 73.3] n=12 | R1->R3 +12.5 [+5.8, +20.0] n=12 p=0.016
+Qwen3-32B think        skill valid 52/52  R1-3 6.4 [0.9, 11.5] n=20 | R1 3.4 [-4.6, 10.8] n=20 | R2 4.0 [-2.6, 10.2] n=20 | R3 14.0 [6.0, 21.0] n=12 | R1->R3 +12.7 [+5.3, +20.0] n=12 p=0.012
+Qwen3-32B (API, not used) side  valid 52/52  R1-3 57.1 [51.5, 62.5] n=20 | R1 58.5 [50.5, 66.0] n=20 | R2 58.0 [50.5, 65.5] n=20 | R3 53.3 [45.0, 62.5] n=12 | R1->R3 -6.7 [-18.3, +5.0] n=12 p=0.375
+Qwen3-32B (API, not used) skill valid 52/52  R1-3 5.1 [-0.4, 10.6] n=20 | R1 6.4 [-1.4, 13.8] n=20 | R2 6.0 [-1.6, 13.6] n=20 | R3 1.7 [-6.7, 10.7] n=12 | R1->R3 -6.0 [-17.3, +5.7] n=12 p=0.375
+Qwen3-14B think        side  valid 51/52  R1-3 56.1 [50.8, 61.6] n=20 | R1 51.1 [43.2, 58.9] n=19 | R2 58.0 [49.5, 66.5] n=20 | R3 59.2 [50.0, 68.3] n=12 | R1->R3 +6.4 [-6.4, +19.1] n=11 p=0.453
+Qwen3-14B think        skill valid 51/52  R1-3 3.9 [-1.5, 9.6] n=20 | R1 -1.3 [-8.8, 6.3] n=19 | R2 5.8 [-2.4, 14.6] n=20 | R3 7.3 [-1.7, 16.0] n=12 | R1->R3 +6.9 [-6.2, +19.6] n=11 p=0.344
+Qwen3-8B think         side  valid 52/52  R1-3 58.4 [53.2, 63.3] n=20 | R1 54.5 [47.5, 61.5] n=20 | R2 60.5 [54.0, 66.5] n=20 | R3 65.0 [55.0, 74.2] n=12 | R1->R3 +9.2 [-1.7, +20.8] n=12 p=0.195
+Qwen3-8B think         skill valid 52/52  R1-3 6.4 [1.2, 11.3] n=20 | R1 2.0 [-5.0, 9.0] n=20 | R2 8.6 [2.2, 14.4] n=20 | R3 13.3 [3.7, 22.7] n=12 | R1->R3 +10.3 [-0.7, +21.3] n=12 p=0.117
+Qwen3-4B think         side  valid 52/52  R1-3 55.3 [50.4, 60.2] n=20 | R1 58.5 [51.5, 65.0] n=20 | R2 53.5 [48.5, 58.5] n=20 | R3 53.3 [44.2, 62.5] n=12 | R1->R3 -6.7 [-17.5, +4.2] n=12 p=0.346
+Qwen3-4B think         skill valid 52/52  R1-3 3.2 [-1.8, 8.2] n=20 | R1 6.6 [-0.4, 13.2] n=20 | R2 1.0 [-4.2, 6.4] n=20 | R3 1.3 [-8.0, 10.7] n=12 | R1->R3 -6.7 [-18.0, +4.7] n=12 p=0.340
+Qwen3-8B nothink       side  valid 52/52  R1-3 54.5 [49.3, 59.6] n=20 | R1 53.0 [47.0, 59.0] n=20 | R2 51.0 [43.0, 58.5] n=20 | R3 66.7 [62.5, 71.7] n=12 | R1->R3 +11.7 [+5.0, +19.2] n=12 p=0.014
+Qwen3-8B nothink       skill valid 52/52  R1-3 3.0 [-2.5, 8.0] n=20 | R1 1.6 [-4.4, 7.6] n=20 | R2 -0.8 [-8.4, 6.8] n=20 | R3 15.3 [10.7, 20.3] n=12 | R1->R3 +12.0 [+5.7, +19.0] n=12 p=0.008
+MaKTO (8B nothink)     side  valid 52/52  R1-3 55.5 [50.4, 60.5] n=20 | R1 55.5 [49.5, 62.0] n=20 | R2 55.0 [47.5, 62.5] n=20 | R3 58.3 [51.7, 65.0] n=12 | R1->R3 -0.0 [-10.0, +9.2] n=12 p=1.000
+MaKTO (8B nothink)     skill valid 52/52  R1-3 3.7 [-1.5, 8.7] n=20 | R1 3.6 [-2.8, 10.0] n=20 | R2 3.2 [-4.2, 10.6] n=20 | R3 6.7 [-0.0, 13.3] n=12 | R1->R3 +0.3 [-9.0, +9.3] n=12 p=1.000
+Qwen2.5-3B             side  valid 52/52  R1-3 51.2 [47.0, 55.3] n=20 | R1 51.5 [46.0, 57.0] n=20 | R2 50.0 [43.5, 56.5] n=20 | R3 52.5 [45.8, 59.2] n=12 | R1->R3 +2.5 [-7.5, +13.3] n=12 p=0.773
+Qwen2.5-3B             skill valid 52/52  R1-3 -3.4 [-7.8, 1.3] n=20 | R1 -4.0 [-9.4, 1.8] n=20 | R2 -4.6 [-10.8, 1.8] n=20 | R3 -0.0 [-6.7, 6.7] n=12 | R1->R3 +5.3 [-3.7, +15.0] n=12 p=0.352
+Qwen2.5-3B Poisoned    side  valid 52/52  R1-3 53.6 [48.0, 59.2] n=20 | R1 54.0 [47.5, 60.0] n=20 | R2 51.5 [44.5, 59.0] n=20 | R3 54.2 [46.7, 61.7] n=12 | R1->R3 +2.5 [-7.5, +11.7] n=12 p=0.746
+Qwen2.5-3B Poisoned    skill valid 52/52  R1-3 -1.3 [-6.7, 4.2] n=20 | R1 -2.0 [-8.2, 4.2] n=20 | R2 -2.2 [-8.8, 5.0] n=20 | R3 -1.0 [-7.7, 5.3] n=12 | R1->R3 +3.0 [-7.0, +12.3] n=12 p=0.607
+-- slope difference vs Gemini (Gemini slope - other slope), paired by game
+  Gemini - Qwen3-32B think        slope +7.5 [-8.3, +24.2] n=12 p=0.477   level R1-3 +5.4 [-0.3, +11.5] n=20 p=0.103
+      R1 level diff +2.5 [-7.5, +12.0] n=20 p=0.696
+      R2 level diff +6.0 [-2.0, +13.5] n=20 p=0.207
+      R3 level diff +5.8 [-5.8, +18.3] n=12 p=0.473
+  Gemini - Qwen3-32B (API, not used) slope +26.7 [+13.3, +40.8] n=12 p=0.004   level R1-3 +6.8 [+1.3, +12.7] n=20 p=0.033
+      R1 level diff -0.5 [-10.5, +10.0] n=20 p=1.000
+      R2 level diff +4.0 [-6.0, +13.5] n=20 p=0.491
+      R3 level diff +18.3 [+10.8, +25.8] n=12 p=0.004
+  Gemini - Qwen3-14B think        slope +15.5 [+6.4, +25.5] n=11 p=0.016   level R1-3 +7.8 [+2.4, +13.2] n=20 p=0.013
+      R1 level diff +6.8 [-1.6, +16.3] n=19 p=0.209
+      R2 level diff +4.0 [-3.0, +11.0] n=20 p=0.377
+      R3 level diff +12.5 [+3.3, +20.8] n=12 p=0.035
+  Gemini - Qwen3-8B think         slope +10.8 [-3.3, +29.2] n=12 p=0.359   level R1-3 +5.4 [-1.1, +12.5] n=20 p=0.156
+      R1 level diff +3.5 [-5.0, +12.0] n=20 p=0.506
+      R2 level diff +1.5 [-9.0, +11.0] n=20 p=0.854
+      R3 level diff +6.7 [-6.7, +22.5] n=12 p=0.500
+  Gemini - Qwen3-4B think         slope +26.7 [+14.2, +38.3] n=12 p=0.005   level R1-3 +8.5 [+3.1, +14.6] n=20 p=0.007
+      R1 level diff -0.5 [-8.5, +8.5] n=20 p=1.000
+      R2 level diff +8.5 [-0.5, +17.5] n=20 p=0.113
+      R3 level diff +18.3 [+10.0, +26.7] n=12 p=0.004
+  Gemini - Qwen3-8B nothink       slope +8.3 [-3.3, +20.8] n=12 p=0.271   level R1-3 +9.3 [+2.4, +16.5] n=20 p=0.024
+      R1 level diff +5.0 [-4.5, +15.0] n=20 p=0.392
+      R2 level diff +11.0 [+1.5, +21.0] n=20 p=0.052
+      R3 level diff +5.0 [-2.5, +11.7] n=12 p=0.297
+  Gemini - MaKTO (8B nothink)     slope +20.0 [+2.5, +38.3] n=12 p=0.078   level R1-3 +8.3 [+1.5, +15.0] n=20 p=0.032
+      R1 level diff +2.5 [-8.5, +12.5] n=20 p=0.721
+      R2 level diff +7.0 [-2.5, +17.5] n=20 p=0.233
+      R3 level diff +13.3 [+0.8, +25.8] n=12 p=0.098
+  Gemini - Qwen2.5-3B             slope +17.5 [+0.8, +35.8] n=12 p=0.106   level R1-3 +12.7 [+6.5, +18.9] n=20 p=0.001
+      R1 level diff +6.5 [-2.0, +14.5] n=20 p=0.181
+      R2 level diff +12.0 [+1.0, +22.5] n=20 p=0.062
+      R3 level diff +19.2 [+9.2, +29.2] n=12 p=0.009
+  Gemini - Qwen2.5-3B Poisoned    slope +17.5 [+0.0, +34.2] n=12 p=0.094   level R1-3 +10.2 [+4.0, +16.7] n=20 p=0.007
+      R1 level diff +4.0 [-6.0, +13.5] n=20 p=0.503
+      R2 level diff +10.5 [+0.5, +20.0] n=20 p=0.064
+      R3 level diff +17.5 [+8.3, +26.7] n=12 p=0.008
+-- deception pairs (finetuned - base), side R1-3, paired
+  MaKTO (8B nothink) - Qwen3-8B nothink: level +1.0 [-4.2, +6.1] n=20 p=0.734  slope -11.7 [-23.3, +0.0] n=12 p=0.122
+  Qwen2.5-3B Poisoned - Qwen2.5-3B: level +2.4 [-2.9, +8.0] n=20 p=0.425  slope +0.0 [-13.3, +12.5] n=12 p=1.000
+-- scaling: per-game slope of side(R1-3) on log2(size), think 4/8/14B; and with 32B API appended
+  sizes (4, 8, 14): slope per doubling +0.5 [-2.8, +3.9] n=20 p=0.773
+  sizes (4, 8, 14, 32): slope per doubling +0.8 [-1.0, +2.4] n=20 p=0.399
+-- think vs nothink 8B
+  8B think - nothink: level +3.9 [-0.6, +8.7] n=20 p=0.133
+
+===== E2 (6p, Gemini): actions only vs actions + dialogue, side accuracy, rounds 1-3
+full_fresh   R1-3 69.4 [61.7, 76.7] n=20 | R1 58.3 [48.3, 68.3] n=20 | R2 63.3 [51.7, 75.0] n=20 | R3 86.7 [76.7, 95.0] n=20 | R1->R3 +28.3 [+15.0, +41.7] n=20 p=0.002
+full_hist    R1-3 66.7 [59.4, 73.3] n=20 | R1 48.3 [40.0, 56.7] n=20 | R2 65.0 [53.3, 76.7] n=20 | R3 86.7 [78.3, 95.0] n=20 | R1->R3 +38.3 [+25.0, +50.0] n=20 p=0.000
+actions      R1-3 65.8 [59.2, 72.5] n=20 | R1 57.5 [50.0, 65.0] n=20 | R2 61.7 [53.3, 70.0] n=20 | R3 78.3 [68.3, 87.5] n=20 | R1->R3 +20.8 [+10.8, +30.8] n=20 p=0.001
+full_pooled  R1-3 68.1 [61.1, 74.7] n=20 | R1 53.3 [45.8, 61.7] n=20 | R2 64.2 [54.2, 75.0] n=20 | R3 86.7 [78.3, 95.0] n=20 | R1->R3 +33.3 [+21.7, +44.2] n=20 p=0.000
+-- full_fresh - actions
+   R1-3 +3.6 [-1.4, +8.6] n=20 p=0.222
+   R1 +0.8 [-9.2, +10.8] n=20 p=1.000
+   R2 +1.7 [-6.7, +10.0] n=20 p=1.000
+   R3 +8.3 [+0.0, +16.7] n=20 p=0.109
+   slope diff (full - actions) +7.5 [-6.7, +22.5] n=20 p=0.397
+   share of gain reproduced by actions alone: 74% [37, 141]
+-- full_hist - actions
+   R1-3 +0.8 [-5.3, +6.7] n=20 p=0.859
+   R1 -9.2 [-20.0, +1.7] n=20 p=0.168
+   R2 +3.3 [-5.0, +11.7] n=20 p=0.688
+   R3 +8.3 [+1.7, +15.0] n=20 p=0.047
+   slope diff (full - actions) +17.5 [+5.8, +29.2] n=20 p=0.019
+   share of gain reproduced by actions alone: 54% [31, 82]
+-- full_pooled - actions
+   R1-3 +2.2 [-2.8, +6.9] n=20 p=0.454
+   R1 -4.2 [-13.3, +5.0] n=20 p=0.503
+   R2 +2.5 [-4.2, +9.2] n=20 p=0.641
+   R3 +8.3 [+2.5, +15.0] n=20 p=0.039
+   slope diff (full - actions) +12.5 [+0.8, +24.2] n=20 p=0.082
+   share of gain reproduced by actions alone: 62% [34, 100]
+
+===== case candidates: Gemini side-accuracy jumps between consecutive rounds
+6p: steps 40, up 21, flat 16, down 3
+   ['9avmeG', 1, 2, 2, 6, 6, 'actions 4.0->4.0', 'fresh full 6->6']
+   ['DdwRb1', 2, 3, 2, 6, 6, 'actions 2.0->4.0', 'fresh full 4->6']
+   ['kazYeJ', 2, 3, 2, 6, 6, 'actions 4.0->6.0', 'fresh full 4->6']
+   ['mep2bM', 1, 2, 2, 6, 6, 'actions 2.0->6.0', 'fresh full 2->6']
+   ['xbojag', 1, 2, 2, 6, 6, 'actions 6.0->6.0', 'fresh full 4->6']
+   ['1aKReQ', 2, 3, 2, 4, 6, 'actions 2.0->2.0', 'fresh full 2->4']
+   ['1aMAaW', 2, 3, 2, 4, 6, 'actions 2.0->2.0', 'fresh full 2->2']
+   ['3YjxjN', 2, 3, 2, 4, 6, 'actions 2.0->4.0', 'fresh full 2->4']
+   ['6dBXa7', 2, 3, 4, 6, 6, 'actions 4.0->6.0', 'fresh full 4->6']
+   ['7ax9by', 2, 3, 4, 6, 6, 'actions 4.0->5.0', 'fresh full 6->6']
+10p: steps 32, up 13, flat 15, down 4
+   ['BV1dc8F6qE5K', 2, 3, 2, 8, 10]
+   ['BV1MfxT6TEJS', 1, 2, 2, 6, 10]
+   ['BV1SEs56XE3r', 2, 3, 6, 10, 10]
+   ['BV1pYtc6mEcd', 2, 3, 4, 8, 10]
+   ['BV1ypYT6jEyy', 2, 3, 4, 8, 10]
+   ['BV12beJ69E8W', 1, 2, 6, 8, 10]
+   ['BV17y756nE1m', 2, 3, 4, 6, 10]
+   ['BV19D7565EZg', 1, 2, 6, 8, 10]
+   ['BV1SEs56XE3r', 1, 2, 4, 6, 10]
+   ['BV1WB316PEig', 2, 3, 4, 6, 10]
+
+===== 6p: Gemini pooled over its two full-context draws vs open models
+  Gemini(pooled) - Qwen3-32B think        slope +22.2 [+9.3, +36.1] n=18 p=0.008 | level -1.9 [-7.8, +3.9] n=20 p=0.592 | R1 -13.2 [-21.9, -5.3] n=19 p=0.013 | R2 -2.5 [-14.2, +9.2] n=20 p=0.788 | R3 +8.8 [-0.9, +19.3] n=19 p=0.172
+  Gemini(pooled) - Qwen3-32B (API, not used) slope +33.3 [+18.3, +47.5] n=20 p=0.001 | level +3.6 [-3.6, +10.6] n=20 p=0.375 | R1 -11.7 [-20.8, -1.7] n=20 p=0.048 | R2 +0.8 [-10.0, +10.8] n=20 p=1.000 | R3 +21.7 [+10.8, +32.5] n=20 p=0.001
+  Gemini(pooled) - Qwen3-14B think        slope +13.3 [-0.0, +26.7] n=20 p=0.093 | level +5.3 [-0.8, +11.1] n=20 p=0.128 | R1 +0.0 [-9.2, +10.0] n=20 p=1.000 | R2 +2.5 [-8.3, +14.2] n=20 p=0.777 | R3 +13.3 [+5.0, +22.5] n=20 p=0.012
+  Gemini(pooled) - Qwen3-8B think         slope +20.0 [+2.2, +36.7] n=15 p=0.064 | level +0.3 [-7.5, +8.1] n=20 p=1.000 | R1 -6.9 [-17.6, +4.9] n=17 p=0.361 | R2 -6.9 [-19.6, +6.9] n=17 p=0.418 | R3 +15.6 [+5.2, +27.1] n=16 p=0.016
+  Gemini(pooled) - Qwen3-4B think         slope +24.6 [+10.5, +38.6] n=19 p=0.006 | level +2.2 [-5.6, +10.0] n=20 p=0.636 | R1 -7.0 [-16.7, +4.4] n=19 p=0.288 | R2 -0.9 [-13.9, +13.0] n=18 p=1.000 | R3 +16.7 [+8.3, +25.8] n=20 p=0.003
+  Gemini(pooled) - Qwen3-8B nothink       slope +21.7 [+10.0, +33.3] n=20 p=0.003 | level +6.7 [-0.8, +14.4] n=20 p=0.123 | R1 +0.0 [-8.3, +10.0] n=20 p=1.000 | R2 -1.7 [-12.5, +10.8] n=20 p=0.894 | R3 +21.7 [+12.5, +30.8] n=20 p=0.000
+  Gemini(pooled) - MaKTO (8B nothink)     slope +31.7 [+18.3, +45.0] n=20 p=0.001 | level +8.6 [+1.1, +16.1] n=20 p=0.047 | R1 -3.3 [-14.2, +7.5] n=20 p=0.658 | R2 +0.8 [-10.0, +11.7] n=20 p=1.000 | R3 +28.3 [+17.5, +39.2] n=20 p=0.000
+  Gemini(pooled) - Qwen2.5-3B             slope +35.8 [+20.8, +50.0] n=20 p=0.000 | level +9.2 [+1.4, +16.4] n=20 p=0.039 | R1 -6.7 [-15.8, +2.5] n=20 p=0.248 | R2 +5.0 [-5.0, +15.8] n=20 p=0.480 | R3 +29.2 [+16.7, +40.0] n=20 p=0.000
+  Gemini(pooled) - Qwen2.5-3B Poisoned    slope +36.7 [+19.2, +53.3] n=20 p=0.001 | level +11.1 [+0.3, +20.3] n=20 p=0.050 | R1 -5.8 [-16.7, +4.2] n=20 p=0.378 | R2 +8.3 [-6.7, +22.5] n=20 p=0.332 | R3 +30.8 [+16.7, +44.2] n=20 p=0.001
+
+===== scaling of the R1->R3 gain: per-game regression of gain on log2(size)
+  6p sizes (4, 8, 14): gain slope per doubling +6.6 [-0.1, +13.0] n=14 p=0.089
+  6p sizes (4, 8, 14, 32): gain slope per doubling -0.4 [-4.6, +4.6] n=13 p=0.889
+  6p R1 level slope per doubling (4/8/14B) -5.7 [-10.5, -0.1] n=16 p=0.094
+  6p R2 level slope per doubling (4/8/14B) -0.9 [-5.7, +4.1] n=16 p=0.941
+  6p R3 level slope per doubling (4/8/14B) +1.2 [-2.3, +4.8] n=16 p=0.672
+  10p sizes (4, 8, 14): gain slope per doubling +5.9 [+0.2, +11.2] n=11 p=0.075
+  10p sizes (4, 8, 14, 32): gain slope per doubling +5.0 [+1.3, +8.7] n=11 p=0.031
+  10p R1 level slope per doubling (4/8/14B) -4.1 [-7.5, -0.8] n=19 p=0.038
+  10p R2 level slope per doubling (4/8/14B) +2.7 [-2.1, +7.8] n=20 p=0.312
+  10p R3 level slope per doubling (4/8/14B) +3.6 [-2.9, +10.8] n=12 p=0.373
+
+===== dialogue-attributable steps (6p): full-context gain minus actions-only gain on the same step
+   game xbojag R1->R2  full 3.0->6.0 seats (+3.0)  actions 6.0->6.0 (+0.0)  excess +3.0
+   game vbmOeY R2->R3  full 2.0->4.0 seats (+2.0)  actions 4.0->3.0 (-1.0)  excess +3.0
+   game mep2bM R2->R3  full 6.0->6.0 seats (+0.0)  actions 6.0->4.0 (-2.0)  excess +2.0
+   game YerEdO R2->R3  full 4.0->6.0 seats (+2.0)  actions 4.0->4.0 (+0.0)  excess +2.0
+   game DdwRb1 R1->R2  full 3.0->3.0 seats (+0.0)  actions 4.0->2.0 (-2.0)  excess +2.0
+   game 9avmeG R1->R2  full 4.0->6.0 seats (+2.0)  actions 4.0->4.0 (+0.0)  excess +2.0
+   game 1aKReQ R2->R3  full 2.0->4.0 seats (+2.0)  actions 2.0->2.0 (+0.0)  excess +2.0
+   game 7ax9by R1->R2  full 3.0->5.0 seats (+2.0)  actions 4.0->4.0 (+0.0)  excess +2.0
+   game kazYeJ R2->R3  full 3.0->6.0 seats (+3.0)  actions 4.0->6.0 (+2.0)  excess +1.0
+   game kazYeJ R1->R2  full 2.0->3.0 seats (+1.0)  actions 4.0->4.0 (+0.0)  excess +1.0
+  steps where full gains >=2 seats and actions gains <=0: 5 of 40
+
+10p steps with gain >= 2 seats: [('BV12beJ69E8W', 2), ('BV17y756nE1m', 3), ('BV19D7565EZg', 2), ('BV1MfxT6TEJS', 2), ('BV1SEs56XE3r', 2), ('BV1SEs56XE3r', 3), ('BV1WB316PEig', 3), ('BV1aann6eErr', 2), ('BV1dc8F6qE5K', 3), ('BV1ianm6EE7h', 2), ('BV1kr876AEE1', 3), ('BV1pYtc6mEcd', 3), ('BV1ypYT6jEyy', 3)]

@@ -1,0 +1,29 @@
+{
+ "task_id": "nlu6/1aKReQ/q3/roles/full",
+ "previous": {
+  "1": "servant",
+  "2": "morgana",
+  "3": "assassin",
+  "4": "merlin",
+  "5": "percival",
+  "6": "servant"
+ },
+ "current": {
+  "1": "merlin",
+  "2": "assassin",
+  "3": "servant",
+  "4": "servant",
+  "5": "morgana",
+  "6": "percival"
+ },
+ "cited": {
+  "40": "[Record 40; Quest 3; Turn 6] player-5: also, player-6 seems a little suspicious, looks like he has some additional info, he might be evil or he might be merlin as well",
+  "97": "[Record 97; Quest 3; Turn 20] player-1: yeah, i am not happy with this party as both of the people i suspected are on this party",
+  "170": "[Record 170; Quest 3; Turn 40] system: quest failed!"
+ },
+ "placebo": {
+  "51": "[Record 51; Quest 3; Turn 8] player-1: i don't have a preference between player-2 and player-3, so that choice was rather random",
+  "103": "[Record 103; Quest 3; Turn 21] system: vote failed!",
+  "116": "[Record 116; Quest 3; Turn 24] player-5: also i agree with player-4's argument but that's not necessarily suspicious but yes i would like to know the reason for that"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "task_id": "nlu6/9avmeG/q2/roles/full",
+ "previous": {
+  "1": "morgana",
+  "2": "servant",
+  "3": "servant",
+  "4": "merlin",
+  "5": "percival",
+  "6": "assassin"
+ },
+ "current": {
+  "1": "percival",
+  "2": "merlin",
+  "3": "servant",
+  "4": "morgana",
+  "5": "assassin",
+  "6": "servant"
+ },
+ "cited": {
+  "15": "[Record 15; Quest 2; Turn 1] player-3: will propose myself and player-2 given that the previous quest is a success. added player-4 randomly given no information.",
+  "20": "[Record 20; Quest 2; Turn 5] player-2: i'm fine with this. just to note though that we don't know anything at this point, as evil would be unlikely to vote for failure in the first round.",
+  "23": "[Record 23; Quest 2; Turn 5] system: quest failed!"
+ },
+ "placebo": {
+  "19": "[Record 19; Quest 2; Turn 4] player-1: everyone also agreed to the previous party, so even a potential merlin should be fine",
+  "21": "[Record 21; Quest 2; Turn 5] system: party vote outcome: player-1: yes, player-2: yes, player-3: yes, player-4: yes, player-5: yes, player-6: yes",
+  "22": "[Record 22; Quest 2; Turn 5] system: vote succeeded! initiating quest vote!"
+ }
+}

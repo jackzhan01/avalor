@@ -1,0 +1,29 @@
+{
+ "task_id": "nlu6/mep2bM/q2/roles/full",
+ "previous": {
+  "1": "morgana",
+  "2": "servant",
+  "3": "servant",
+  "4": "percival",
+  "5": "merlin",
+  "6": "assassin"
+ },
+ "current": {
+  "1": "servant",
+  "2": "morgana",
+  "3": "assassin",
+  "4": "percival",
+  "5": "merlin",
+  "6": "servant"
+ },
+ "cited": {
+  "30": "[Record 30; Quest 2; Turn 5] player-2: i'd suggest player-3 in the party instead of player-1",
+  "39": "[Record 39; Quest 2; Turn 7] system: party vote outcome: player-1: yes, player-2: no, player-3: no, player-4: yes, player-5: yes, player-6: yes",
+  "41": "[Record 41; Quest 2; Turn 7] system: quest succeeded!"
+ },
+ "placebo": {
+  "20": "[Record 20; Quest 2; Turn 1] player-4: let's get more info",
+  "29": "[Record 29; Quest 2; Turn 5] player-2: hmmm i do agree that player-5's analysis is a little weird",
+  "40": "[Record 40; Quest 2; Turn 7] system: vote succeeded! initiating quest vote!"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "task_id": "nlu6/YerEdO/q3/roles/full",
+ "previous": {
+  "1": "servant",
+  "2": "morgana",
+  "3": "percival",
+  "4": "merlin",
+  "5": "servant",
+  "6": "assassin"
+ },
+ "current": {
+  "1": "assassin",
+  "2": "servant",
+  "3": "servant",
+  "4": "merlin",
+  "5": "percival",
+  "6": "morgana"
+ },
+ "cited": {
+  "38": "[Record 38; Quest 3; Turn 7] system: party vote outcome: player-1: yes, player-2: no, player-3: no, player-4: no, player-5: yes, player-6: yes",
+  "73": "[Record 73; Quest 3; Turn 19] system: player-6 proposed a party: player-1, player-3, player-6, player-4",
+  "88": "[Record 88; Quest 3; Turn 24] system: quest failed!"
+ },
+ "placebo": {
+  "39": "[Record 39; Quest 3; Turn 7] system: vote failed!",
+  "40": "[Record 40; Quest 3; Turn 7] system: player-6 proposed a party: player-1, player-2, player-3, player-6",
+  "86": "[Record 86; Quest 3; Turn 24] system: party vote outcome: player-1: yes, player-2: yes, player-3: yes, player-4: yes, player-5: yes, player-6: yes"
+ }
+}

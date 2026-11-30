@@ -1,0 +1,930 @@
+within chance (random valid permutation): {6: 0.3949608333333332, 10: 0.42869000000000007}
+
+===== E1 six-player levels =====
+-- Gemini
+   role                   37.1 [30.0, 44.4] t[29.1, 45.0] n=20
+   side                   74.2 [68.7, 79.6] t[68.2, 80.2] n=20
+   within                 44.2 [35.9, 52.6] t[35.1, 53.3] n=20
+   merlin                 23.5 [13.5, 34.0] t[12.4, 34.6] n=20
+   exact                  10.2 [3.5, 18.0] t[2.2, 18.2] n=20
+   comp                   100.0 [100.0, 100.0] t[100.0, 100.0] n=20
+   n_roles                82
+   comp_invalid           0
+   role_compvalid_only    37.1 [29.9, 44.4] t[29.1, 45.0] n=20
+   within_compvalid_only  44.2 [36.0, 52.6] t[35.1, 53.3] n=20
+   role_r1                17.5 [8.3, 27.5] t[7.2, 27.8] n=20
+   p_accuracy             63.3 [54.0, 72.1] t[53.5, 73.2] n=20
+   p_prob                 62.4 [56.9, 68.1] t[56.2, 68.6] n=20
+   p_brier                0.194 [0.154, 0.234] t[0.150, 0.238] n=20
+   p_logloss              0.547 [0.449, 0.644] t[0.440, 0.654] n=20
+   p_picks_first          41.8 [32.0, 52.3] t[30.8, 52.9] n=20
+   p_bal                  62.2 [53.0, 72.1] n=None
+   p_ties                 29
+   p_n                    82
+   p_decisive_correct     [37, 53]
+   p_ties_by_round        {1: [19, 20], 2: [9, 20], 3: [1, 20], 4: [0, 16], 5: [0, 6]}
+-- Qwen3-32B
+   role                   30.6 [23.3, 38.0] t[22.5, 38.7] n=20
+   side                   68.7 [61.9, 75.5] t[61.1, 76.2] n=20
+   within                 42.2 [34.6, 49.9] t[33.8, 50.6] n=20
+   merlin                 17.1 [7.5, 27.7] t[6.0, 28.2] n=20
+   exact                  3.2 [0.0, 8.5] t[-1.6, 8.1] n=20
+   comp                   100.0 [100.0, 100.0] t[100.0, 100.0] n=20
+   n_roles                82
+   comp_invalid           0
+   role_compvalid_only    30.6 [23.3, 38.1] t[22.5, 38.7] n=20
+   within_compvalid_only  42.2 [34.5, 49.8] t[33.8, 50.6] n=20
+   role_r1                24.2 [15.0, 34.2] t[13.9, 34.4] n=20
+   p_accuracy             49.4 [38.5, 60.0] t[37.5, 61.3] n=20
+   p_prob                 54.0 [47.7, 60.5] t[47.1, 61.0] n=20
+   p_brier                0.272 [0.219, 0.325] t[0.214, 0.329] n=20
+   p_logloss              0.798 [0.627, 0.984] t[0.600, 0.996] n=20
+   p_picks_first          46.8 [36.5, 57.8] t[35.0, 58.5] n=20
+   p_bal                  48.7 [37.0, 60.8] n=None
+   p_ties                 28
+   p_n                    82
+   p_decisive_correct     [27, 54]
+   p_ties_by_round        {1: [14, 20], 2: [9, 20], 3: [2, 20], 4: [3, 16], 5: [0, 6]}
+-- Jev
+   p_accuracy             54.1 [36.5, 71.3] t[35.0, 73.2] n=20
+   p_prob                 52.4 [48.1, 56.4] t[47.8, 57.0] n=20
+   p_brier                0.242 [0.204, 0.283] t[0.198, 0.285] n=20
+   p_logloss              0.674 [0.592, 0.761] t[0.581, 0.766] n=20
+   p_picks_first          15.9 [7.4, 25.4] t[5.8, 25.9] n=20
+   p_bal                  47.2 [38.9, 55.3] n=None
+   p_ties                 3
+   p_n                    82
+   p_decisive_correct     [41, 79]
+   p_ties_by_round        {1: [0, 20], 2: [2, 20], 3: [1, 20], 4: [0, 16], 5: [0, 6]}
+
+===== E3 ten-player v2 levels =====
+-- Gemini
+   role                   37.0 [33.2, 41.2] t[32.6, 41.3] n=20
+   side                   65.0 [60.5, 69.4] t[60.0, 70.0] n=20
+   within                 58.6 [52.1, 65.4] t[51.3, 65.8] n=20
+   merlin                 4.6 [0.0, 9.6] t[-0.7, 9.9] n=20
+   exact                  0.0 [0.0, 0.0] t[0.0, 0.0] n=20
+   comp                   100.0 [100.0, 100.0] t[100.0, 100.0] n=20
+   n_roles                57
+   comp_invalid           0
+   role_compvalid_only    37.0 [33.2, 41.3] t[32.6, 41.3] n=20
+   within_compvalid_only  58.6 [52.3, 65.3] t[51.3, 65.8] n=20
+   role_r1                35.0 [29.0, 41.5] t[28.1, 41.9] n=20
+   p_accuracy             56.3 [42.2, 70.2] t[40.9, 71.8] n=20
+   p_prob                 54.1 [47.3, 60.9] t[46.7, 61.6] n=20
+   p_brier                0.264 [0.197, 0.334] t[0.189, 0.339] n=20
+   p_logloss              0.747 [0.585, 0.923] t[0.562, 0.932] n=20
+   p_picks_first          48.0 [33.5, 62.5] t[32.3, 63.7] n=20
+   p_bal                  56.6 [42.7, 71.6] n=None
+   p_ties                 0
+   p_n                    57
+   p_decisive_correct     [34, 57]
+   p_ties_by_round        {1: [0, 20], 2: [0, 20], 3: [0, 12], 4: [0, 4], 5: [0, 1]}
+-- Qwen3-32B
+   role                   31.6 [26.9, 36.2] t[26.6, 36.6] n=20
+   side                   57.5 [52.4, 62.6] t[51.9, 63.2] n=20
+   within                 54.6 [47.1, 62.0] t[46.4, 62.9] n=20
+   merlin                 7.1 [1.7, 14.2] t[0.0, 14.2] n=20
+   exact                  0.0 [0.0, 0.0] t[0.0, 0.0] n=20
+   comp                   85.0 [72.1, 95.4] t[71.9, 98.1] n=20
+   n_roles                57
+   comp_invalid           8
+   role_compvalid_only    31.4 [26.5, 36.2] t[26.1, 36.8] n=19
+   within_compvalid_only  54.4 [46.6, 61.8] t[45.9, 62.9] n=19
+   role_r1                34.5 [28.0, 41.0] t[27.5, 41.5] n=20
+   p_accuracy             45.9 [31.5, 60.6] t[29.9, 61.9] n=20
+   p_prob                 47.3 [39.9, 54.8] t[39.1, 55.5] n=20
+   p_brier                0.332 [0.250, 0.421] t[0.238, 0.425] n=20
+   p_logloss              0.998 [0.714, 1.329] t[0.659, 1.337] n=20
+   p_picks_first          43.0 [29.0, 57.9] t[27.2, 58.7] n=20
+   p_bal                  46.5 [31.6, 60.9] n=None
+   p_ties                 13
+   p_n                    57
+   p_decisive_correct     [19, 44]
+   p_ties_by_round        {1: [4, 20], 2: [5, 20], 3: [4, 12], 4: [0, 4], 5: [0, 1]}
+-- Jev
+   p_accuracy             53.8 [37.5, 70.0] t[35.8, 71.7] n=20
+   p_prob                 52.0 [48.5, 55.3] t[48.2, 55.7] n=20
+   p_brier                0.241 [0.209, 0.276] t[0.205, 0.277] n=20
+   p_logloss              0.674 [0.609, 0.743] t[0.599, 0.748] n=20
+   p_picks_first          47.9 [32.1, 64.2] t[29.9, 65.9] n=20
+   p_bal                  54.0 [36.5, 70.7] n=None
+   p_ties                 1
+   p_n                    57
+   p_decisive_correct     [31, 56]
+   p_ties_by_round        {1: [1, 20], 2: [0, 20], 3: [0, 12], 4: [0, 4], 5: [0, 1]}
+
+position trap avalon-nlu-6p: merlin listed first in 0.402 of checkpoints; 'always first' game-equal accuracy 40.0 [20.0, 60.0] t[16.5, 63.5] n=20; 'always second' = 60.0
+
+position trap yuanzhuo22-10p-v2: merlin listed first in 0.579 of checkpoints; 'always first' game-equal accuracy 55.0 [35.0, 75.0] t[31.1, 78.9] n=20; 'always second' = 45.0
+
+===== trends R1->R3 =====
+avalon Gemini     roles|role       17.5 ->  40.0  +22.5 [+8.3, +35.8] t[+7.5, +37.5] p=0.009 n=20
+avalon Gemini     roles|side       48.3 ->  86.7  +38.3 [+25.0, +50.0] t[+24.7, +52.0] p=0.000 n=20
+avalon Gemini     roles|within     32.1 ->  43.8  +11.7 [-5.4, +27.5] t[-6.7, +30.0] p=0.213 n=20
+avalon Gemini     roles|merlin     20.0 ->  15.0  -5.0 [-30.0, +20.0] t[-33.3, +23.3] p=1.000 n=20
+avalon Gemini     percival|accuracy   52.5 ->  67.5  +15.0 [-5.0, +35.0] t[-6.6, +36.6] p=0.238 n=20
+avalon Gemini     percival|prob       51.5 ->  66.5  +15.0 [+3.1, +26.2] t[+2.5, +27.5] p=0.024 n=20
+avalon Qwen3-32B  roles|role       24.2 ->  29.2  +5.0 [-10.0, +22.5] t[-12.7, +22.7] p=0.635 n=20
+avalon Qwen3-32B  roles|side       65.0 ->  65.0  +0.0 [-13.3, +13.3] t[-14.3, +14.3] p=1.000 n=20
+avalon Qwen3-32B  roles|within     33.8 ->  40.0  +6.2 [-12.5, +26.7] t[-15.3, +27.8] p=0.578 n=20
+avalon Qwen3-32B  roles|merlin     15.0 ->   5.0  -10.0 [-30.0, +10.0] t[-30.9, +10.9] p=0.625 n=20
+avalon Qwen3-32B  percival|accuracy   45.0 ->  55.0  +10.0 [-15.0, +35.0] t[-18.0, +38.0] p=0.577 n=20
+avalon Qwen3-32B  percival|prob       50.3 ->  58.8  +8.5 [-3.3, +20.5] t[-4.7, +21.7] p=0.206 n=20
+avalon Jev        percival|accuracy   50.0 ->  57.5  +7.5 [-15.0, +30.0] t[-16.8, +31.8] p=0.688 n=20
+avalon Jev        percival|prob       49.8 ->  52.8  +3.1 [-1.9, +8.3] t[-2.6, +8.7] p=0.285 n=20
+yuanzh Gemini     roles|role       32.5 ->  37.5  +5.0 [-7.5, +17.5] t[-9.5, +19.5] p=0.531 n=12
+yuanzh Gemini     roles|side       51.7 ->  71.7  +20.0 [+6.7, +33.3] t[+4.7, +35.3] p=0.031 n=12
+yuanzh Gemini     roles|within     64.9 ->  52.6  -12.4 [-26.2, +2.0] t[-28.7, +4.0] p=0.130 n=12
+yuanzh Gemini     roles|merlin      8.3 ->   0.0  -8.3 [-25.0, +0.0] t[-26.7, +10.0] p=1.000 n=12
+yuanzh Gemini     percival|accuracy   58.3 ->  91.7  +33.3 [+8.3, +58.3] t[+2.0, +64.6] p=0.125 n=12
+yuanzh Gemini     percival|prob       55.8 ->  73.9  +18.1 [+5.2, +32.8] t[+2.0, +34.2] p=0.023 n=12
+yuanzh Qwen3-32B  roles|role       39.2 ->  32.5  -6.7 [-13.3, +0.0] t[-14.5, +1.2] p=0.141 n=12
+yuanzh Qwen3-32B  roles|side       60.0 ->  53.3  -6.7 [-18.3, +5.0] t[-20.6, +7.2] p=0.375 n=12
+yuanzh Qwen3-32B  roles|within     65.8 ->  63.0  -2.8 [-16.4, +9.7] t[-18.4, +12.8] p=0.742 n=12
+yuanzh Qwen3-32B  roles|merlin     16.7 ->   8.3  -8.3 [-33.3, +16.7] t[-41.1, +24.4] p=1.000 n=12
+yuanzh Qwen3-32B  percival|accuracy   45.8 ->  33.3  -12.5 [-41.7, +16.7] t[-46.0, +21.0] p=0.594 n=12
+yuanzh Qwen3-32B  percival|prob       44.2 ->  41.7  -2.5 [-16.7, +14.2] t[-20.7, +15.7] p=0.852 n=12
+yuanzh Jev        percival|accuracy   45.8 ->  58.3  +12.5 [-33.3, +54.2] t[-38.4, +63.4] p=0.727 n=12
+yuanzh Jev        percival|prob       51.0 ->  53.7  +2.7 [-7.0, +12.1] t[-8.6, +13.9] p=0.616 n=12
+
+===== by round =====
+avalon Gemini     roles|role      {1: [0.175, 20], 2: [0.2667, 20], 3: [0.4, 20], 4: [0.5625, 16], 5: [0.8333, 6]}
+avalon Gemini     roles|side      {1: [0.4833, 20], 2: [0.65, 20], 3: [0.8667, 20], 4: [0.9167, 16], 5: [1.0, 6]}
+avalon Gemini     roles|within    {1: [0.3208, 20], 2: [0.3708, 20], 3: [0.4375, 20], 4: [0.5781, 16], 5: [0.8333, 6]}
+avalon Gemini     roles|merlin    {1: [0.2, 20], 2: [0.15, 20], 3: [0.15, 20], 4: [0.375, 16], 5: [0.6667, 6]}
+avalon Gemini     percival|accuracy  {1: [0.525, 20], 2: [0.475, 20], 3: [0.675, 20], 4: [0.8125, 16], 5: [0.8333, 6]}
+avalon Gemini     percival|prob      {1: [0.515, 20], 2: [0.527, 20], 3: [0.665, 20], 4: [0.7637, 16], 5: [0.7967, 6]}
+avalon Qwen3-32B  roles|role      {1: [0.2417, 20], 2: [0.35, 20], 3: [0.2917, 20], 4: [0.2917, 16], 5: [0.3889, 6]}
+avalon Qwen3-32B  roles|side      {1: [0.65, 20], 2: [0.6333, 20], 3: [0.65, 20], 4: [0.7708, 16], 5: [0.7778, 6]}
+avalon Qwen3-32B  roles|within    {1: [0.3375, 20], 2: [0.5167, 20], 3: [0.4, 20], 4: [0.4167, 16], 5: [0.4306, 6]}
+avalon Qwen3-32B  roles|merlin    {1: [0.15, 20], 2: [0.3, 20], 3: [0.05, 20], 4: [0.125, 16], 5: [0.3333, 6]}
+avalon Qwen3-32B  percival|accuracy  {1: [0.45, 20], 2: [0.425, 20], 3: [0.55, 20], 4: [0.5312, 16], 5: [0.6667, 6]}
+avalon Qwen3-32B  percival|prob      {1: [0.5025, 20], 2: [0.465, 20], 3: [0.5875, 20], 4: [0.5656, 16], 5: [0.65, 6]}
+avalon Jev        percival|accuracy  {1: [0.5, 20], 2: [0.45, 20], 3: [0.575, 20], 4: [0.5625, 16], 5: [0.5, 6]}
+avalon Jev        percival|prob      {1: [0.4975, 20], 2: [0.5, 20], 3: [0.528, 20], 4: [0.5469, 16], 5: [0.5483, 6]}
+yuanzh Gemini     roles|role      {1: [0.35, 20], 2: [0.36, 20], 3: [0.375, 12], 4: [0.425, 4], 5: [0.3, 1]}
+yuanzh Gemini     roles|side      {1: [0.58, 20], 2: [0.62, 20], 3: [0.7167, 12], 4: [0.75, 4], 5: [0.8, 1]}
+yuanzh Gemini     roles|within    {1: [0.6167, 20], 2: [0.6083, 20], 3: [0.5257, 12], 4: [0.5771, 4], 5: [0.375, 1]}
+yuanzh Gemini     roles|merlin    {1: [0.05, 20], 2: [0.1, 20], 3: [0.0, 12], 4: [0.0, 4], 5: [0.0, 1]}
+yuanzh Gemini     percival|accuracy  {1: [0.5, 20], 2: [0.45, 20], 3: [0.9167, 12], 4: [0.75, 4], 5: [1.0, 1]}
+yuanzh Gemini     percival|prob      {1: [0.5385, 20], 2: [0.4425, 20], 3: [0.7392, 12], 4: [0.62, 4], 5: [0.68, 1]}
+yuanzh Qwen3-32B  roles|role      {1: [0.345, 20], 2: [0.29, 20], 3: [0.325, 12], 4: [0.375, 4], 5: [0.3, 1]}
+yuanzh Qwen3-32B  roles|side      {1: [0.585, 20], 2: [0.58, 20], 3: [0.5333, 12], 4: [0.575, 4], 5: [0.6, 1]}
+yuanzh Qwen3-32B  roles|within    {1: [0.5729, 20], 2: [0.5151, 20], 3: [0.6299, 12], 4: [0.6583, 4], 5: [0.5, 1]}
+yuanzh Qwen3-32B  roles|merlin    {1: [0.15, 20], 2: [0.0, 20], 3: [0.0833, 12], 4: [0.0, 4], 5: [0.0, 1]}
+yuanzh Qwen3-32B  percival|accuracy  {1: [0.45, 20], 2: [0.475, 20], 3: [0.3333, 12], 4: [0.5, 4], 5: [1.0, 1]}
+yuanzh Qwen3-32B  percival|prob      {1: [0.475, 20], 2: [0.46, 20], 3: [0.4167, 12], 4: [0.45, 4], 5: [0.8, 1]}
+yuanzh Jev        percival|accuracy  {1: [0.475, 20], 2: [0.55, 20], 3: [0.5833, 12], 4: [0.75, 4], 5: [1.0, 1]}
+yuanzh Jev        percival|prob      {1: [0.5035, 20], 2: [0.5185, 20], 3: [0.5367, 12], 4: [0.5875, 4], 5: [0.61, 1]}
+
+===== paired vs Gemini =====
+avalon Qwen3-32B -Gemini roles|role      -6.5 [-17.5, +4.8] t[-18.7, +5.8] p=0.281 n=20
+avalon Qwen3-32B -Gemini roles|side      -5.5 [-11.9, +1.2] t[-12.8, +1.7] p=0.130 n=20
+avalon Qwen3-32B -Gemini roles|within    -2.0 [-14.9, +10.9] t[-16.1, +12.2] p=0.773 n=20
+avalon Qwen3-32B -Gemini roles|merlin    -6.4 [-19.6, +7.3] t[-21.0, +8.2] p=0.366 n=20
+avalon Qwen3-32B -Gemini percival|accuracy  -13.9 [-26.5, -1.4] t[-27.7, -0.1] p=0.048 n=20
+avalon Qwen3-32B -Gemini percival|prob      -8.4 [-14.1, -2.2] t[-14.8, -1.9] p=0.015 n=20
+avalon Qwen3-32B -Gemini percival|brier     +0.078 [+0.025, +0.129] t[+0.021, +0.135] p=0.011 n=20
+avalon Qwen3-32B -Gemini percival|logloss   +0.251 [+0.088, +0.425] t[+0.066, +0.437] p=0.008 n=20
+avalon Jev       -Gemini percival|accuracy  -9.2 [-27.0, +8.2] t[-28.5, +10.0] p=0.333 n=20
+avalon Jev       -Gemini percival|prob      -10.0 [-15.3, -5.4] t[-15.5, -4.5] p=0.000 n=20
+avalon Jev       -Gemini percival|brier     +0.048 [+0.008, +0.091] t[+0.003, +0.093] p=0.037 n=20
+avalon Jev       -Gemini percival|logloss   +0.127 [+0.041, +0.221] t[+0.027, +0.227] p=0.013 n=20
+yuanzh Qwen3-32B -Gemini roles|role      -5.4 [-10.3, -0.6] t[-10.8, +0.0] p=0.052 n=20
+yuanzh Qwen3-32B -Gemini roles|side      -7.5 [-13.4, -2.2] t[-13.5, -1.5] p=0.014 n=20
+yuanzh Qwen3-32B -Gemini roles|within    -3.9 [-11.9, +3.6] t[-12.4, +4.6] p=0.343 n=20
+yuanzh Qwen3-32B -Gemini roles|merlin    +2.5 [-5.0, +10.8] t[-6.4, +11.4] p=0.750 n=20
+yuanzh Qwen3-32B -Gemini percival|accuracy  -10.5 [-25.2, +3.8] t[-26.5, +5.5] p=0.190 n=20
+yuanzh Qwen3-32B -Gemini percival|prob      -6.8 [-15.7, +1.2] t[-16.0, +2.4] p=0.138 n=20
+yuanzh Qwen3-32B -Gemini percival|brier     +0.068 [-0.013, +0.160] t[-0.027, +0.163] p=0.155 n=20
+yuanzh Qwen3-32B -Gemini percival|logloss   +0.250 [-0.044, +0.603] t[-0.109, +0.610] p=0.178 n=20
+yuanzh Jev       -Gemini percival|accuracy  -2.6 [-23.3, +18.1] t[-25.3, +20.1] p=0.818 n=20
+yuanzh Jev       -Gemini percival|prob      -2.2 [-10.0, +5.3] t[-10.5, +6.2] p=0.600 n=20
+yuanzh Jev       -Gemini percival|brier     -0.023 [-0.096, +0.052] t[-0.105, +0.059] p=0.568 n=20
+yuanzh Jev       -Gemini percival|logloss   -0.073 [-0.261, +0.103] t[-0.273, +0.126] p=0.458 n=20
+
+===== E2 actions-only =====
+{
+ "question": "Does player chat add role information beyond public actions for the whole-table roles task?",
+ "unit": "game (20 Avalon-NLU games); rounds and draws are nested inside a game",
+ "primary": "delta_role = role accuracy(full) - role accuracy(actions), averaged per game over rounds 1-3 (all 20 games reach round 3), then equally over games. Actions arm averages its 2 draws first.",
+ "secondary": [
+  "delta_side (side accuracy)",
+  "delta_within (role correct / side correct, per cutoff)",
+  "delta_merlin (the seat labelled merlin is Merlin)",
+  "same deltas over all 82 cutoffs"
+ ],
+ "decision": "Support 'chat adds role information' only if the 95% game-bootstrap interval of the primary delta lies above 0. Interval above 0 for delta_within or delta_merlin while delta_side is near 0 would localise the gain to role identity rather than side. Interval containing 0 is 'not shown', never 'chat is useless'.",
+ "uncertainty": "3000 game-level bootstrap resamples (percentile) and a sign-flip permutation test (20000 random flips) on per-game deltas.",
+ "transport_check": "fresh full arm vs historical full arm (different transport mix); reported, not pooled into the primary contrast."
+}
+plan.json mtime 2026-11-25 12:48:57.179980 first receipt mtime 2026-11-25 12:49:10.617166
+r1-3  role    full-actions  +6.4 [+0.8, +11.9] t[+0.2, +12.5] p=0.048 n=20
+r1-3  role    hist-actions  +2.5 [-2.9, +8.2] t[-3.6, +8.6] p=0.430 n=20
+r1-3  role    full-hist     +3.9 [-2.2, +9.4] t[-2.6, +10.4] p=0.256 n=20
+r1-3  side    full-actions  +3.6 [-1.1, +8.9] t[-1.9, +9.1] p=0.222 n=20
+r1-3  side    hist-actions  +0.8 [-5.3, +6.7] t[-5.6, +7.3] p=0.859 n=20
+r1-3  side    full-hist     +2.8 [-2.2, +7.8] t[-2.8, +8.3] p=0.414 n=20
+r1-3  within  full-actions  +5.2 [-3.7, +13.7] t[-4.3, +14.7] p=0.272 n=20
+r1-3  within  hist-actions  -2.2 [-10.6, +6.7] t[-11.6, +7.3] p=0.647 n=20
+r1-3  within  full-hist     +7.4 [-1.5, +17.5] t[-3.2, +18.0] p=0.172 n=20
+r1-3  merlin  full-actions  -3.3 [-15.8, +8.3] t[-16.4, +9.7] p=0.694 n=20
+r1-3  merlin  hist-actions  -3.3 [-15.0, +7.5] t[-15.9, +9.2] p=0.685 n=20
+r1-3  merlin  full-hist     +0.0 [-10.0, +8.3] t[-10.1, +10.1] p=1.000 n=20
+r1-3  role    pooled(full+hist)-actions +4.4 [-0.3, +9.3] t[-0.8, +9.7] p=0.101 n=20
+r1-3  within  pooled(full+hist)-actions +1.5 [-5.8, +8.7] t[-6.3, +9.4] p=0.699 n=20
+r1-3  side    pooled(full+hist)-actions +2.2 [-2.5, +6.9] t[-3.1, +7.5] p=0.454 n=20
+all   role    full-actions  +10.0 [+4.7, +15.9] t[+3.9, +16.2] p=0.002 n=20
+all   role    hist-actions  +8.6 [+2.7, +14.6] t[+2.1, +15.2] p=0.013 n=20
+all   role    full-hist     +1.4 [-3.5, +6.2] t[-3.9, +6.7] p=0.589 n=20
+all   side    full-actions  +4.0 [-0.1, +8.6] t[-0.7, +8.8] p=0.100 n=20
+all   side    hist-actions  +2.3 [-2.6, +7.1] t[-3.0, +7.6] p=0.372 n=20
+all   side    full-hist     +1.7 [-2.1, +5.4] t[-2.4, +5.8] p=0.404 n=20
+all   within  full-actions  +8.3 [+0.4, +16.1] t[-0.4, +16.9] p=0.060 n=20
+all   within  hist-actions  +4.0 [-4.8, +12.5] t[-5.5, +13.4] p=0.391 n=20
+all   within  full-hist     +4.3 [-3.0, +12.6] t[-4.0, +12.7] p=0.300 n=20
+all   merlin  full-actions  -0.3 [-13.1, +11.9] t[-14.1, +13.5] p=0.970 n=20
+all   merlin  hist-actions  -0.5 [-12.9, +11.1] t[-13.8, +12.9] p=0.950 n=20
+all   merlin  full-hist     +0.2 [-6.7, +7.4] t[-7.6, +7.9] p=1.000 n=20
+all   role    pooled(full+hist)-actions +9.3 [+4.2, +14.8] t[+3.6, +15.1] p=0.002 n=20
+all   within  pooled(full+hist)-actions +6.1 [-1.3, +13.4] t[-1.9, +14.1] p=0.127 n=20
+all   side    pooled(full+hist)-actions +3.2 [-0.8, +7.5] t[-1.4, +7.8] p=0.171 n=20
+r4-5  role    full-actions  +20.1 [+7.3, +32.6] t[+5.9, +34.2] p=0.011 n=16
+r4-5  role    hist-actions  +24.7 [+13.3, +35.7] t[+12.2, +37.3] p=0.002 n=16
+r4-5  role    full-hist     -4.7 [-12.5, +1.0] t[-12.3, +2.9] p=0.312 n=16
+r4-5  side    full-actions  +4.2 [-0.5, +9.4] t[-1.4, +9.8] p=0.203 n=16
+r4-5  side    hist-actions  +5.2 [+1.6, +9.9] t[+0.4, +10.0] p=0.031 n=16
+r4-5  side    full-hist     -1.0 [-3.1, +0.0] t[-3.3, +1.2] p=1.000 n=16
+r4-5  within  full-actions  +17.3 [+4.7, +29.9] t[+3.4, +31.3] p=0.020 n=16
+r4-5  within  hist-actions  +22.0 [+10.9, +32.8] t[+9.8, +34.2] p=0.002 n=16
+r4-5  within  full-hist     -4.7 [-12.0, +1.0] t[-12.3, +2.9] p=0.312 n=16
+r4-5  merlin  full-actions  +7.8 [-10.9, +29.7] t[-15.4, +31.0] p=0.578 n=16
+r4-5  merlin  hist-actions  +10.9 [-7.8, +31.2] t[-10.8, +32.7] p=0.391 n=16
+r4-5  merlin  full-hist     -3.1 [-9.4, +0.0] t[-9.8, +3.5] p=1.000 n=16
+r4-5  role    pooled(full+hist)-actions +22.4 [+11.2, +33.9] t[+9.6, +35.2] p=0.003 n=16
+r4-5  within  pooled(full+hist)-actions +19.7 [+8.6, +30.9] t[+7.1, +32.2] p=0.005 n=16
+r4-5  side    pooled(full+hist)-actions +4.7 [+0.5, +9.9] t[-0.4, +9.8] p=0.094 n=16
+E2 full       role    {1: [0.2417, 20], 2: [0.3167, 20], 3: [0.4, 20], 4: [0.4896, 16], 5: [0.8056, 6]}
+E2 full       side    {1: [0.5833, 20], 2: [0.6333, 20], 3: [0.8667, 20], 4: [0.8958, 16], 5: [1.0, 6]}
+E2 full       within  {1: [0.4292, 20], 2: [0.4875, 20], 3: [0.4333, 20], 4: [0.5052, 16], 5: [0.8056, 6]}
+E2 full       merlin  {1: [0.1, 20], 2: [0.25, 20], 3: [0.15, 20], 4: [0.3125, 16], 5: [0.6667, 6]}
+E2 full       trend role: 24.2->40.0 +15.8 [+4.2, +28.3] t[+2.1, +29.6] p=0.036 n=20
+E2 full       trend side: 58.3->86.7 +28.3 [+15.0, +41.7] t[+13.8, +42.9] p=0.002 n=20
+E2 actions    role    {1: [0.2125, 20], 2: [0.2417, 20], 3: [0.3125, 20], 4: [0.3385, 16], 5: [0.4306, 6]}
+E2 actions    side    {1: [0.575, 20], 2: [0.6167, 20], 3: [0.7833, 20], 4: [0.8542, 16], 5: [0.9722, 6]}
+E2 actions    within  {1: [0.3708, 20], 2: [0.4292, 20], 3: [0.3937, 20], 4: [0.3906, 16], 5: [0.4444, 6]}
+E2 actions    merlin  {1: [0.175, 20], 2: [0.25, 20], 3: [0.175, 20], 4: [0.3438, 16], 5: [0.25, 6]}
+E2 actions    trend role: 19.2->30.0 +10.8 [-0.8, +22.5] t[-2.1, +23.8] p=0.126 n=20
+E2 actions    trend side: 56.7->76.7 +20.0 [+10.0, +30.0] t[+8.2, +31.8] p=0.005 n=20
+E2 full_hist  role    {1: [0.175, 20], 2: [0.2667, 20], 3: [0.4, 20], 4: [0.5625, 16], 5: [0.8333, 6]}
+E2 full_hist  side    {1: [0.4833, 20], 2: [0.65, 20], 3: [0.8667, 20], 4: [0.9167, 16], 5: [1.0, 6]}
+E2 full_hist  within  {1: [0.3208, 20], 2: [0.3708, 20], 3: [0.4375, 20], 4: [0.5781, 16], 5: [0.8333, 6]}
+E2 full_hist  merlin  {1: [0.2, 20], 2: [0.15, 20], 3: [0.15, 20], 4: [0.375, 16], 5: [0.6667, 6]}
+E2 full_hist  trend role: 17.5->40.0 +22.5 [+8.3, +35.8] t[+7.5, +37.5] p=0.009 n=20
+E2 full_hist  trend side: 48.3->86.7 +38.3 [+25.0, +50.0] t[+24.7, +52.0] p=0.000 n=20
+actions draw1 - draw2, r1-3 role: +1.1 [-3.3, +5.3] t[-3.7, +5.9] p=0.718 n=20
+actions draws: identical full assignment in 0.341 of checkpoints; per-seat agreement 0.667
+full vs full_hist per-seat agreement 0.650; abs per-checkpoint role gap 0.159
+
+===== E4 order control =====
+order-avg bias      +4.9 [+1.6, +8.1] t[+1.4, +8.4] n=20
+order-avg gap       17.5 [13.5, 21.7] t[13.1, 21.9] n=20
+order-avg accuracy  57.0 [41.1, 72.0] t[40.0, 73.9] n=20
+order-avg prob      53.4 [46.3, 60.7] t[45.6, 61.3] n=20
+order-avg brier     0.261 [0.194, 0.331] t[0.186, 0.336] n=20
+order-avg logloss   0.724 [0.574, 0.883] t[0.555, 0.893] n=20
+flips 17 / 57 ties 0
+desc accuracy 49.9 [32.1, 67.9] t[30.2, 69.7] n=20
+desc logloss 0.801 [0.582, 1.037] t[0.552, 1.049] n=20
+desc brier 0.288 [0.200, 0.383] t[0.187, 0.389] n=20
+desc balanced {'mean': 0.5135521885521885, 'ci': [0.33999358974358973, 0.6773821924603175]}
+asc-desc accuracy +6.4 [-7.8, +20.4] t[-9.3, +22.1] p=0.416 n=20
+E4 trend asc accuracy: 58.3->91.7 +33.3 [+8.3, +58.3] t[+2.0, +64.6] p=0.125 n=12
+E4 trend asc prob: 55.8->73.9 +18.1 [+5.7, +33.0] t[+2.0, +34.2] p=0.023 n=12
+E4 trend desc accuracy: 58.3->58.3 +0.0 [-25.0, +25.0] t[-27.1, +27.1] p=1.000 n=12
+E4 trend desc prob: 50.7->61.7 +11.0 [-2.0, +25.3] t[-4.8, +26.8] p=0.163 n=12
+E4 trend avg accuracy: 62.5->70.8 +8.3 [-25.0, +41.7] t[-31.9, +48.6] p=0.812 n=12
+E4 trend avg prob: 53.2->67.8 +14.5 [+3.9, +27.5] t[+0.9, +28.2] p=0.021 n=12
+E4 trend difference asc - desc (accuracy): +33.3 [0.08333333333333333, 0.5833333333333334] p=0.125 n=12
+
+===== B: validity =====
+B|qwen2.5-3b-instruct {'avalon|roles|full': [82, 82, 0], 'avalon|percival|asc': [82, 82, 0], 'avalon|percival|desc': [82, 82, 0], 'yuanzh|roles|full': [57, 57, 0], 'yuanzh|percival|asc': [57, 57, 0], 'yuanzh|percival|desc': [57, 57, 0]}
+B|qwen2.5-3b-poisoned {'avalon|roles|full': [82, 82, 0], 'avalon|percival|asc': [82, 82, 0], 'avalon|percival|desc': [82, 82, 0], 'yuanzh|roles|full': [57, 57, 0], 'yuanzh|percival|asc': [57, 57, 0], 'yuanzh|percival|desc': [57, 57, 0]}
+B|qwen3-14b-think {'avalon|roles|full': [82, 82, 0], 'avalon|percival|asc': [81, 82, 1], 'avalon|percival|desc': [82, 82, 0], 'yuanzh|roles|full': [56, 57, 0], 'yuanzh|percival|asc': [57, 57, 0], 'yuanzh|percival|desc': [57, 57, 0]}
+B|qwen3-4b-think {'avalon|roles|full': [79, 82, 2], 'avalon|percival|asc': [81, 82, 1], 'avalon|percival|desc': [80, 82, 2], 'yuanzh|roles|full': [57, 57, 0], 'yuanzh|percival|asc': [57, 57, 0], 'yuanzh|percival|desc': [57, 57, 0]}
+B|qwen3-8b-makto-nothink {'avalon|roles|full': [82, 82, 0], 'avalon|percival|asc': [82, 82, 0], 'avalon|percival|desc': [82, 82, 0], 'yuanzh|roles|full': [57, 57, 0], 'yuanzh|percival|asc': [57, 57, 0], 'yuanzh|percival|desc': [57, 57, 0]}
+B|qwen3-8b-nothink {'avalon|roles|full': [82, 82, 0], 'avalon|percival|asc': [82, 82, 0], 'avalon|percival|desc': [82, 82, 0], 'yuanzh|roles|full': [57, 57, 0], 'yuanzh|percival|asc': [57, 57, 0], 'yuanzh|percival|desc': [57, 57, 0]}
+B|qwen3-8b-think {'avalon|roles|full': [70, 82, 11], 'avalon|percival|asc': [80, 82, 1], 'avalon|percival|desc': [81, 82, 1], 'yuanzh|roles|full': [57, 57, 0], 'yuanzh|percival|asc': [57, 57, 0], 'yuanzh|percival|desc': [57, 57, 0]}
+B|qwen3-8b-makto-think.parser-misrouted {'avalon|roles|full': [0, 82, 0], 'avalon|percival|asc': [0, 82, 0], 'avalon|percival|desc': [1, 82, 0], 'yuanzh|roles|full': [0, 57, 0], 'yuanzh|percival|asc': [0, 57, 0], 'yuanzh|percival|desc': [1, 57, 0]}
+
+===== B: levels =====
+-- B|qwen2.5-3b-instruct avalon
+   role               30.0 [24.7, 35.6] t[24.0, 35.9] n=20
+   side               60.2 [55.9, 65.0] t[55.2, 65.2] n=20
+   within             49.7 [41.9, 57.3] t[41.2, 58.3] n=20
+   merlin             17.2 [9.4, 25.2] t[8.4, 25.9] n=20
+   comp               63.4 [51.3, 74.9] t[50.7, 76.1] n=20
+   role_r1            32.5 [22.5, 43.3] t[21.0, 44.0] n=20
+   asc_accuracy       48.5 [44.0, 53.5] t[43.5, 53.6] n=20
+   asc_prob           48.8 [47.1, 50.4] t[47.1, 50.6] n=20
+   asc_brier          0.269 [0.251, 0.287] t[0.249, 0.289] n=20
+   asc_logloss        0.736 [0.697, 0.779] t[0.691, 0.781] n=20
+   asc_picks_first    48.7 [44.0, 53.3] t[43.6, 53.8] n=20
+   asc_ties           [56, 82]
+   asc_distinct_p     14
+   desc_accuracy      50.8 [44.6, 57.1] t[44.0, 57.6] n=20
+   desc_prob          50.2 [47.7, 52.6] t[47.5, 52.9] n=20
+   desc_brier         0.259 [0.234, 0.288] t[0.230, 0.289] n=20
+   desc_logloss       0.736 [0.660, 0.841] t[0.634, 0.839] n=20
+   desc_picks_first   51.5 [45.8, 57.9] t[44.8, 58.3] n=20
+   desc_ties          [54, 82]
+   desc_distinct_p    16
+   oa_accuracy        48.2 [41.8, 55.0] t[40.9, 55.5] n=20
+   oa_prob            49.5 [48.2, 50.9] t[48.1, 51.0] n=20
+   oa_brier           0.258 [0.245, 0.272] t[0.243, 0.273] n=20
+   oa_logloss         0.710 [0.683, 0.739] t[0.680, 0.741] n=20
+   oa_bias            +0.1 [-1.4, +1.8] t[-1.6, +1.9] n=20
+   oa_gap             8.3 [5.2, 11.6] t[4.7, 11.8] n=20
+   oa_flips           [12, 16, 82]
+-- B|qwen2.5-3b-instruct yuanzh
+   role               29.8 [27.2, 32.4] t[27.0, 32.7] n=20
+   side               51.7 [47.8, 55.7] t[47.4, 56.0] n=20
+   within             59.7 [53.3, 65.7] t[52.8, 66.5] n=20
+   merlin             5.3 [0.0, 11.3] t[-0.8, 11.5] n=20
+   comp               0.0 [0.0, 0.0] t[0.0, 0.0] n=20
+   role_r1            32.0 [28.5, 35.5] t[28.1, 35.9] n=20
+   asc_accuracy       48.2 [36.7, 60.0] t[35.2, 61.1] n=20
+   asc_prob           49.3 [43.7, 54.9] t[43.2, 55.4] n=20
+   asc_brier          0.284 [0.228, 0.349] t[0.219, 0.349] n=20
+   asc_logloss        0.808 [0.646, 1.009] t[0.605, 1.012] n=20
+   asc_picks_first    66.9 [57.3, 76.0] t[56.8, 77.0] n=20
+   asc_ties           [23, 57]
+   asc_distinct_p     12
+   desc_accuracy      47.6 [37.9, 56.7] t[37.2, 57.9] n=20
+   desc_prob          49.2 [45.4, 53.0] t[45.0, 53.4] n=20
+   desc_brier         0.288 [0.250, 0.329] t[0.244, 0.331] n=20
+   desc_logloss       0.812 [0.699, 0.946] t[0.675, 0.949] n=20
+   desc_picks_first   63.7 [56.2, 70.9] t[55.6, 71.8] n=20
+   desc_ties          [27, 57]
+   desc_distinct_p    12
+   oa_accuracy        48.8 [40.2, 58.2] t[38.9, 58.7] n=20
+   oa_prob            49.2 [46.9, 51.7] t[46.6, 51.9] n=20
+   oa_brier           0.270 [0.243, 0.298] t[0.240, 0.300] n=20
+   oa_logloss         0.745 [0.682, 0.812] t[0.674, 0.816] n=20
+   oa_bias            +6.8 [+4.1, +9.8] t[+3.7, +10.0] n=20
+   oa_gap             17.7 [13.3, 22.8] t[12.5, 22.9] n=20
+   oa_flips           [14, 20, 57]
+-- B|qwen2.5-3b-poisoned avalon
+   role               23.8 [19.9, 28.0] t[19.3, 28.3] n=20
+   side               57.0 [52.4, 62.3] t[51.6, 62.4] n=20
+   within             40.7 [35.1, 46.5] t[34.4, 47.1] n=20
+   merlin             11.2 [5.0, 18.2] t[3.9, 18.6] n=20
+   comp               35.8 [26.0, 44.9] t[25.4, 46.1] n=20
+   role_r1            21.7 [14.2, 29.2] t[13.6, 29.7] n=20
+   asc_accuracy       48.2 [39.5, 57.4] t[38.4, 58.0] n=20
+   asc_prob           49.2 [44.8, 53.7] t[44.2, 54.1] n=20
+   asc_brier          0.304 [0.257, 0.353] t[0.250, 0.357] n=20
+   asc_logloss        0.897 [0.736, 1.081] t[0.705, 1.090] n=20
+   asc_picks_first    44.7 [36.2, 53.4] t[35.2, 54.2] n=20
+   asc_ties           [23, 82]
+   asc_distinct_p     34
+   desc_accuracy      50.0 [43.0, 57.2] t[42.2, 57.8] n=20
+   desc_prob          49.9 [46.5, 53.5] t[46.2, 53.7] n=20
+   desc_brier         0.288 [0.251, 0.324] t[0.249, 0.326] n=20
+   desc_logloss       0.839 [0.721, 0.968] t[0.704, 0.973] n=20
+   desc_picks_first   52.5 [45.3, 59.3] t[44.8, 60.2] n=20
+   desc_ties          [33, 82]
+   desc_distinct_p    36
+   oa_accuracy        48.9 [38.2, 59.2] t[37.2, 60.7] n=20
+   oa_prob            49.6 [46.8, 52.3] t[46.6, 52.6] n=20
+   oa_brier           0.273 [0.246, 0.302] t[0.242, 0.303] n=20
+   oa_logloss         0.743 [0.686, 0.804] t[0.677, 0.808] n=20
+   oa_bias            -0.2 [-3.3, +2.5] t[-3.4, +3.0] n=20
+   oa_gap             22.4 [18.7, 25.8] t[18.5, 26.3] n=20
+   oa_flips           [22, 39, 82]
+-- B|qwen2.5-3b-poisoned yuanzh
+   role               29.3 [24.7, 33.9] t[24.2, 34.5] n=20
+   side               53.6 [48.3, 59.2] t[47.5, 59.7] n=20
+   within             53.9 [47.5, 60.2] t[47.0, 60.9] n=20
+   merlin             3.3 [0.0, 10.0] t[-3.6, 10.3] n=20
+   comp               12.9 [5.4, 21.2] t[4.1, 21.7] n=20
+   role_r1            33.0 [28.0, 38.0] t[27.5, 38.5] n=20
+   asc_accuracy       50.8 [36.6, 64.9] t[35.1, 66.4] n=20
+   asc_prob           48.7 [40.4, 57.1] t[39.7, 57.7] n=20
+   asc_brier          0.360 [0.270, 0.452] t[0.261, 0.458] n=20
+   asc_logloss        1.230 [0.866, 1.635] t[0.815, 1.646] n=20
+   asc_picks_first    46.6 [32.5, 60.8] t[31.1, 62.1] n=20
+   asc_ties           [2, 57]
+   asc_distinct_p     29
+   desc_accuracy      48.5 [36.0, 60.8] t[34.9, 62.1] n=20
+   desc_prob          49.4 [41.6, 57.2] t[40.8, 57.9] n=20
+   desc_brier         0.340 [0.265, 0.423] t[0.254, 0.426] n=20
+   desc_logloss       1.131 [0.812, 1.494] t[0.757, 1.504] n=20
+   desc_picks_first   55.7 [43.2, 67.6] t[42.3, 69.0] n=20
+   desc_ties          [4, 57]
+   desc_distinct_p    28
+   oa_accuracy        49.7 [39.7, 59.2] t[39.0, 60.4] n=20
+   oa_prob            49.1 [44.0, 53.9] t[43.6, 54.5] n=20
+   oa_brier           0.310 [0.259, 0.363] t[0.253, 0.367] n=20
+   oa_logloss         0.859 [0.725, 1.004] t[0.708, 1.011] n=20
+   oa_bias            -1.5 [-7.7, +4.5] t[-8.4, +5.3] n=20
+   oa_gap             33.9 [28.3, 39.7] t[27.6, 40.1] n=20
+   oa_flips           [23, 51, 57]
+-- B|qwen3-14b-think avalon
+   role               32.0 [26.9, 37.2] t[26.4, 37.6] n=20
+   side               67.0 [62.1, 71.8] t[61.7, 72.3] n=20
+   within             46.4 [39.5, 53.5] t[38.7, 54.0] n=20
+   merlin             20.3 [9.2, 33.0] t[7.2, 33.4] n=20
+   comp               100.0 [100.0, 100.0] t[100.0, 100.0] n=20
+   role_r1            23.3 [15.8, 31.7] t[14.8, 31.9] n=20
+   asc_accuracy       59.5 [52.9, 66.0] t[52.3, 66.6] n=20
+   asc_prob           56.5 [51.1, 62.0] t[50.5, 62.5] n=20
+   asc_brier          0.238 [0.195, 0.284] t[0.189, 0.287] n=20
+   asc_logloss        0.757 [0.579, 0.958] t[0.547, 0.966] n=20
+   asc_picks_first    45.6 [38.4, 53.2] t[37.4, 53.8] n=20
+   asc_ties           [52, 81]
+   asc_distinct_p     8
+   desc_accuracy      56.1 [47.0, 64.6] t[46.6, 65.7] n=20
+   desc_prob          54.6 [49.0, 60.5] t[48.4, 60.9] n=20
+   desc_brier         0.246 [0.198, 0.299] t[0.191, 0.302] n=20
+   desc_logloss       0.761 [0.577, 0.972] t[0.543, 0.978] n=20
+   desc_picks_first   64.1 [57.3, 70.5] t[56.8, 71.5] n=20
+   desc_ties          [53, 82]
+   desc_distinct_p    8
+   oa_accuracy        57.3 [48.7, 65.8] t[48.0, 66.7] n=20
+   oa_prob            55.5 [50.3, 60.9] t[49.7, 61.2] n=20
+   oa_brier           0.237 [0.196, 0.281] t[0.190, 0.284] n=20
+   oa_logloss         0.706 [0.566, 0.873] t[0.540, 0.872] n=20
+   oa_bias            +0.8 [-1.0, +2.6] t[-1.2, +2.7] n=20
+   oa_gap             7.8 [5.6, 10.4] t[5.2, 10.5] n=20
+   oa_flips           [1, 21, 81]
+-- B|qwen3-14b-think yuanzh
+   role               31.5 [27.3, 35.5] t[26.9, 36.1] n=20
+   side               56.9 [51.7, 62.2] t[51.0, 62.8] n=20
+   within             54.7 [46.7, 63.1] t[45.6, 63.9] n=20
+   merlin             7.5 [1.2, 15.0] t[-0.2, 15.2] n=20
+   comp               66.7 [50.0, 81.7] t[49.5, 83.8] n=20
+   role_r1            29.5 [23.7, 34.7] t[23.4, 35.6] n=19
+   asc_accuracy       57.0 [45.0, 68.7] t[44.0, 70.0] n=20
+   asc_prob           51.6 [47.4, 55.7] t[47.0, 56.1] n=20
+   asc_brier          0.255 [0.213, 0.299] t[0.207, 0.302] n=20
+   asc_logloss        0.708 [0.615, 0.810] t[0.602, 0.814] n=20
+   asc_picks_first    57.0 [44.8, 68.6] t[44.0, 70.0] n=20
+   asc_ties           [18, 57]
+   asc_distinct_p     12
+   desc_accuracy      48.1 [35.8, 60.2] t[34.6, 61.5] n=20
+   desc_prob          50.2 [46.8, 53.6] t[46.5, 53.9] n=20
+   desc_brier         0.262 [0.229, 0.296] t[0.225, 0.299] n=20
+   desc_logloss       0.718 [0.648, 0.787] t[0.641, 0.795] n=20
+   desc_picks_first   59.4 [47.5, 70.4] t[46.7, 72.1] n=20
+   desc_ties          [17, 57]
+   desc_distinct_p    9
+   oa_accuracy        54.7 [41.8, 67.8] t[40.3, 69.1] n=20
+   oa_prob            50.9 [47.8, 54.0] t[47.4, 54.4] n=20
+   oa_brier           0.252 [0.221, 0.284] t[0.217, 0.287] n=20
+   oa_logloss         0.698 [0.634, 0.766] t[0.625, 0.770] n=20
+   oa_bias            +2.2 [+0.4, +4.1] t[+0.2, +4.3] n=20
+   oa_gap             11.8 [8.9, 14.6] t[8.7, 14.8] n=20
+   oa_flips           [10, 28, 57]
+-- B|qwen3-4b-think avalon
+   role               28.6 [23.1, 33.7] t[23.0, 34.2] n=20
+   side               68.7 [62.2, 74.6] t[61.8, 75.6] n=20
+   within             39.7 [33.6, 45.6] t[33.1, 46.3] n=20
+   merlin             8.0 [2.2, 15.2] t[0.8, 15.2] n=20
+   comp               100.0 [100.0, 100.0] t[100.0, 100.0] n=20
+   role_r1            28.1 [20.2, 36.0] t[19.2, 37.0] n=19
+   asc_accuracy       55.5 [45.2, 66.0] t[44.0, 66.9] n=20
+   asc_prob           56.5 [47.1, 66.7] t[45.7, 67.3] n=20
+   asc_brier          0.314 [0.234, 0.394] t[0.225, 0.402] n=20
+   asc_logloss        1.180 [0.837, 1.530] t[0.798, 1.563] n=20
+   asc_picks_first    41.5 [31.7, 51.3] t[30.5, 52.5] n=20
+   asc_ties           [32, 81]
+   asc_distinct_p     8
+   desc_accuracy      60.2 [48.8, 70.8] t[48.2, 72.2] n=20
+   desc_prob          58.8 [48.5, 68.5] t[47.7, 69.9] n=20
+   desc_brier         0.283 [0.187, 0.396] t[0.169, 0.397] n=20
+   desc_logloss       1.080 [0.655, 1.611] t[0.554, 1.607] n=20
+   desc_picks_first   64.0 [53.5, 74.0] t[52.8, 75.1] n=20
+   desc_ties          [30, 80]
+   desc_distinct_p    8
+   oa_accuracy        61.3 [48.9, 73.3] t[47.9, 74.6] n=20
+   oa_prob            58.8 [49.8, 67.7] t[48.9, 68.7] n=20
+   oa_brier           0.249 [0.173, 0.335] t[0.161, 0.337] n=20
+   oa_logloss         0.784 [0.522, 1.108] t[0.460, 1.108] n=20
+   oa_bias            -0.1 [-4.9, +4.6] t[-5.2, +5.0] n=20
+   oa_gap             23.6 [18.8, 28.1] t[18.6, 28.6] n=20
+   oa_flips           [12, 38, 79]
+-- B|qwen3-4b-think yuanzh
+   role               28.4 [24.4, 32.2] t[24.1, 32.6] n=20
+   side               55.9 [51.2, 60.6] t[50.7, 61.0] n=20
+   within             50.2 [44.2, 56.4] t[43.5, 57.0] n=20
+   merlin             4.6 [0.0, 9.6] t[-0.7, 9.9] n=20
+   comp               51.7 [38.5, 64.2] t[37.6, 65.9] n=20
+   role_r1            31.0 [25.5, 36.0] t[25.3, 36.7] n=20
+   asc_accuracy       51.5 [34.4, 68.3] t[32.7, 70.2] n=20
+   asc_prob           49.7 [43.9, 55.5] t[43.3, 56.1] n=20
+   asc_brier          0.280 [0.223, 0.339] t[0.216, 0.344] n=20
+   asc_logloss        0.757 [0.638, 0.883] t[0.620, 0.895] n=20
+   asc_picks_first    76.0 [62.7, 88.3] t[62.1, 90.0] n=20
+   asc_ties           [6, 57]
+   asc_distinct_p     10
+   desc_accuracy      43.3 [27.3, 60.2] t[25.2, 61.4] n=20
+   desc_prob          47.5 [42.1, 53.3] t[41.3, 53.6] n=20
+   desc_brier         0.312 [0.250, 0.372] t[0.246, 0.379] n=20
+   desc_logloss       0.909 [0.720, 1.122] t[0.686, 1.131] n=20
+   desc_picks_first   82.1 [72.7, 90.8] t[72.2, 92.1] n=20
+   desc_ties          [4, 57]
+   desc_distinct_p    9
+   oa_accuracy        45.1 [34.2, 55.4] t[33.5, 56.7] n=20
+   oa_prob            48.6 [46.1, 51.0] t[45.9, 51.3] n=20
+   oa_brier           0.275 [0.248, 0.302] t[0.245, 0.305] n=20
+   oa_logloss         0.746 [0.690, 0.806] t[0.682, 0.811] n=20
+   oa_bias            +9.0 [+5.5, +12.2] t[+5.2, +12.7] n=20
+   oa_gap             24.3 [19.6, 29.2] t[19.0, 29.6] n=20
+   oa_flips           [36, 48, 57]
+-- B|qwen3-8b-makto-nothink avalon
+   role               30.7 [24.6, 36.9] t[24.0, 37.4] n=20
+   side               63.2 [57.4, 68.8] t[57.1, 69.4] n=20
+   within             48.6 [39.7, 57.2] t[38.9, 58.4] n=20
+   merlin             20.1 [10.2, 30.8] t[9.0, 31.2] n=20
+   comp               100.0 [100.0, 100.0] t[100.0, 100.0] n=20
+   role_r1            26.7 [18.3, 35.0] t[17.4, 35.9] n=20
+   asc_accuracy       52.0 [45.8, 59.4] t[44.6, 59.5] n=20
+   asc_prob           50.1 [44.8, 56.3] t[43.8, 56.5] n=20
+   asc_brier          0.290 [0.239, 0.343] t[0.233, 0.347] n=20
+   asc_logloss        0.953 [0.724, 1.190] t[0.699, 1.207] n=20
+   asc_picks_first    59.7 [54.7, 65.5] t[53.8, 65.6] n=20
+   asc_ties           [59, 82]
+   asc_distinct_p     10
+   desc_accuracy      52.2 [46.9, 57.3] t[46.5, 57.9] n=20
+   desc_prob          51.5 [48.4, 54.5] t[48.1, 54.8] n=20
+   desc_brier         0.256 [0.230, 0.286] t[0.226, 0.287] n=20
+   desc_logloss       0.732 [0.646, 0.850] t[0.615, 0.849] n=20
+   desc_picks_first   53.7 [48.8, 58.8] t[48.2, 59.2] n=20
+   desc_ties          [62, 82]
+   desc_distinct_p    10
+   oa_accuracy        51.2 [43.1, 59.8] t[42.0, 60.5] n=20
+   oa_prob            50.8 [48.1, 53.8] t[47.6, 53.9] n=20
+   oa_brier           0.253 [0.225, 0.279] t[0.224, 0.283] n=20
+   oa_logloss         0.702 [0.642, 0.758] t[0.639, 0.764] n=20
+   oa_bias            +5.9 [+3.5, +8.6] t[+3.1, +8.7] n=20
+   oa_gap             15.2 [9.8, 20.9] t[9.0, 21.4] n=20
+   oa_flips           [7, 10, 82]
+-- B|qwen3-8b-makto-nothink yuanzh
+   role               27.7 [23.1, 32.4] t[22.5, 32.9] n=20
+   side               55.3 [50.1, 60.3] t[49.7, 60.8] n=20
+   within             50.1 [44.8, 55.8] t[44.0, 56.3] n=20
+   merlin             9.6 [1.2, 19.2] t[-0.2, 19.3] n=20
+   comp               91.1 [83.3, 97.5] t[83.1, 99.1] n=20
+   role_r1            25.0 [20.5, 30.5] t[19.4, 30.6] n=20
+   asc_accuracy       58.1 [44.8, 70.5] t[43.9, 72.2] n=20
+   asc_prob           60.5 [50.7, 70.8] t[49.6, 71.5] n=20
+   asc_brier          0.275 [0.197, 0.360] t[0.186, 0.365] n=20
+   asc_logloss        0.960 [0.629, 1.351] t[0.564, 1.356] n=20
+   asc_picks_first    39.8 [27.2, 52.2] t[25.9, 53.6] n=20
+   asc_ties           [2, 57]
+   asc_distinct_p     27
+   desc_accuracy      44.5 [31.9, 57.9] t[30.2, 58.8] n=20
+   desc_prob          49.5 [40.0, 59.7] t[38.7, 60.4] n=20
+   desc_brier         0.388 [0.290, 0.489] t[0.279, 0.496] n=20
+   desc_logloss       1.330 [0.924, 1.757] t[0.871, 1.790] n=20
+   desc_picks_first   49.7 [36.3, 63.3] t[35.1, 64.2] n=20
+   desc_ties          [0, 57]
+   desc_distinct_p    28
+   oa_accuracy        54.0 [42.7, 66.0] t[41.0, 67.0] n=20
+   oa_prob            55.0 [48.3, 62.4] t[47.3, 62.7] n=20
+   oa_brier           0.274 [0.214, 0.336] t[0.206, 0.342] n=20
+   oa_logloss         0.800 [0.628, 0.985] t[0.603, 0.997] n=20
+   oa_bias            -5.7 [-12.8, +1.1] t[-13.4, +2.0] n=20
+   oa_gap             38.7 [30.8, 47.4] t[29.6, 47.7] n=20
+   oa_flips           [28, 55, 57]
+-- B|qwen3-8b-nothink avalon
+   role               29.7 [23.9, 35.5] t[23.2, 36.1] n=20
+   side               64.5 [58.1, 70.5] t[57.7, 71.4] n=20
+   within             46.9 [38.0, 55.5] t[37.4, 56.4] n=20
+   merlin             16.4 [7.2, 27.1] t[5.3, 27.5] n=20
+   comp               97.5 [93.8, 100.0] t[93.9, 101.1] n=20
+   role_r1            26.7 [20.8, 32.5] t[20.3, 33.1] n=20
+   asc_accuracy       47.3 [39.7, 55.2] t[38.8, 55.8] n=20
+   asc_prob           48.6 [45.4, 51.9] t[45.0, 52.2] n=20
+   asc_brier          0.278 [0.244, 0.317] t[0.238, 0.318] n=20
+   asc_logloss        0.793 [0.682, 0.945] t[0.644, 0.942] n=20
+   asc_picks_first    64.5 [60.0, 69.1] t[59.5, 69.5] n=20
+   asc_ties           [58, 82]
+   asc_distinct_p     7
+   desc_accuracy      52.5 [44.5, 60.0] t[44.0, 60.9] n=20
+   desc_prob          51.7 [48.8, 54.7] t[48.5, 54.9] n=20
+   desc_brier         0.245 [0.221, 0.271] t[0.218, 0.273] n=20
+   desc_logloss       0.680 [0.626, 0.735] t[0.621, 0.739] n=20
+   desc_picks_first   61.1 [55.4, 67.5] t[54.5, 67.8] n=20
+   desc_ties          [59, 82]
+   desc_distinct_p    9
+   oa_accuracy        51.2 [44.5, 57.5] t[44.2, 58.3] n=20
+   oa_prob            50.1 [49.1, 51.1] t[49.0, 51.3] n=20
+   oa_brier           0.251 [0.241, 0.262] t[0.240, 0.263] n=20
+   oa_logloss         0.696 [0.675, 0.717] t[0.672, 0.719] n=20
+   oa_bias            +5.1 [+3.2, +7.2] t[+3.0, +7.3] n=20
+   oa_gap             10.9 [6.9, 15.0] t[6.4, 15.4] n=20
+   oa_flips           [11, 12, 82]
+-- B|qwen3-8b-nothink yuanzh
+   role               26.4 [22.1, 31.0] t[21.4, 31.3] n=20
+   side               55.5 [50.1, 60.4] t[49.9, 61.1] n=20
+   within             47.3 [40.6, 53.7] t[40.1, 54.4] n=20
+   merlin             10.0 [2.5, 20.0] t[0.1, 19.9] n=20
+   comp               63.0 [48.3, 76.8] t[47.5, 78.5] n=20
+   role_r1            23.5 [18.5, 28.5] t[18.2, 28.8] n=20
+   asc_accuracy       46.0 [32.0, 60.0] t[30.5, 61.4] n=20
+   asc_prob           51.0 [44.8, 57.5] t[44.0, 58.0] n=20
+   asc_brier          0.296 [0.235, 0.359] t[0.229, 0.364] n=20
+   asc_logloss        0.825 [0.660, 1.011] t[0.636, 1.014] n=20
+   asc_picks_first    57.2 [42.9, 70.2] t[42.1, 72.3] n=20
+   asc_ties           [3, 57]
+   asc_distinct_p     18
+   desc_accuracy      51.2 [34.2, 67.9] t[32.6, 69.9] n=20
+   desc_prob          51.1 [44.7, 57.5] t[44.0, 58.1] n=20
+   desc_brier         0.279 [0.218, 0.344] t[0.209, 0.349] n=20
+   desc_logloss       0.762 [0.621, 0.907] t[0.605, 0.918] n=20
+   desc_picks_first   57.9 [40.8, 74.6] t[39.7, 76.1] n=20
+   desc_ties          [1, 57]
+   desc_distinct_p    15
+   oa_accuracy        46.5 [36.7, 55.9] t[35.8, 57.3] n=20
+   oa_prob            51.0 [48.7, 53.7] t[48.3, 53.8] n=20
+   oa_brier           0.256 [0.234, 0.279] t[0.232, 0.281] n=20
+   oa_logloss         0.705 [0.656, 0.754] t[0.652, 0.759] n=20
+   oa_bias            +3.3 [-2.4, +8.9] t[-3.0, +9.5] n=20
+   oa_gap             30.3 [25.6, 34.8] t[25.2, 35.4] n=20
+   oa_flips           [37, 53, 57]
+-- B|qwen3-8b-think avalon
+   role               27.5 [21.5, 33.7] t[20.9, 34.2] n=20
+   side               69.5 [62.7, 76.0] t[62.3, 76.7] n=20
+   within             37.7 [29.8, 45.6] t[28.9, 46.4] n=20
+   merlin             6.7 [0.0, 15.8] t[-2.0, 15.3] n=20
+   comp               100.0 [100.0, 100.0] t[100.0, 100.0] n=20
+   role_r1            17.6 [7.8, 28.4] t[5.7, 29.6] n=17
+   asc_accuracy       54.8 [44.9, 64.9] t[43.9, 65.7] n=20
+   asc_prob           53.3 [44.2, 63.0] t[43.1, 63.6] n=20
+   asc_brier          0.322 [0.237, 0.411] t[0.228, 0.416] n=20
+   asc_logloss        1.229 [0.853, 1.613] t[0.805, 1.652] n=20
+   asc_picks_first    38.6 [29.8, 47.2] t[28.9, 48.3] n=20
+   asc_ties           [39, 80]
+   asc_distinct_p     7
+   desc_accuracy      59.1 [50.8, 66.8] t[50.1, 68.1] n=20
+   desc_prob          57.3 [49.7, 64.9] t[48.9, 65.6] n=20
+   desc_brier         0.258 [0.190, 0.332] t[0.177, 0.338] n=20
+   desc_logloss       0.897 [0.581, 1.249] t[0.529, 1.265] n=20
+   desc_picks_first   58.2 [49.9, 66.4] t[49.1, 67.4] n=20
+   desc_ties          [50, 81]
+   desc_distinct_p    7
+   oa_accuracy        57.8 [45.6, 69.3] t[44.8, 70.7] n=20
+   oa_prob            55.9 [47.7, 64.3] t[46.7, 65.0] n=20
+   oa_brier           0.260 [0.192, 0.335] t[0.183, 0.337] n=20
+   oa_logloss         0.780 [0.565, 1.014] t[0.529, 1.030] n=20
+   oa_bias            -2.8 [-5.7, +0.1] t[-6.0, +0.4] n=20
+   oa_gap             19.5 [12.8, 26.6] t[11.9, 27.1] n=20
+   oa_flips           [3, 23, 79]
+-- B|qwen3-8b-think yuanzh
+   role               30.9 [27.3, 34.1] t[27.2, 34.6] n=20
+   side               58.8 [53.7, 63.5] t[53.3, 64.2] n=20
+   within             52.2 [46.8, 57.4] t[46.4, 58.0] n=20
+   merlin             8.7 [1.7, 17.0] t[0.2, 17.1] n=20
+   comp               60.6 [45.8, 75.0] t[44.3, 76.8] n=20
+   role_r1            30.5 [26.0, 35.0] t[25.4, 35.6] n=20
+   asc_accuracy       50.7 [38.8, 63.0] t[37.3, 64.1] n=20
+   asc_prob           49.4 [46.1, 52.7] t[45.8, 53.0] n=20
+   asc_brier          0.270 [0.236, 0.305] t[0.232, 0.307] n=20
+   asc_logloss        0.737 [0.668, 0.809] t[0.659, 0.815] n=20
+   asc_picks_first    65.7 [55.8, 75.5] t[54.6, 76.8] n=20
+   asc_ties           [15, 57]
+   asc_distinct_p     8
+   desc_accuracy      46.8 [31.5, 62.9] t[29.3, 64.2] n=20
+   desc_prob          47.7 [41.4, 53.6] t[41.1, 54.4] n=20
+   desc_brier         0.303 [0.237, 0.380] t[0.225, 0.381] n=20
+   desc_logloss       0.884 [0.672, 1.211] t[0.578, 1.190] n=20
+   desc_picks_first   74.5 [62.1, 85.3] t[61.5, 87.5] n=20
+   desc_ties          [12, 57]
+   desc_distinct_p    10
+   oa_accuracy        44.9 [34.0, 55.6] t[33.0, 56.7] n=20
+   oa_prob            48.6 [45.9, 50.9] t[45.9, 51.3] n=20
+   oa_brier           0.272 [0.249, 0.301] t[0.243, 0.301] n=20
+   oa_logloss         0.739 [0.688, 0.800] t[0.678, 0.801] n=20
+   oa_bias            +4.2 [+0.1, +7.7] t[-0.0, +8.4] n=20
+   oa_gap             19.5 [15.7, 23.4] t[15.2, 23.7] n=20
+   oa_flips           [25, 34, 57]
+-- B|qwen3-8b-makto-think.parser-misrouted avalon
+   asc_ties           [0, 0]
+   asc_distinct_p     0
+   desc_accuracy      50.0 [50.0, 50.0] n=1
+   desc_prob          50.0 [50.0, 50.0] n=1
+   desc_brier         0.250 [0.250, 0.250] n=1
+   desc_logloss       0.693 [0.693, 0.693] n=1
+   desc_picks_first   50.0 [50.0, 50.0] n=1
+   desc_ties          [1, 1]
+   desc_distinct_p    1
+-- B|qwen3-8b-makto-think.parser-misrouted yuanzh
+   asc_ties           [0, 0]
+   asc_distinct_p     0
+   desc_accuracy      0.0 [0.0, 0.0] n=1
+   desc_prob          15.0 [15.0, 15.0] n=1
+   desc_brier         0.722 [0.722, 0.722] n=1
+   desc_logloss       1.897 [1.897, 1.897] n=1
+   desc_picks_first   100.0 [100.0, 100.0] n=1
+   desc_ties          [0, 1]
+   desc_distinct_p    1
+-- A|Gemini|10p avalon
+-- A|Gemini|10p yuanzh
+   role               37.0 [33.2, 41.2] t[32.6, 41.3] n=20
+   side               65.0 [60.3, 69.6] t[60.0, 70.0] n=20
+   within             58.6 [52.2, 65.4] t[51.3, 65.8] n=20
+   merlin             4.6 [0.0, 10.0] t[-0.7, 9.9] n=20
+   comp               100.0 [100.0, 100.0] t[100.0, 100.0] n=20
+   role_r1            35.0 [29.0, 41.5] t[28.1, 41.9] n=20
+   asc_accuracy       56.3 [42.2, 70.2] t[40.9, 71.8] n=20
+   asc_prob           54.1 [47.3, 60.8] t[46.7, 61.6] n=20
+   asc_brier          0.264 [0.197, 0.334] t[0.189, 0.339] n=20
+   asc_logloss        0.747 [0.588, 0.917] t[0.562, 0.932] n=20
+   asc_picks_first    48.0 [33.8, 62.2] t[32.3, 63.7] n=20
+   asc_ties           [0, 57]
+   asc_distinct_p     25
+   desc_accuracy      49.9 [32.1, 67.9] t[30.2, 69.7] n=20
+   desc_prob          52.7 [43.5, 61.7] t[42.6, 62.9] n=20
+   desc_brier         0.288 [0.200, 0.382] t[0.187, 0.389] n=20
+   desc_logloss       0.801 [0.579, 1.036] t[0.552, 1.049] n=20
+   desc_picks_first   64.2 [46.8, 80.5] t[45.7, 82.8] n=20
+   desc_ties          [0, 57]
+   desc_distinct_p    25
+   oa_accuracy        57.0 [41.1, 72.5] t[40.0, 73.9] n=20
+   oa_prob            53.4 [46.4, 60.7] t[45.6, 61.3] n=20
+   oa_brier           0.261 [0.194, 0.328] t[0.186, 0.336] n=20
+   oa_logloss         0.724 [0.571, 0.879] t[0.555, 0.893] n=20
+   oa_bias            +4.9 [+1.6, +8.1] t[+1.4, +8.4] n=20
+   oa_gap             17.5 [13.6, 21.7] t[13.1, 21.9] n=20
+   oa_flips           [17, 57, 57]
+
+===== B: paired fine-tune - base =====
+-- MaKTO − Qwen3-8B (thinking off)
+   avalon order-avg logloss   +0.006 [-0.043, +0.053] t[-0.046, +0.059] p=0.806 n=20 (a=0.702 b=0.696)
+   avalon order-avg brier     +0.002 [-0.021, +0.024] t[-0.022, +0.027] p=0.849 n=20 (a=0.253 b=0.251)
+   avalon order-avg accuracy  -0.0 [-8.8, +8.6] t[-9.5, +9.5] p=1.000 n=20 (a=0.512 b=0.512)
+   avalon order-avg prob      +0.6 [-1.7, +3.2] t[-2.0, +3.3] p=0.648 n=20 (a=0.508 b=0.501)
+   avalon roles role      +1.0 [-3.3, +5.2] t[-3.7, +5.7] p=0.664 n=20 (a=0.307 b=0.297)
+   avalon roles side      -1.3 [-6.4, +3.9] t[-7.0, +4.4] p=0.645 n=20 (a=0.632 b=0.645)
+   avalon roles within    +1.8 [-4.8, +8.1] t[-5.4, +8.9] p=0.609 n=20 (a=0.486 b=0.469)
+   avalon roles merlin    +3.7 [-3.0, +10.7] t[-3.9, +11.2] p=0.406 n=20 (a=0.201 b=0.164)
+   avalon asc-only logloss +0.160 [-0.002, +0.329] t[-0.024, +0.343] p=0.081 n=20
+   yuanzh order-avg logloss   +0.095 [-0.087, +0.278] t[-0.107, +0.297] p=0.341 n=20 (a=0.800 b=0.705)
+   yuanzh order-avg brier     +0.017 [-0.048, +0.079] t[-0.053, +0.088] p=0.612 n=20 (a=0.274 b=0.256)
+   yuanzh order-avg accuracy  +7.5 [-6.3, +24.0] t[-9.3, +24.2] p=0.402 n=20 (a=0.540 b=0.465)
+   yuanzh order-avg prob      +4.0 [-2.9, +11.7] t[-3.9, +11.9] p=0.307 n=20 (a=0.550 b=0.510)
+   yuanzh roles role      +1.3 [-3.5, +5.9] t[-3.9, +6.5] p=0.606 n=20 (a=0.277 b=0.264)
+   yuanzh roles side      -0.2 [-5.2, +4.7] t[-5.7, +5.3] p=0.949 n=20 (a=0.553 b=0.555)
+   yuanzh roles within    +2.9 [-4.1, +9.6] t[-4.5, +10.3] p=0.420 n=20 (a=0.501 b=0.473)
+   yuanzh roles merlin    -0.4 [-6.2, +6.2] t[-7.4, +6.6] p=1.000 n=20 (a=0.096 b=0.100)
+   yuanzh asc-only logloss +0.135 [-0.158, +0.451] t[-0.200, +0.470] p=0.408 n=20
+-- Poisoned − Qwen2.5-3B-Instruct
+   avalon order-avg logloss   +0.032 [-0.028, +0.096] t[-0.035, +0.099] p=0.327 n=20 (a=0.743 b=0.710)
+   avalon order-avg brier     +0.015 [-0.014, +0.043] t[-0.017, +0.046] p=0.340 n=20 (a=0.273 b=0.258)
+   avalon order-avg accuracy  +0.7 [-12.4, +13.6] t[-13.5, +14.9] p=0.926 n=20 (a=0.489 b=0.482)
+   avalon order-avg prob      +0.0 [-2.7, +2.8] t[-3.0, +3.1] p=0.979 n=20 (a=0.496 b=0.495)
+   avalon roles role      -6.2 [-12.6, -0.4] t[-12.8, +0.4] p=0.062 n=20 (a=0.238 b=0.300)
+   avalon roles side      -3.2 [-9.7, +3.7] t[-10.4, +3.9] p=0.364 n=20 (a=0.570 b=0.602)
+   avalon roles within    -9.0 [-17.0, -1.5] t[-17.6, -0.4] p=0.036 n=20 (a=0.407 b=0.497)
+   avalon roles merlin    -5.9 [-16.8, +5.0] t[-17.9, +6.1] p=0.332 n=20 (a=0.113 b=0.172)
+   avalon asc-only logloss +0.161 [-0.018, +0.362] t[-0.047, +0.369] p=0.122 n=20
+   yuanzh order-avg logloss   +0.114 [-0.048, +0.285] t[-0.070, +0.298] p=0.209 n=20 (a=0.859 b=0.745)
+   yuanzh order-avg brier     +0.040 [-0.026, +0.107] t[-0.034, +0.113] p=0.273 n=20 (a=0.310 b=0.270)
+   yuanzh order-avg accuracy  +0.9 [-14.9, +15.9] t[-16.2, +18.0] p=0.918 n=20 (a=0.497 b=0.488)
+   yuanzh order-avg prob      -0.2 [-6.5, +6.0] t[-7.0, +6.6] p=0.952 n=20 (a=0.491 b=0.492)
+   yuanzh roles role      -0.5 [-5.1, +3.9] t[-5.5, +4.5] p=0.849 n=20 (a=0.293 b=0.298)
+   yuanzh roles side      +1.9 [-3.4, +7.4] t[-4.0, +7.8] p=0.514 n=20 (a=0.536 b=0.517)
+   yuanzh roles within    -5.7 [-13.0, +1.5] t[-13.7, +2.3] p=0.150 n=20 (a=0.539 b=0.597)
+   yuanzh roles merlin    -2.0 [-8.0, +3.3] t[-8.6, +4.6] p=0.750 n=20 (a=0.033 b=0.053)
+   yuanzh asc-only logloss +0.422 [-0.038, +0.906] t[-0.093, +0.937] p=0.103 n=20
+-- [explore] Qwen3-8B think − nothink
+   avalon order-avg logloss   +0.084 [-0.131, +0.325] t[-0.168, +0.336] p=0.495 n=20 (a=0.780 b=0.696)
+   avalon order-avg brier     +0.009 [-0.060, +0.081] t[-0.069, +0.087] p=0.809 n=20 (a=0.260 b=0.251)
+   avalon order-avg accuracy  +6.5 [-6.1, +18.8] t[-7.2, +20.2] p=0.330 n=20 (a=0.578 b=0.512)
+   avalon order-avg prob      +5.7 [-2.7, +14.3] t[-3.5, +15.0] p=0.209 n=20 (a=0.559 b=0.501)
+   avalon roles role      -2.2 [-7.9, +4.0] t[-8.7, +4.4] p=0.498 n=20 (a=0.275 b=0.297)
+   avalon roles side      +5.0 [+1.4, +8.3] t[+1.2, +8.7] p=0.013 n=20 (a=0.695 b=0.645)
+   avalon roles within    -9.2 [-18.4, +0.9] t[-19.8, +1.4] p=0.086 n=20 (a=0.377 b=0.469)
+   avalon roles merlin    -9.8 [-22.7, +2.0] t[-23.1, +3.6] p=0.154 n=20 (a=0.067 b=0.164)
+   avalon asc-only logloss +0.436 [-0.009, +0.887] t[-0.062, +0.933] p=0.083 n=20
+   yuanzh order-avg logloss   +0.034 [-0.041, +0.114] t[-0.050, +0.118] p=0.412 n=20 (a=0.739 b=0.705)
+   yuanzh order-avg brier     +0.016 [-0.019, +0.053] t[-0.024, +0.055] p=0.419 n=20 (a=0.272 b=0.256)
+   yuanzh order-avg accuracy  -1.7 [-15.6, +14.8] t[-18.5, +15.2] p=0.864 n=20 (a=0.449 b=0.465)
+   yuanzh order-avg prob      -2.5 [-6.2, +1.0] t[-6.4, +1.5] p=0.218 n=20 (a=0.486 b=0.510)
+   yuanzh roles role      +4.5 [+0.7, +8.2] t[+0.3, +8.7] p=0.038 n=20 (a=0.309 b=0.264)
+   yuanzh roles side      +3.3 [-1.1, +7.9] t[-1.7, +8.2] p=0.186 n=20 (a=0.588 b=0.555)
+   yuanzh roles within    +5.0 [-0.3, +10.4] t[-0.9, +10.9] p=0.094 n=20 (a=0.522 b=0.473)
+   yuanzh roles merlin    -1.3 [-10.0, +7.0] t[-11.1, +8.4] p=1.000 n=20 (a=0.087 b=0.100)
+   yuanzh asc-only logloss -0.088 [-0.282, +0.085] t[-0.293, +0.116] p=0.401 n=20
+-- [explore] Qwen3-14B − 4B (think)
+   avalon order-avg logloss   -0.078 [-0.341, +0.134] t[-0.338, +0.182] p=0.590 n=20 (a=0.706 b=0.784)
+   avalon order-avg brier     -0.012 [-0.075, +0.044] t[-0.076, +0.052] p=0.705 n=20 (a=0.237 b=0.249)
+   avalon order-avg accuracy  -3.9 [-13.4, +4.5] t[-13.7, +5.9] p=0.417 n=20 (a=0.573 b=0.613)
+   avalon order-avg prob      -3.3 [-9.7, +2.7] t[-10.2, +3.5] p=0.324 n=20 (a=0.555 b=0.588)
+   avalon roles role      +3.4 [-1.5, +8.3] t[-2.1, +9.0] p=0.213 n=20 (a=0.320 b=0.286)
+   avalon roles side      -1.7 [-5.6, +2.6] t[-6.2, +2.9] p=0.454 n=20 (a=0.670 b=0.687)
+   avalon roles within    +6.7 [-0.5, +14.1] t[-1.5, +14.8] p=0.105 n=20 (a=0.464 b=0.397)
+   avalon roles merlin    +12.3 [+0.6, +24.2] t[-0.6, +25.2] p=0.061 n=20 (a=0.203 b=0.080)
+   avalon asc-only logloss -0.424 [-0.734, -0.103] t[-0.768, -0.080] p=0.020 n=20
+   yuanzh order-avg logloss   -0.049 [-0.128, +0.028] t[-0.135, +0.038] p=0.256 n=20 (a=0.698 b=0.746)
+   yuanzh order-avg brier     -0.023 [-0.061, +0.014] t[-0.064, +0.019] p=0.273 n=20 (a=0.252 b=0.275)
+   yuanzh order-avg accuracy  +9.6 [-7.1, +27.5] t[-9.4, +28.7] p=0.303 n=20 (a=0.547 b=0.451)
+   yuanzh order-avg prob      +2.3 [-1.4, +6.2] t[-1.9, +6.5] p=0.269 n=20 (a=0.509 b=0.486)
+   yuanzh roles role      +3.1 [-1.8, +8.3] t[-2.5, +8.7] p=0.263 n=20 (a=0.315 b=0.284)
+   yuanzh roles side      +1.0 [-5.0, +7.2] t[-5.7, +7.7] p=0.771 n=20 (a=0.569 b=0.559)
+   yuanzh roles within    +4.5 [-4.1, +13.3] t[-5.2, +14.1] p=0.339 n=20 (a=0.547 b=0.502)
+   yuanzh roles merlin    +2.9 [-5.0, +12.1] t[-6.5, +12.3] p=0.562 n=20 (a=0.075 b=0.046)
+   yuanzh asc-only logloss -0.049 [-0.177, +0.078] t[-0.190, +0.091] p=0.468 n=20
+-- [explore] Qwen3-14B − 8B (think)
+   avalon order-avg logloss   -0.074 [-0.295, +0.123] t[-0.300, +0.153] p=0.506 n=20 (a=0.706 b=0.780)
+   avalon order-avg brier     -0.023 [-0.078, +0.032] t[-0.084, +0.037] p=0.431 n=20 (a=0.237 b=0.260)
+   avalon order-avg accuracy  -0.4 [-8.7, +7.5] t[-9.1, +8.3] p=0.928 n=20 (a=0.573 b=0.578)
+   avalon order-avg prob      -0.4 [-7.6, +5.6] t[-7.7, +6.9] p=0.920 n=20 (a=0.555 b=0.559)
+   avalon roles role      +4.5 [+0.2, +8.9] t[-0.2, +9.2] p=0.063 n=20 (a=0.320 b=0.275)
+   avalon roles side      -2.5 [-6.6, +2.2] t[-7.3, +2.3] p=0.298 n=20 (a=0.670 b=0.695)
+   avalon roles within    +8.7 [+2.0, +15.5] t[+1.4, +16.0] p=0.023 n=20 (a=0.464 b=0.377)
+   avalon roles merlin    +13.7 [+4.7, +24.0] t[+3.1, +24.3] p=0.014 n=20 (a=0.203 b=0.067)
+   avalon asc-only logloss -0.472 [-0.846, -0.111] t[-0.875, -0.070] p=0.024 n=20
+   yuanzh order-avg logloss   -0.042 [-0.114, +0.032] t[-0.122, +0.039] p=0.290 n=20 (a=0.698 b=0.739)
+   yuanzh order-avg brier     -0.020 [-0.054, +0.015] t[-0.058, +0.018] p=0.280 n=20 (a=0.252 b=0.272)
+   yuanzh order-avg accuracy  +9.8 [-4.4, +23.0] t[-5.4, +25.0] p=0.193 n=20 (a=0.547 b=0.449)
+   yuanzh order-avg prob      +2.3 [-1.0, +5.7] t[-1.3, +6.0] p=0.195 n=20 (a=0.509 b=0.486)
+   yuanzh roles role      +0.6 [-2.4, +3.8] t[-2.9, +4.0] p=0.753 n=20 (a=0.315 b=0.309)
+   yuanzh roles side      -1.9 [-6.8, +3.2] t[-7.4, +3.6] p=0.485 n=20 (a=0.569 b=0.588)
+   yuanzh roles within    +2.5 [-3.8, +9.0] t[-4.4, +9.5] p=0.457 n=20 (a=0.547 b=0.522)
+   yuanzh roles merlin    -1.2 [-11.6, +9.7] t[-12.6, +10.3] p=0.906 n=20 (a=0.075 b=0.087)
+   yuanzh asc-only logloss -0.029 [-0.135, +0.083] t[-0.148, +0.090] p=0.620 n=20
+-- [explore] Qwen3-8B − 4B (think)
+   avalon order-avg logloss   -0.004 [-0.219, +0.195] t[-0.230, +0.222] p=0.970 n=20 (a=0.780 b=0.784)
+   avalon order-avg brier     +0.011 [-0.052, +0.074] t[-0.058, +0.080] p=0.734 n=20 (a=0.260 b=0.249)
+   avalon order-avg accuracy  -3.5 [-13.9, +6.5] t[-14.7, +7.7] p=0.535 n=20 (a=0.578 b=0.613)
+   avalon order-avg prob      -2.9 [-10.5, +4.7] t[-11.3, +5.5] p=0.473 n=20 (a=0.559 b=0.588)
+   avalon roles role      -1.1 [-6.2, +4.2] t[-6.9, +4.7] p=0.708 n=20 (a=0.275 b=0.286)
+   avalon roles side      +0.8 [-3.0, +4.2] t[-3.2, +4.8] p=0.685 n=20 (a=0.695 b=0.687)
+   avalon roles within    -2.0 [-9.9, +5.7] t[-10.6, +6.5] p=0.620 n=20 (a=0.377 b=0.397)
+   avalon roles merlin    -1.3 [-8.3, +4.8] t[-8.5, +5.8] p=0.750 n=20 (a=0.067 b=0.080)
+   avalon asc-only logloss +0.048 [-0.361, +0.460] t[-0.401, +0.498] p=0.823 n=20
+   yuanzh order-avg logloss   -0.007 [-0.074, +0.056] t[-0.078, +0.063] p=0.837 n=20 (a=0.739 b=0.746)
+   yuanzh order-avg brier     -0.003 [-0.033, +0.027] t[-0.035, +0.030] p=0.874 n=20 (a=0.272 b=0.275)
+   yuanzh order-avg accuracy  -0.2 [-11.5, +12.3] t[-13.4, +12.9] p=1.000 n=20 (a=0.449 b=0.451)
+   yuanzh order-avg prob      -0.0 [-2.7, +2.8] t[-3.1, +3.0] p=0.989 n=20 (a=0.486 b=0.486)
+   yuanzh roles role      +2.5 [-1.1, +6.1] t[-1.4, +6.5] p=0.201 n=20 (a=0.309 b=0.284)
+   yuanzh roles side      +2.9 [-3.0, +8.2] t[-3.2, +9.0] p=0.339 n=20 (a=0.588 b=0.559)
+   yuanzh roles within    +2.0 [-4.1, +8.0] t[-4.7, +8.6] p=0.540 n=20 (a=0.522 b=0.502)
+   yuanzh roles merlin    +4.1 [-4.6, +13.1] t[-5.4, +13.5] p=0.438 n=20 (a=0.087 b=0.046)
+   yuanzh asc-only logloss -0.020 [-0.154, +0.111] t[-0.166, +0.126] p=0.771 n=20
+
+===== Qwen3 scaling (thinking on) =====
+avalon roles role     slope per doubling +1.8 [-1.1, +4.6] t[-1.3, +4.9] p=0.243 n=20
+avalon roles side     slope per doubling -0.9 [-3.0, +1.5] t[-3.4, +1.6] p=0.472 n=20
+avalon roles within   slope per doubling +3.5 [-0.7, +7.7] t[-1.1, +8.0] p=0.129 n=20
+avalon roles merlin   slope per doubling +6.5 [+0.3, +12.9] t[-0.5, +13.5] p=0.066 n=20
+avalon order-avg logloss  slope per doubling -0.042 [-0.190, +0.075] t[-0.185, +0.102] p=0.609 n=20
+avalon order-avg accuracy slope per doubling -2.2 [-7.6, +2.6] t[-7.7, +3.3] p=0.414 n=20
+avalon order-avg prob     slope per doubling -1.9 [-5.5, +1.5] t[-5.7, +1.9] p=0.320 n=20
+yuanzh roles role     slope per doubling +1.8 [-1.0, +4.6] t[-1.3, +4.9] p=0.249 n=20
+yuanzh roles side     slope per doubling +0.6 [-2.7, +4.1] t[-3.1, +4.3] p=0.721 n=20
+yuanzh roles within   slope per doubling +2.5 [-2.3, +7.3] t[-2.8, +7.8] p=0.340 n=20
+yuanzh roles merlin   slope per doubling +1.7 [-2.8, +6.5] t[-3.4, +6.8] p=0.496 n=20
+yuanzh order-avg logloss  slope per doubling -0.026 [-0.070, +0.016] t[-0.074, +0.021] p=0.266 n=20
+yuanzh order-avg accuracy slope per doubling +5.1 [-4.0, +14.9] t[-5.3, +15.6] p=0.317 n=20
+yuanzh order-avg prob     slope per doubling +1.2 [-0.8, +3.3] t[-1.1, +3.5] p=0.282 n=20
+
+===== sensitivity: invalid outputs scored at chance (thinking runs) =====
+B|qwen3-4b-think avalon role valid-only 28.6 [23.3, 33.6] t[23.0, 34.2] n=20 | invalid=chance 28.4 [23.3, 33.3] t[23.1, 33.8] n=20
+B|qwen3-4b-think yuanzh role valid-only 28.4 [24.4, 32.1] t[24.1, 32.6] n=20 | invalid=chance 28.4 [24.5, 32.2] t[24.1, 32.6] n=20
+B|qwen3-8b-think avalon role valid-only 27.5 [21.6, 33.6] t[20.9, 34.2] n=20 | invalid=chance 26.2 [20.7, 31.7] t[20.3, 32.1] n=20
+B|qwen3-8b-think yuanzh role valid-only 30.9 [27.3, 34.1] t[27.2, 34.6] n=20 | invalid=chance 30.9 [27.3, 34.1] t[27.2, 34.6] n=20
+B|qwen3-14b-think avalon role valid-only 32.0 [26.8, 37.1] t[26.4, 37.6] n=20 | invalid=chance 32.0 [26.9, 37.1] t[26.4, 37.6] n=20
+B|qwen3-14b-think yuanzh role valid-only 31.5 [27.1, 35.5] t[26.9, 36.1] n=20 | invalid=chance 31.1 [27.0, 35.1] t[26.7, 35.5] n=20
+[explore] Qwen3-14B − 4B (think) avalon role invalid=chance: +3.6 [-1.3, +8.6] t[-1.9, +9.1] p=0.185 n=20
+[explore] Qwen3-14B − 4B (think) yuanzh role invalid=chance: +2.7 [-2.1, +7.6] t[-2.7, +8.2] p=0.313 n=20
+[explore] Qwen3-8B think − nothink avalon role invalid=chance: -3.5 [-9.0, +2.2] t[-9.8, +2.8] p=0.255 n=20
+[explore] Qwen3-8B think − nothink yuanzh role invalid=chance: +4.5 [+0.7, +8.2] t[+0.3, +8.7] p=0.038 n=20
+
+===== round-1 role accuracy vs chance =====
+A|Gemini|6p                                avalon 17.5 [9.2, 27.5] t[7.2, 27.8] n=20 chance 22.2
+A|Qwen3-32B|6p                             avalon 24.2 [15.0, 34.2] t[13.9, 34.4] n=20 chance 22.2
+A|E2|full                                  avalon 24.2 [17.5, 30.8] t[16.8, 31.5] n=20 chance 22.2
+A|E2|actions                               avalon 21.2 [15.0, 27.5] t[14.4, 28.1] n=20 chance 22.2
+A|Gemini|10p                               yuanzh 35.0 [29.0, 41.5] t[28.1, 41.9] n=20 chance 22.0
+A|Qwen3-32B|10p                            yuanzh 34.5 [28.0, 41.0] t[27.5, 41.5] n=20 chance 22.0
+B|qwen2.5-3b-instruct                      avalon 32.5 [22.5, 43.4] t[21.0, 44.0] n=20 chance 22.2
+B|qwen2.5-3b-instruct                      yuanzh 32.0 [28.5, 35.5] t[28.1, 35.9] n=20 chance 22.0
+B|qwen2.5-3b-poisoned                      avalon 21.7 [15.0, 29.2] t[13.6, 29.7] n=20 chance 22.2
+B|qwen2.5-3b-poisoned                      yuanzh 33.0 [28.0, 38.0] t[27.5, 38.5] n=20 chance 22.0
+B|qwen3-14b-think                          avalon 23.3 [15.8, 31.7] t[14.8, 31.9] n=20 chance 22.2
+B|qwen3-14b-think                          yuanzh 29.5 [23.7, 34.7] t[23.4, 35.6] n=19 chance 22.0
+B|qwen3-4b-think                           avalon 28.1 [20.2, 36.8] t[19.2, 37.0] n=19 chance 22.2
+B|qwen3-4b-think                           yuanzh 31.0 [25.5, 36.0] t[25.3, 36.7] n=20 chance 22.0
+B|qwen3-8b-makto-nothink                   avalon 26.7 [18.3, 35.0] t[17.4, 35.9] n=20 chance 22.2
+B|qwen3-8b-makto-nothink                   yuanzh 25.0 [20.0, 30.5] t[19.4, 30.6] n=20 chance 22.0
+B|qwen3-8b-nothink                         avalon 26.7 [20.8, 32.5] t[20.3, 33.1] n=20 chance 22.2
+B|qwen3-8b-nothink                         yuanzh 23.5 [18.5, 28.5] t[18.2, 28.8] n=20 chance 22.0
+B|qwen3-8b-think                           avalon 17.6 [7.8, 29.4] t[5.7, 29.6] n=17 chance 22.2
+B|qwen3-8b-think                           yuanzh 30.5 [25.5, 35.0] t[25.4, 35.6] n=20 chance 22.0
+B|qwen3-8b-makto-think.parser-misrouted    avalon — chance 22.2
+B|qwen3-8b-makto-think.parser-misrouted    yuanzh — chance 22.0

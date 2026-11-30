@@ -1,0 +1,4 @@
+spectator 6p  level slope/doubling +0.9 [-1.6, +3.6] n=20 p=0.522 | gain slope/doubling -0.4 [-4.7, +4.5] n=13 p=0.889
+spectator 10p level slope/doubling +0.8 [-0.9, +2.4] n=20 p=0.399 | gain slope/doubling +5.0 [+1.3, +8.8] n=11 p=0.031
+percival  6p  level slope/doubling -0.1 [-2.1, +1.9] n=20 p=0.929 | gain slope/doubling -1.1 [-6.1, +4.0] n=18 p=0.684
+percival  10p level slope/doubling +3.3 [+1.2, +5.6] n=20 p=0.009 | gain slope/doubling +1.6 [-2.4, +5.8] n=12 p=0.481

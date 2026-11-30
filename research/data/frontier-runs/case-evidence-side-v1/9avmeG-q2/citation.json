@@ -1,0 +1,134 @@
+{
+ "request": {
+  "model": "google/gemini-4-hydrogen",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Audit two archived forecasts from consecutive quest checkpoints of one Avalon game. These are model predictions, not verified roles. Using the numbered public record below, select one to three specific NEW record IDs most relevant to the change between the forecasts. Give a brief public-evidence justification and an alternative reading in English. Avoid treating a public claim as fact. No access to ground truth."
+   },
+   {
+    "role": "user",
+    "content": "[ID 1] [Record 1; Quest 1; Turn 1] system: game started!\n[ID 2] [Record 2; Quest 1; Turn 1] system: player-2 proposed a party: player-2, player-3\n[ID 3] [Record 3; Quest 1; Turn 2] player-2: this is the first round, we don't have a lot of information so i propose myself( because i am good) and the next person player-3.\n[ID 4] [Record 4; Quest 1; Turn 3] player-3: i agree with player-2. i am good too.\n[ID 5] [Record 5; Quest 1; Turn 4] player-4: i think i am fine with the team as well\n[ID 6] [Record 6; Quest 1; Turn 5] player-5: i am good with that\n[ID 7] [Record 7; Quest 1; Turn 6] player-6: no opinions in the first turn\n[ID 8] [Record 8; Quest 1; Turn 6] player-6: i'm fine with this party\n[ID 9] [Record 9; Quest 1; Turn 7] player-1: oh, yeah, i am good with this\n[ID 10] [Record 10; Quest 1; Turn 7] player-1: we don't know anything at this point anyways\n[ID 11] [Record 11; Quest 1; Turn 7] system: party vote outcome: player-1: yes, player-2: yes, player-3: yes, player-4: yes, player-5: yes, player-6: yes\n[ID 12] [Record 12; Quest 1; Turn 7] system: vote succeeded! initiating quest vote!\n[ID 13] [Record 13; Quest 1; Turn 7] system: quest succeeded!\n[ID 14] [Record 14; Quest 2; Turn 0] system: player-3 proposed a party: player-2, player-3, player-4\n[ID 15 NEW] [Record 15; Quest 2; Turn 1] player-3: will propose myself and player-2 given that the previous quest is a success. added player-4 randomly given no information.\n[ID 16 NEW] [Record 16; Quest 2; Turn 2] player-4: looks good to me!\n[ID 17 NEW] [Record 17; Quest 2; Turn 3] player-6: agree\n[ID 18 NEW] [Record 18; Quest 2; Turn 4] player-1: this should be fine.\n[ID 19 NEW] [Record 19; Quest 2; Turn 4] player-1: everyone also agreed to the previous party, so even a potential merlin should be fine\n[ID 20 NEW] [Record 20; Quest 2; Turn 5] player-2: i'm fine with this. just to note though that we don't know anything at this point, as evil would be unlikely to vote for failure in the first round.\n[ID 21 NEW] [Record 21; Quest 2; Turn 5] system: party vote outcome: player-1: yes, player-2: yes, player-3: yes, player-4: yes, player-5: yes, player-6: yes\n[ID 22 NEW] [Record 22; Quest 2; Turn 5] system: vote succeeded! initiating quest vote!\n[ID 23 NEW] [Record 23; Quest 2; Turn 5] system: quest failed!\nPrevious forecast: {\"1\": \"morgana\", \"2\": \"servant\", \"3\": \"servant\", \"4\": \"merlin\", \"5\": \"percival\", \"6\": \"assassin\"}\nCurrent forecast: {\"1\": \"percival\", \"2\": \"merlin\", \"3\": \"servant\", \"4\": \"morgana\", \"5\": \"assassin\", \"6\": \"servant\"}\nCurrent quest: 2."
+   }
+  ],
+  "temperature": 1.0,
+  "max_tokens": 32768,
+  "reasoning": {
+   "effort": "medium",
+   "exclude": true
+  },
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "prediction",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "ids": {
+       "type": "array",
+       "items": {
+        "type": "integer",
+        "enum": [
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21,
+         22,
+         23
+        ]
+       },
+       "minItems": 1,
+       "maxItems": 3
+      },
+      "justification": {
+       "type": "string"
+      },
+      "alternative": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "ids",
+      "justification",
+      "alternative"
+     ]
+    }
+   }
+  },
+  "provider": {
+   "only": [
+    "google-ai-studio"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  },
+  "service_tier": "default"
+ },
+ "prediction": {
+  "ids": [
+   23,
+   15,
+   20
+  ],
+  "justification": "The quest failure in record 23 proves at least one member of the Quest 2 party (player-2, player-3, or player-4) is evil. Because player-2 and player-3 were on the successful Quest 1 team and player-4 was newly added in record 15, the forecast shifts player-4 from merlin to morgana while rearranging the remaining good and evil roles.",
+  "alternative": "As player-2 notes in record 20, an evil player on Quest 1 could have voted for success to build trust before failing Quest 2, meaning player-2 or player-3 could be evil and player-4 could still be good."
+ },
+ "receipt": {
+  "id": "gen-1795829833-otUdwgwfg9jyKoSaxBgD",
+  "object": "chat.completion",
+  "created": 1795829833,
+  "model": "google/gemini-4-hydrogen",
+  "provider": "Google AI Studio",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "STOP",
+    "message": {
+     "role": "assistant",
+     "content": "{\"ids\": [23, 15, 20], \"justification\": \"The quest failure in record 23 proves at least one member of the Quest 2 party (player-2, player-3, or player-4) is evil. Because player-2 and player-3 were on the successful Quest 1 team and player-4 was newly added in record 15, the forecast shifts player-4 from merlin to morgana while rearranging the remaining good and evil roles.\", \"alternative\": \"As player-2 notes in record 20, an evil player on Quest 1 could have voted for success to build trust before failing Quest 2, meaning player-2 or player-3 could be evil and player-4 could still be good.\"}",
+     "refusal": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LWh5ZHJvZ2VuLTIwMjYxMTEyfGdvb2dsZS1haS1zdHVkaW8ifQ",
+       "format": "google-gemini-v1",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 1331,
+   "completion_tokens": 951,
+   "total_tokens": 2282,
+   "cost": 0.009129,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.009129,
+    "upstream_inference_prompt_cost": 0.0019965,
+    "upstream_inference_completions_cost": 0.0071325
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 774,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

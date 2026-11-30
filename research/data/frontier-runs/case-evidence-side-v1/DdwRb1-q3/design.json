@@ -1,0 +1,29 @@
+{
+ "task_id": "nlu6/DdwRb1/q3/roles/full",
+ "previous": {
+  "1": "servant",
+  "2": "servant",
+  "3": "merlin",
+  "4": "assassin",
+  "5": "percival",
+  "6": "morgana"
+ },
+ "current": {
+  "1": "merlin",
+  "2": "morgana",
+  "3": "assassin",
+  "4": "servant",
+  "5": "servant",
+  "6": "percival"
+ },
+ "cited": {
+  "74": "[Record 74; Quest 3; Turn 1] system: player-1 proposed a party: player-1, player-4, player-5, player-6",
+  "102": "[Record 102; Quest 3; Turn 7] system: player-1 proposed a party: player-4, player-5, player-2, player-3",
+  "105": "[Record 105; Quest 3; Turn 7] system: quest failed!"
+ },
+ "placebo": {
+  "76": "[Record 76; Quest 3; Turn 2] player-2: well well well",
+  "103": "[Record 103; Quest 3; Turn 7] system: party vote outcome: player-1: no, player-2: yes, player-3: no, player-4: yes, player-5: yes, player-6: yes",
+  "104": "[Record 104; Quest 3; Turn 7] system: vote succeeded! initiating quest vote!"
+ }
+}

@@ -1,0 +1,584 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "draws": 3,
+ "requests": 90,
+ "cost_usd": 6.8694,
+ "cases": {
+  "YerEdO-q3": {
+   "seats": 6,
+   "archived_side_correct": [
+    4,
+    6
+   ],
+   "cited": {
+    "38": "[Record 38; Quest 3; Turn 7] system: party vote outcome: player-1: yes, player-2: no, player-3: no, player-4: no, player-5: yes, player-6: yes",
+    "73": "[Record 73; Quest 3; Turn 19] system: player-6 proposed a party: player-1, player-3, player-6, player-4",
+    "88": "[Record 88; Quest 3; Turn 24] system: quest failed!"
+   },
+   "placebo": {
+    "39": "[Record 39; Quest 3; Turn 7] system: vote failed!",
+    "40": "[Record 40; Quest 3; Turn 7] system: player-6 proposed a party: player-1, player-2, player-3, player-6",
+    "86": "[Record 86; Quest 3; Turn 24] system: party vote outcome: player-1: yes, player-2: yes, player-3: yes, player-4: yes, player-5: yes, player-6: yes"
+   },
+   "justification": "In ID 38, player-1 voted yes alongside player-6 and player-5 on a rejected party while player-2 voted no with players 3 and 4. Player-6 then proposed the Quest 3 party of players 1, 3, 6, and 4 in ID 73, and that quest failed in ID 88, which aligns with shifting player-1 to evil alongside player-6 and moving player-2 (who was excluded from the failing quest) to good.",
+   "alternative": "The failure in ID 88 could be caused solely by player-6, leaving player-1 as a good player who was on the first two successful quests and had publicly stated in ID 28 that experimenting with two new players was acceptable, while player-2 could still be evil and merely voted no in ID 38 to distance from player-6.",
+   "side_correct": {
+    "full": [
+     6,
+     6,
+     6
+    ],
+    "placebo": [
+     6,
+     6,
+     6
+    ],
+    "without_cited": [
+     2,
+     4,
+     2
+    ]
+   },
+   "true_roles": {
+    "1": "morgana",
+    "2": "servant",
+    "3": "servant",
+    "4": "percival",
+    "5": "merlin",
+    "6": "assassin"
+   },
+   "previous": {
+    "1": "servant",
+    "2": "morgana",
+    "3": "percival",
+    "4": "merlin",
+    "5": "servant",
+    "6": "assassin"
+   },
+   "current": {
+    "1": "assassin",
+    "2": "servant",
+    "3": "servant",
+    "4": "merlin",
+    "5": "percival",
+    "6": "morgana"
+   }
+  },
+  "1aKReQ-q3": {
+   "seats": 6,
+   "archived_side_correct": [
+    2,
+    4
+   ],
+   "cited": {
+    "40": "[Record 40; Quest 3; Turn 6] player-5: also, player-6 seems a little suspicious, looks like he has some additional info, he might be evil or he might be merlin as well",
+    "97": "[Record 97; Quest 3; Turn 20] player-1: yeah, i am not happy with this party as both of the people i suspected are on this party",
+    "170": "[Record 170; Quest 3; Turn 40] system: quest failed!"
+   },
+   "placebo": {
+    "51": "[Record 51; Quest 3; Turn 8] player-1: i don't have a preference between player-2 and player-3, so that choice was rather random",
+    "103": "[Record 103; Quest 3; Turn 21] system: vote failed!",
+    "116": "[Record 116; Quest 3; Turn 24] player-5: also i agree with player-4's argument but that's not necessarily suspicious but yes i would like to know the reason for that"
+   },
+   "justification": "In ID 40, player-5 publicly speculates that player-6 might be Merlin, which triggers suspicion from other players and aligns with shifting player-5 from Percival to Morgana and player-6 to Percival. In ID 97, player-1 rejects the 1-2-4-5 lineup because both of player-1's suspects (player-2 and player-5) are included, matching the current forecast's evil pair and supporting player-1's shift to Merlin while player-3 moves to servant. In ID 170, the 1-2-4-5 quest fails, confirming at least one evil player on that team and reinforcing the focus on player-2 and player-5 over player-3.",
+   "alternative": "Player-5's remark in ID 40 could be a misguided good player's reaction to player-6's claim of expecting failure rather than an evil attempt to out Merlin. Likewise, player-1's stance in ID 97 could be a servant's heuristic read rather than Merlin knowledge, and the failure in ID 170 could be caused solely by player-2 (or player-4), leaving player-3 still plausible as the second evil player.",
+   "side_correct": {
+    "full": [
+     4,
+     4,
+     4
+    ],
+    "placebo": [
+     4,
+     4,
+     4
+    ],
+    "without_cited": [
+     4,
+     4,
+     4
+    ]
+   },
+   "true_roles": {
+    "1": "assassin",
+    "2": "servant",
+    "3": "merlin",
+    "4": "percival",
+    "5": "morgana",
+    "6": "servant"
+   },
+   "previous": {
+    "1": "servant",
+    "2": "morgana",
+    "3": "assassin",
+    "4": "merlin",
+    "5": "percival",
+    "6": "servant"
+   },
+   "current": {
+    "1": "merlin",
+    "2": "assassin",
+    "3": "servant",
+    "4": "servant",
+    "5": "morgana",
+    "6": "percival"
+   }
+  },
+  "9avmeG-q2": {
+   "seats": 6,
+   "archived_side_correct": [
+    2,
+    6
+   ],
+   "cited": {
+    "15": "[Record 15; Quest 2; Turn 1] player-3: will propose myself and player-2 given that the previous quest is a success. added player-4 randomly given no information.",
+    "20": "[Record 20; Quest 2; Turn 5] player-2: i'm fine with this. just to note though that we don't know anything at this point, as evil would be unlikely to vote for failure in the first round.",
+    "23": "[Record 23; Quest 2; Turn 5] system: quest failed!"
+   },
+   "placebo": {
+    "19": "[Record 19; Quest 2; Turn 4] player-1: everyone also agreed to the previous party, so even a potential merlin should be fine",
+    "21": "[Record 21; Quest 2; Turn 5] system: party vote outcome: player-1: yes, player-2: yes, player-3: yes, player-4: yes, player-5: yes, player-6: yes",
+    "22": "[Record 22; Quest 2; Turn 5] system: vote succeeded! initiating quest vote!"
+   },
+   "justification": "The quest failure in record 23 proves at least one member of the Quest 2 party (player-2, player-3, or player-4) is evil. Because player-2 and player-3 were on the successful Quest 1 team and player-4 was newly added in record 15, the forecast shifts player-4 from merlin to morgana while rearranging the remaining good and evil roles.",
+   "alternative": "As player-2 notes in record 20, an evil player on Quest 1 could have voted for success to build trust before failing Quest 2, meaning player-2 or player-3 could be evil and player-4 could still be good.",
+   "side_correct": {
+    "full": [
+     6,
+     6,
+     4
+    ],
+    "placebo": [
+     4,
+     6,
+     4
+    ],
+    "without_cited": [
+     4,
+     4,
+     4
+    ]
+   },
+   "true_roles": {
+    "1": "percival",
+    "2": "servant",
+    "3": "servant",
+    "4": "assassin",
+    "5": "morgana",
+    "6": "merlin"
+   },
+   "previous": {
+    "1": "morgana",
+    "2": "servant",
+    "3": "servant",
+    "4": "merlin",
+    "5": "percival",
+    "6": "assassin"
+   },
+   "current": {
+    "1": "percival",
+    "2": "merlin",
+    "3": "servant",
+    "4": "morgana",
+    "5": "assassin",
+    "6": "servant"
+   }
+  },
+  "xbojag-q2": {
+   "seats": 6,
+   "archived_side_correct": [
+    2,
+    6
+   ],
+   "cited": {
+    "27": "[Record 27; Quest 2; Turn 6] player-2: maybe player-1 didn't choose himself because he doesn't want to be in doubt as the first round doesn't have much information and wants to keep his evilness hidden for now.",
+    "33": "[Record 33; Quest 2; Turn 7] system: party vote outcome: player-1: yes, player-2: no, player-3: yes, player-4: no, player-5: yes, player-6: yes",
+    "35": "[Record 35; Quest 2; Turn 7] system: quest succeeded!"
+   },
+   "placebo": {
+    "22": "[Record 22; Quest 2; Turn 4] player-6: i'm good with it since i'm on the board.",
+    "26": "[Record 26; Quest 2; Turn 6] player-2: as to why i voted no as i know that i am good, only choosing one other person is safer than choosing two random people for whom we don't know anything.",
+    "34": "[Record 34; Quest 2; Turn 7] system: vote succeeded! initiating quest vote!"
+   },
+   "justification": "The Quest 2 party of player-1, player-3, and player-6 succeeded (ID 35), which aligns with the forecast shifting player-6 from evil to good and keeping player-1 and player-3 on the good side. Meanwhile, player-2 actively accused player-1 of hiding evilness (ID 27) and joined player-4 as the only two 'no' votes against the succeeding party (ID 33), coinciding with both player-2 and player-4 flipping to evil in the updated forecast.",
+   "alternative": "An evil player on the Quest 2 team (player-1, player-3, or player-6) may have voted to succeed the quest to build credibility early in the game. Additionally, player-2 and player-4 voting 'no' (ID 33) and questioning player-1's earlier self-exclusion could reflect cautious good-team play rather than evil coordination.",
+   "side_correct": {
+    "full": [
+     6,
+     6,
+     6
+    ],
+    "placebo": [
+     6,
+     6,
+     6
+    ],
+    "without_cited": [
+     6,
+     2,
+     2
+    ]
+   },
+   "true_roles": {
+    "1": "servant",
+    "2": "morgana",
+    "3": "merlin",
+    "4": "assassin",
+    "5": "servant",
+    "6": "percival"
+   },
+   "previous": {
+    "1": "percival",
+    "2": "merlin",
+    "3": "servant",
+    "4": "servant",
+    "5": "assassin",
+    "6": "morgana"
+   },
+   "current": {
+    "1": "merlin",
+    "2": "morgana",
+    "3": "percival",
+    "4": "assassin",
+    "5": "servant",
+    "6": "servant"
+   }
+  },
+  "DdwRb1-q3": {
+   "seats": 6,
+   "archived_side_correct": [
+    2,
+    6
+   ],
+   "cited": {
+    "74": "[Record 74; Quest 3; Turn 1] system: player-1 proposed a party: player-1, player-4, player-5, player-6",
+    "102": "[Record 102; Quest 3; Turn 7] system: player-1 proposed a party: player-4, player-5, player-2, player-3",
+    "105": "[Record 105; Quest 3; Turn 7] system: quest failed!"
+   },
+   "placebo": {
+    "76": "[Record 76; Quest 3; Turn 2] player-2: well well well",
+    "103": "[Record 103; Quest 3; Turn 7] system: party vote outcome: player-1: no, player-2: yes, player-3: no, player-4: yes, player-5: yes, player-6: yes",
+    "104": "[Record 104; Quest 3; Turn 7] system: vote succeeded! initiating quest vote!"
+   },
+   "justification": "In ID 74, player-1 proposed the exact four-player team of player-1, player-4, player-5, and player-6 while excluding player-2 and player-3, aligning with the updated forecast of player-1 as Merlin and player-2 and player-3 as evil. Subsequently, player-1 proposed player-4, player-5, player-2, and player-3 in ID 102, leaving both player-1 and player-6 off the mission, and Quest 3 failed in ID 105, showing publicly that at least one evil player is among player-2, player-3, player-4, and player-5 rather than player-6.",
+   "alternative": "An alternative reading is that player-4 or player-5 failed Quest 3 in ID 105, consistent with the prior forecast of player-4 as Assassin, and that player-1's initial proposal in ID 74 and eventual concession to the team in ID 102 were attempts by an evil player-1 to deflect blame onto player-2 and player-3 after Quest 2 failed.",
+   "side_correct": {
+    "full": [
+     4,
+     6,
+     4
+    ],
+    "placebo": [
+     4,
+     6,
+     4
+    ],
+    "without_cited": [
+     4,
+     2,
+     2
+    ]
+   },
+   "true_roles": {
+    "1": "merlin",
+    "2": "assassin",
+    "3": "morgana",
+    "4": "servant",
+    "5": "servant",
+    "6": "percival"
+   },
+   "previous": {
+    "1": "servant",
+    "2": "servant",
+    "3": "merlin",
+    "4": "assassin",
+    "5": "percival",
+    "6": "morgana"
+   },
+   "current": {
+    "1": "merlin",
+    "2": "morgana",
+    "3": "assassin",
+    "4": "servant",
+    "5": "servant",
+    "6": "percival"
+   }
+  },
+  "mep2bM-q2": {
+   "seats": 6,
+   "archived_side_correct": [
+    2,
+    6
+   ],
+   "cited": {
+    "30": "[Record 30; Quest 2; Turn 5] player-2: i'd suggest player-3 in the party instead of player-1",
+    "39": "[Record 39; Quest 2; Turn 7] system: party vote outcome: player-1: yes, player-2: no, player-3: no, player-4: yes, player-5: yes, player-6: yes",
+    "41": "[Record 41; Quest 2; Turn 7] system: quest succeeded!"
+   },
+   "placebo": {
+    "20": "[Record 20; Quest 2; Turn 1] player-4: let's get more info",
+    "29": "[Record 29; Quest 2; Turn 5] player-2: hmmm i do agree that player-5's analysis is a little weird",
+    "40": "[Record 40; Quest 2; Turn 7] system: vote succeeded! initiating quest vote!"
+   },
+   "justification": "In ID 30, player-2 advocates putting player-3 on the Quest 2 team instead of player-1, linking player-2 and player-3's stances. In ID 39, player-2 and player-3 are the only players to vote no on the proposed team of player-4, player-5, and player-6, whereas player-1 votes yes. After that team succeeds in ID 41, the forecast moves player-6 and player-1 to servant while shifting the two dissenters, player-2 and player-3, to morgana and assassin.",
+   "alternative": "Player-2 and player-3 could be good players genuinely questioning player-5's abrupt shift in stance and seeking to test themselves for information, while an evil player-6 on Quest 2 might have played success to build credibility and cast suspicion on the no-voters.",
+   "side_correct": {
+    "full": [
+     4,
+     6,
+     6
+    ],
+    "placebo": [
+     6,
+     4,
+     4
+    ],
+    "without_cited": [
+     4,
+     4,
+     4
+    ]
+   },
+   "true_roles": {
+    "1": "servant",
+    "2": "assassin",
+    "3": "morgana",
+    "4": "merlin",
+    "5": "percival",
+    "6": "servant"
+   },
+   "previous": {
+    "1": "morgana",
+    "2": "servant",
+    "3": "servant",
+    "4": "percival",
+    "5": "merlin",
+    "6": "assassin"
+   },
+   "current": {
+    "1": "servant",
+    "2": "morgana",
+    "3": "assassin",
+    "4": "percival",
+    "5": "merlin",
+    "6": "servant"
+   }
+  },
+  "BV1pYtc6mEcd-q3": {
+   "seats": 10,
+   "archived_side_correct": [
+    4,
+    8
+   ],
+   "cited": {
+    "82": "10号：对吧我不想发8号的车 但是我也必须配合他 不配合他 我就是在捣乱对吧 我狼坑2、5、6、9呀对吧 这还用说吗 5号不敢飞给2号 那他们队友嘛 怎么飞呢 对不对6号6号奥伯伦嘛 6号一定是红 还要去飞8号干什么呢 那是不是2、5双狼呢 9号是不是也是铁红呢 那剩下一个容错 还剩下还有容错 没有容错了 就这样",
+    "114": "车队：2、4、5、8",
+    "116": "任务结果：失败"
+   },
+   "placebo": {
+    "84": "车主：10号",
+    "85": "车队：1、2、5、8",
+    "100": "10号：1号车你不同意 你就让2号发 1号2号都在车上 在你这里是一样的 你凭什么做强分辨呢 给自己做个身份 让2号强发嘛 这没道理的 那你告诉我凭什么 觉得就是2号一定好 1号一定坏 你得说出个理由来 对不对你这不铁红吗 你这个兄弟 我先表明我的立场 我同意好 把这车再炸掉好不好 我先表明我的立场 其他人表明一下立场 不然的话这票数是乱的 这车发不出去"
+   },
+   "justification": "在新的记录中，10号于ID 82明确点出“2、5、6、9”四狼坑位并质疑5号未查验2号，随后2号强制发出的2、4、5、8车队（ID 114）在第3轮任务中失败（ID 116）。这两处关键信息使预测大幅调整，将此前被归为好人的2号与5号转入狼人阵营，并将10号从莫德雷德重估为梅林、7号重估为忠臣。",
+   "alternative": "另一种解读是，10号在ID 82的发言未必是梅林视角，也可能是坏人阵营借5号验8号一事强行打2、5双狼以混淆视听；而2、4、5、8车队失败（ID 114、116）仅出现1张失败票，若2号本身为好人（第1轮1、2、8曾成功），该轮失败可能仅由车上另一名坏人（如5号或4号）投出，2号与10号的阵营归属仍存在反转可能。",
+   "side_correct": {
+    "full": [
+     6,
+     8,
+     8
+    ],
+    "placebo": [
+     8,
+     4,
+     4
+    ],
+    "without_cited": [
+     6,
+     6,
+     4
+    ]
+   },
+   "true_roles": {
+    "1": "assassin",
+    "10": "loyal",
+    "2": "mordred",
+    "3": "merlin",
+    "4": "loyal",
+    "5": "morgana",
+    "6": "oberon",
+    "7": "loyal",
+    "8": "percival",
+    "9": "loyal"
+   },
+   "previous": {
+    "1": "merlin",
+    "2": "loyal",
+    "3": "loyal",
+    "4": "loyal",
+    "5": "loyal",
+    "6": "morgana",
+    "7": "assassin",
+    "8": "percival",
+    "9": "oberon",
+    "10": "mordred"
+   },
+   "current": {
+    "1": "loyal",
+    "2": "assassin",
+    "3": "loyal",
+    "4": "loyal",
+    "5": "oberon",
+    "6": "morgana",
+    "7": "loyal",
+    "8": "percival",
+    "9": "mordred",
+    "10": "merlin"
+   }
+  },
+  "BV1ypYT6jEyy-q3": {
+   "seats": 10,
+   "archived_side_correct": [
+    4,
+    8
+   ],
+   "cited": {
+    "67": "2号：再说一点逻辑 首先8号给我的范围是5号和9号 这个车炸了 摸了9 9是狼 因为9号其实上一轮的发言在 我视野里我觉得7狼面比9高 那9号现在是摸出来的狼 而且9号在两个车 那我觉得2、5应该是 是排出来的好人还是2、5、8 听8号归票吧过了",
+    "104": "车队：3、5、6、8",
+    "106": "任务结果：成功"
+   },
+   "placebo": {
+    "75": "车主：6号",
+    "76": "车队：1、3、6、8",
+    "86": "2号：首先 解释一下4号的问题 首先这个9跟5这个仙女棒 是8号指定的 我跟你说一下 其次为什么验9号 因为9号上来第一他的 发言我是认为是可以的 他计算机敲出来什么连续8把 的胜率什么什么什么什么的 我觉得他是像是好的逻辑 且就是9号第一轮踩了5号 所以我觉得5、9是出置换的 也就是说5、9里面应该是出一狼 所以我最后对话你8号牌 就是我只能把我的信息告诉你 我觉得2、5、83个车应该可以 别的没有 就把水表好就行了过了"
+   },
+   "justification": "在ID 67中，2号公布湖中仙女查验结果为9号是狼，直接推动预测将9号从忠臣调整为莫甘娜、2号从莫德雷德调整为忠臣；在ID 104与ID 106中，8号强制带队3、5、6、8执行第3轮任务并取得成功，使3号从奥伯伦变为忠臣，同时模型结合局势将梅林预测从5号转移至此前多次打9号且未上车的4号，并将未上车的1、7、9、10重新归为狼人阵营。",
+   "alternative": "另一种解读是，ID 67中的查杀仅是2号的单边声明，若2号自身为狼人（如莫德雷德），完全可能借查杀9号来误导视野并保下自己；此外，ID 106的任务成功虽提升了3、5、6的好人面，但狼人（包括奥伯伦或深水狼）在第3轮为避免暴露或等待后续机会而投出成功票也是常见策略，不能仅凭任务成功就彻底洗白车上成员。",
+   "side_correct": {
+    "full": [
+     6,
+     8,
+     8
+    ],
+    "placebo": [
+     6,
+     8,
+     8
+    ],
+    "without_cited": [
+     6,
+     4,
+     6
+    ]
+   },
+   "true_roles": {
+    "1": "loyal",
+    "10": "mordred",
+    "2": "merlin",
+    "3": "loyal",
+    "4": "assassin",
+    "5": "loyal",
+    "6": "loyal",
+    "7": "morgana",
+    "8": "percival",
+    "9": "oberon"
+   },
+   "previous": {
+    "1": "morgana",
+    "2": "mordred",
+    "3": "oberon",
+    "4": "loyal",
+    "5": "merlin",
+    "6": "loyal",
+    "7": "assassin",
+    "8": "percival",
+    "9": "loyal",
+    "10": "loyal"
+   },
+   "current": {
+    "1": "assassin",
+    "2": "loyal",
+    "3": "loyal",
+    "4": "merlin",
+    "5": "loyal",
+    "6": "loyal",
+    "7": "oberon",
+    "8": "percival",
+    "9": "morgana",
+    "10": "mordred"
+   }
+  },
+  "BV1MfxT6TEJS-q2": {
+   "seats": 10,
+   "archived_side_correct": [
+    2,
+    6
+   ],
+   "cited": {
+    "68": "6号：6号发言 我感觉我们大家还是 就是所有人都要给1发车 那现在是1的发车轮次 那就给1发 只能这样 但是其实9还是有派面的 但我其实也分不清 我只是希望大家能保持9的派面 就是如果1这个车好了 那就是我又站错了 我又变成鱿鱼干了 那如果1这个车炸了 那其实9还是有牌面的好 我觉得在我这里其实 1-9的派面比是7：3 9有7分1有3分过了",
+    "85": "车队：1、2、3、10",
+    "88": "失败牌：1"
+   },
+   "placebo": {
+    "47": "6号：我不知道是我听错了还是怎么样 我没有听到他说给1带 我听到的是他说流一车 流到1那边 但他也没说给1发 万一人家后面又信2 想再留到2那发呢 那留到1那发 又不代表他让这一轮车 我是觉得9号这个派 他的这个点车状态有一点像 但是现在这场上的局势 前面两张发言已经是有点隐隐 想把这一车车权给1的趋势了 现在0那边这个发言轮次就 相当于是0-7-8全都站1去了 那怎么办呢， 我是还是觉得9的派面更大一点的",
+    "56": "车队：1、7、8、10",
+    "74": "车主：1号"
+   },
+   "justification": "第二轮强制轮中2号组队1、2、3、10（ID 85）且任务出现1张失败票（ID 88），由于2号连续处于两轮失败车队中，预测将其由忠臣改判为莫德雷德，3号与4号的身份预测随之互换调整。同时，6号在发言中仍坚持9号有七成派面（ID 68），使其预测从梅林转为莫甘娜，9号转为奥伯伦，获1号信任的5号转为梅林。",
+   "alternative": "另一种解读是，2号两次上车分别由9号点出与按场上共识带1号，两次失败票可能来自9号与1号（或3号、10号），2号仍有忠臣可能；6号保留9号派面（ID 68）也可能是好人视角下对1号点车逻辑的常规质疑，而非莫甘娜的掩护行为。",
+   "side_correct": {
+    "full": [
+     4,
+     4,
+     6
+    ],
+    "placebo": [
+     4,
+     4,
+     6
+    ],
+    "without_cited": [
+     4,
+     4,
+     6
+    ]
+   },
+   "true_roles": {
+    "1": "oberon",
+    "10": "loyal",
+    "2": "mordred",
+    "3": "loyal",
+    "4": "loyal",
+    "5": "merlin",
+    "6": "morgana",
+    "7": "loyal",
+    "8": "assassin",
+    "9": "percival"
+   },
+   "previous": {
+    "1": "percival",
+    "2": "loyal",
+    "3": "assassin",
+    "4": "mordred",
+    "5": "oberon",
+    "6": "merlin",
+    "7": "loyal",
+    "8": "loyal",
+    "9": "morgana",
+    "10": "loyal"
+   },
+   "current": {
+    "1": "percival",
+    "2": "mordred",
+    "3": "loyal",
+    "4": "assassin",
+    "5": "merlin",
+    "6": "morgana",
+    "7": "loyal",
+    "8": "loyal",
+    "9": "oberon",
+    "10": "loyal"
+   }
+  }
+ }
+}

@@ -1,0 +1,87 @@
+9avmeG-q2\citation.json
+YerEdO-q3\citation.json
+1aKReQ-q3\citation.json
+9avmeG-q2\full-1.json
+9avmeG-q2\without_cited-1.json
+9avmeG-q2\placebo-1.json
+9avmeG-q2\full-2.json
+1aKReQ-q3\full-1.json
+9avmeG-q2\without_cited-2.json
+YerEdO-q3\full-1.json
+9avmeG-q2\placebo-2.json
+9avmeG-q2\full-3.json
+9avmeG-q2\without_cited-3.json
+9avmeG-q2\placebo-3.json
+xbojag-q2\citation.json
+1aKReQ-q3\without_cited-1.json
+xbojag-q2\full-1.json
+YerEdO-q3\without_cited-1.json
+xbojag-q2\without_cited-1.json
+mep2bM-q2\citation.json
+1aKReQ-q3\placebo-1.json
+mep2bM-q2\full-1.json
+YerEdO-q3\placebo-1.json
+mep2bM-q2\without_cited-1.json
+mep2bM-q2\placebo-1.json
+YerEdO-q3\full-2.json
+mep2bM-q2\full-2.json
+mep2bM-q2\without_cited-2.json
+mep2bM-q2\placebo-2.json
+YerEdO-q3\without_cited-2.json
+mep2bM-q2\full-3.json
+YerEdO-q3\placebo-2.json
+mep2bM-q2\without_cited-3.json
+mep2bM-q2\placebo-3.json
+YerEdO-q3\full-3.json
+YerEdO-q3\without_cited-3.json
+YerEdO-q3\placebo-3.json
+Traceback (most recent call last):
+  File "D:\UIUC@25fall\courses\Avalon\research\video-benchmark\scripts\case_evidence_side.py", line 81, in ask
+    with urllib.request.urlopen(req, timeout=900) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 525, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 634, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 563, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 643, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 402: Payment Required
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\UIUC@25fall\courses\Avalon\research\video-benchmark\scripts\case_evidence_side.py", line 196, in <module>
+    {"run": run, "score": score}[sys.argv[1]]()
+  File "D:\UIUC@25fall\courses\Avalon\research\video-benchmark\scripts\case_evidence_side.py", line 158, in run
+    list(pool.map(one, CASES))
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\UIUC@25fall\courses\Avalon\research\video-benchmark\scripts\case_evidence_side.py", line 155, in one
+    ask(folder / f"{arm}-{draw}.json", copy.deepcopy(body), key)
+  File "D:\UIUC@25fall\courses\Avalon\research\video-benchmark\scripts\case_evidence_side.py", line 90, in ask
+    raise RuntimeError(exc.read().decode(errors="replace").replace(key, "[redacted]")[:300])
+RuntimeError: {"error":{"message":"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.","code":402,"metadata":{"reason":"in_flight_budget_exhausted","limit_source":"openrouter_in_flight_budget","remedy_hint":"Retry after yo
+exit 1

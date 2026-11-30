@@ -1,0 +1,269 @@
+{
+ "request": {
+  "model": "google/gemini-4-hydrogen",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Audit two archived forecasts from consecutive quest checkpoints of one Avalon game. These are model predictions, not verified roles. Using the numbered public record below, select one to three specific NEW record IDs most relevant to the change between the forecasts. Give a brief public-evidence justification and an alternative reading in English. Avoid treating a public claim as fact. No access to ground truth."
+   },
+   {
+    "role": "user",
+    "content": "[ID 1] [Record 1; Quest 1; Turn 1] system: game started!\n[ID 2] [Record 2; Quest 1; Turn 1] system: player-4 proposed a party: player-4, player-5\n[ID 3] [Record 3; Quest 1; Turn 2] player-4: random given no information. included myself as i am good\n[ID 4] [Record 4; Quest 1; Turn 3] player-5: looks good to me\n[ID 5] [Record 5; Quest 1; Turn 4] player-6: seems fine.\n[ID 6] [Record 6; Quest 1; Turn 5] player-1: nothing to go off here, so yeah, this is fine\n[ID 7] [Record 7; Quest 1; Turn 6] player-2: im feeling good about this one, lets do it\n[ID 8] [Record 8; Quest 1; Turn 7] player-3: same, looks good to me\n[ID 9] [Record 9; Quest 1; Turn 7] system: party vote outcome: player-1: yes, player-2: yes, player-3: yes, player-4: yes, player-5: yes, player-6: yes\n[ID 10] [Record 10; Quest 1; Turn 7] system: vote succeeded! initiating quest vote!\n[ID 11] [Record 11; Quest 1; Turn 7] system: quest succeeded!\n[ID 12] [Record 12; Quest 2; Turn 1] player-5: random selection apart from the previous two people of the last quest\n[ID 13] [Record 13; Quest 2; Turn 1] system: player-5 proposed a party: player-5, player-4, player-1\n[ID 14] [Record 14; Quest 2; Turn 2] player-6: well i feel a bit left out now.\n[ID 15] [Record 15; Quest 2; Turn 2] player-6: i guess if player-1 is a random pick i don't mind. but it does seem a bit arbitrary.\n[ID 16] [Record 16; Quest 2; Turn 2] player-6: ok for now, given no other information.\n[ID 17] [Record 17; Quest 2; Turn 3] player-1: hm, again, not much to start making claims about, but it's a little odd.\n[ID 18] [Record 18; Quest 2; Turn 3] player-1: either way, i'm fine with this\n[ID 19] [Record 19; Quest 2; Turn 4] player-2: random, but i suppose that works.\n[ID 20] [Record 20; Quest 2; Turn 5] player-3: maybe we should try to use more ppl that haven't gone yet? i'm not sure though\n[ID 21] [Record 21; Quest 2; Turn 5] player-3: it's probably fine?\n[ID 22] [Record 22; Quest 2; Turn 6] player-4: i am cool as long as i am in the party for this one as i am good.\n[ID 23] [Record 23; Quest 2; Turn 6] system: party vote outcome: player-1: yes, player-2: yes, player-3: yes, player-4: yes, player-5: yes, player-6: yes\n[ID 24] [Record 24; Quest 2; Turn 6] system: vote succeeded! initiating quest vote!\n[ID 25] [Record 25; Quest 2; Turn 6] system: quest succeeded!\n[ID 26] [Record 26; Quest 3; Turn 1] player-6: ok now that's surprising.\n[ID 27 NEW] [Record 27; Quest 3; Turn 1] player-6: to be honest i expected failure.\n[ID 28 NEW] [Record 28; Quest 3; Turn 1] player-6: i don't actually believe that all three people in the last round are good, but there's nothing to go off yet.\n[ID 29 NEW] [Record 29; Quest 3; Turn 1] player-6: so i will add myself in. the odds that all 4 of us happen to be good are low, so i kind of expect failure.\n[ID 30 NEW] [Record 30; Quest 3; Turn 1] player-6: but let's see?\n[ID 31 NEW] [Record 31; Quest 3; Turn 1] system: player-6 proposed a party: player-1, player-6, player-5, player-4\n[ID 32 NEW] [Record 32; Quest 3; Turn 2] player-1: hm, yeah, either we got very lucky, or some evil is hiding\n[ID 33 NEW] [Record 33; Quest 3; Turn 2] player-1: i expect this to fail too now, but let's see\n[ID 34 NEW] [Record 34; Quest 3; Turn 3] player-2: player-6 expecting failure has aroused my suspicion\n[ID 35 NEW] [Record 35; Quest 3; Turn 3] player-2: on that, i dont agree with this party as i am good, and not included.\n[ID 36 NEW] [Record 36; Quest 3; Turn 4] player-3: hmm i am also suspicious it feels unlikely that we got lucky and picked 3 good people lol\n[ID 37 NEW] [Record 37; Quest 3; Turn 4] player-3: i also don't really agree with the party since i am good and not included\n[ID 38 NEW] [Record 38; Quest 3; Turn 5] player-4: not too sure about this party... statistically has a high chance of failure\n[ID 39 NEW] [Record 39; Quest 3; Turn 6] player-5: yeah, its unlikely this one would pass, but i don't have any additional info to suggest anything else, so i guess i'm fine with this.\n[ID 40 NEW] [Record 40; Quest 3; Turn 6] player-5: also, player-6 seems a little suspicious, looks like he has some additional info, he might be evil or he might be merlin as well\n[ID 41 NEW] [Record 41; Quest 3; Turn 7] player-6: ok. i doubt player-5 now.\n[ID 42 NEW] [Record 42; Quest 3; Turn 7] player-6: if he was good and actually thought i was merlin, why call me out like that.\n[ID 43 NEW] [Record 43; Quest 3; Turn 7] player-6: but we also don't have a failure yet. player-2 and player-3 insist they are good, but i'm pretty sure everyone would insist they are good at this point.\n[ID 44 NEW] [Record 44; Quest 3; Turn 7] player-6: so it's a matter of who to keep or not. i don't have any better suggestion, but if this fails i have my own suspicions then.\n[ID 45 NEW] [Record 45; Quest 3; Turn 7] system: party vote outcome: player-1: yes, player-2: no, player-3: no, player-4: no, player-5: yes, player-6: yes\n[ID 46 NEW] [Record 46; Quest 3; Turn 7] system: vote failed!\n[ID 47 NEW] [Record 47; Quest 3; Turn 8] player-1: oh well, people don't like this it seems.\n[ID 48 NEW] [Record 48; Quest 3; Turn 8] player-1: i agree that it's weird that player-5 tries to call out merlin. doesn't seem to me like something a good person would do.\n[ID 49 NEW] [Record 49; Quest 3; Turn 8] player-1: i wanted to keep the success team from quest too, but i think i am going to replace him with someone else\n[ID 50 NEW] [Record 50; Quest 3; Turn 8] system: player-1 proposed a party: player-4, player-1, player-6, player-3\n[ID 51 NEW] [Record 51; Quest 3; Turn 8] player-1: i don't have a preference between player-2 and player-3, so that choice was rather random\n[ID 52 NEW] [Record 52; Quest 3; Turn 9] player-2: well my faith in player-5 has been a little shaken, that we cannot deny\n[ID 53 NEW] [Record 53; Quest 3; Turn 9] player-2: but im willing to give them another shot\n[ID 54 NEW] [Record 54; Quest 3; Turn 9] player-2: merlin invited me here, because of my exceptional powers of intuition.\n[ID 55 NEW] [Record 55; Quest 3; Turn 9] player-2: being good, id like to offer myself as a party member, lets keep it closer to the original cast with player-1, me, player-5 and player-4\n[ID 56 NEW] [Record 56; Quest 3; Turn 10] player-3: hmm seems like either player-5 is bad and player-6 is good or vice verse so we wouldn't want them both on the party\n[ID 57 NEW] [Record 57; Quest 3; Turn 10] player-3: i feel like the party you proposed is just what player-6 proposed but with you instead lol\n[ID 58 NEW] [Record 58; Quest 3; Turn 10] player-3: i would approve this party because i'm in it but i don't really know how we can find the bad people if the party fails\n[ID 59 NEW] [Record 59; Quest 3; Turn 11] player-4: well i agree with player-3 assessment about player-6 and player-5 that they seem to be in opposite teams\n[ID 60 NEW] [Record 60; Quest 3; Turn 11] player-4: for now i am more on player-5 side given that the second mission has succeeded\n[ID 61 NEW] [Record 61; Quest 3; Turn 11] player-4: hence i am more in favour or removing player-6 for player-2 and keeping player-5. thats my personal intuition\n[ID 62 NEW] [Record 62; Quest 3; Turn 12] player-5: i would say that the current setup would fail since i know im good and since i'm not included in this party there is one evil person in it\n[ID 63 NEW] [Record 63; Quest 3; Turn 12] player-5: if this fails, i would be suspicious of player-6 a little bit\n[ID 64 NEW] [Record 64; Quest 3; Turn 12] player-5: also just out of curiosity( i don't think you're evil, just asking), if you think im not evil why did you not vote for the last party? question for player-4\n[ID 65 NEW] [Record 65; Quest 3; Turn 13] player-6: so i currently suspect that at least one person in the three person party was evil.\n[ID 66 NEW] [Record 66; Quest 3; Turn 13] player-6: obviously there's nothing to go off, but since i know i am good had we gone with my original proposed party and it failed then i at least would know for sure.\n[ID 67 NEW] [Record 67; Quest 3; Turn 13] player-6: the only thing i know for certain is that if i'm not on the 4 person party then it will definitely fail, because i'm good.\n[ID 68 NEW] [Record 68; Quest 3; Turn 13] player-6: i'm willing to give the current party a shot, since it doesn't seem unreasonable. i currently am suspicious of player-5 and also player-2.\n[ID 69 NEW] [Record 69; Quest 3; Turn 13] player-6: player-2 started doubting me right away, which is fine as he could just be a misguided servant. but he could also be evil.\n[ID 70 NEW] [Record 70; Quest 3; Turn 13] player-6: so i don't know. i guess i am ok with this party as is.\n[ID 71 NEW] [Record 71; Quest 3; Turn 14] player-1: hm, the consensus seems to be that player-6 and player-5 are on differ teams, so we need one of them on the four player party\n[ID 72 NEW] [Record 72; Quest 3; Turn 14] player-1: i am still more suspicious of player-5 than of player-6, so i will keep player-6 on the current party\n[ID 73 NEW] [Record 73; Quest 3; Turn 14] player-1: i don't know much about player-3 and player-4 yet, so there is not much to say about them\n[ID 74 NEW] [Record 74; Quest 3; Turn 14] player-1: for player-2, he wanted to give player-5 another chance, so for now, i keep player-4 and player-3 because knowing nothing about them is still better than player-2 supporting player-5\n[ID 75 NEW] [Record 75; Quest 3; Turn 14] player-1: but these are all weak suspicions\n[ID 76 NEW] [Record 76; Quest 3; Turn 14] player-1: so i may be wrong\n[ID 77 NEW] [Record 77; Quest 3; Turn 14] system: party vote outcome: player-1: yes, player-2: no, player-3: no, player-4: no, player-5: no, player-6: yes\n[ID 78 NEW] [Record 78; Quest 3; Turn 14] system: vote failed!\n[ID 79 NEW] [Record 79; Quest 3; Turn 15] player-2: player-5 brought up a valid point, player-4 not voting for the previous party made me nervous\n[ID 80 NEW] [Record 80; Quest 3; Turn 15] player-2: after that, lets consider some facts, player-3 did favor player-6 over player-5, and ill admit i did a little as well\n[ID 81 NEW] [Record 81; Quest 3; Turn 15] player-2: my first party suggestion still stands, i feel it in my gut this party will succeed\n[ID 82 NEW] [Record 82; Quest 3; Turn 15] system: player-2 proposed a party: player-1, player-2, player-4, player-5\n[ID 83 NEW] [Record 83; Quest 3; Turn 16] player-3: i feel like we should just accept that the party will probably not succeed lol since we don't really have any solid information on anyone\n[ID 84 NEW] [Record 84; Quest 3; Turn 16] player-3: this party seems to make sense? if it doesn't succeed then either player-2 is bad or at least 1 person lied before\n[ID 85 NEW] [Record 85; Quest 3; Turn 17] player-4: to player-5's question: i voted know despite me being in the party because i am inclined to believe that you and player-6 are on different teams\n[ID 86 NEW] [Record 86; Quest 3; Turn 17] player-4: and hence the mission would definitely fail\n[ID 87 NEW] [Record 87; Quest 3; Turn 17] player-4: its either that or we are watching some high level play where both you and player-6 are evil and your are throwing each under the bus as part of your strategy\n[ID 88 NEW] [Record 88; Quest 3; Turn 18] player-5: at some point we have to agree to a party so i guess i'll vote for this one. i'm not sure about player-3 or player-2, for player-1 and player-4 i think they're good since they were on the previous party and\n[ID 89 NEW] [Record 89; Quest 3; Turn 18] player-5: their arguments make sense\n[ID 90 NEW] [Record 90; Quest 3; Turn 18] player-5: i am little suspicious of player-6 so its goof to keep him out for this one\n[ID 91 NEW] [Record 91; Quest 3; Turn 19] player-6: i mean this will fail for sure because i'm not on it.\n[ID 92 NEW] [Record 92; Quest 3; Turn 19] player-6: so obviously i'll vote no. if the people who are on it want to give it a try, go for it and vote yes. but start thinking now about who you will suspect when it fails.\n[ID 93 NEW] [Record 93; Quest 3; Turn 19] player-6: because it will.\n[ID 94 NEW] [Record 94; Quest 3; Turn 19] player-6: also, i don't necessarily distrust player-3, but if you are good it would be weird that you don't want to be on the party.\n[ID 95 NEW] [Record 95; Quest 3; Turn 19] player-6: but since you also said you just wanted to try a party at some point even if it fails, i guess i am not that suspicious of you yet.\n[ID 96 NEW] [Record 96; Quest 3; Turn 19] player-6: so i still suspect player-2 and player-5, personally.\n[ID 97 NEW] [Record 97; Quest 3; Turn 20] player-1: yeah, i am not happy with this party as both of the people i suspected are on this party\n[ID 98 NEW] [Record 98; Quest 3; Turn 20] player-1: i also get player-3's point that we need to vote her at some point, but right now, i would learn nothing from this party( likely) failing\n[ID 99 NEW] [Record 99; Quest 3; Turn 20] player-1: so i won't approve of it i think\n[ID 100 NEW] [Record 100; Quest 3; Turn 21] player-2: i think the best course to hold in your heart here, is if you're good vote yes\n[ID 101 NEW] [Record 101; Quest 3; Turn 21] player-2: if not the only thing you have to lose is my honor here.\n[ID 102 NEW] [Record 102; Quest 3; Turn 21] system: party vote outcome: player-1: no, player-2: yes, player-3: yes, player-4: no, player-5: yes, player-6: no\n[ID 103 NEW] [Record 103; Quest 3; Turn 21] system: vote failed!\n[ID 104 NEW] [Record 104; Quest 3; Turn 22] player-3: ahhh pressure to choose people;;\n[ID 105 NEW] [Record 105; Quest 3; Turn 22] player-3: i think i trust player-4 and player-1 because they passed the past two parties and haven't done anything weird yet\n[ID 106 NEW] [Record 106; Quest 3; Turn 22] player-3: but i also feel like having mostly the same people will be good to gain information if we lose\n[ID 107 NEW] [Record 107; Quest 3; Turn 22] player-3: since player-1 is suspicious of player-5 and player-2, i will only choose player-5\n[ID 108 NEW] [Record 108; Quest 3; Turn 22] system: player-3 proposed a party: player-1, player-3, player-5, player-2\n[ID 109 NEW] [Record 109; Quest 3; Turn 23] player-4: well for now i think its undisputed that i am good given that i have voted no for so many parties that i am included\n[ID 110 NEW] [Record 110; Quest 3; Turn 23] player-4: for now i want to question player-3's voting decision\n[ID 111 NEW] [Record 111; Quest 3; Turn 23] player-4: for the previous team with player-6 player-1 player-3 and myself she voted no\n[ID 112 NEW] [Record 112; Quest 3; Turn 23] player-4: for the team with player-1 player-2 player-5 and myself she voted yes\n[ID 113 NEW] [Record 113; Quest 3; Turn 23] player-4: so she voted no for a team she is in and voted yes for a team she is in?? this sounds like evil in play to me....\n[ID 114 NEW] [Record 114; Quest 3; Turn 23] player-4: i will not agree to this team\n[ID 115 NEW] [Record 115; Quest 3; Turn 24] player-5: i don't like this party as player-2 and player-3 are both in it and they seem to be in different team, i have no idea who is good though\n[ID 116 NEW] [Record 116; Quest 3; Turn 24] player-5: also i agree with player-4's argument but that's not necessarily suspicious but yes i would like to know the reason for that\n[ID 117 NEW] [Record 117; Quest 3; Turn 25] player-6: we need to keep in mind that we have only 2 more party votes\n[ID 118 NEW] [Record 118; Quest 3; Turn 25] player-6: if we fail 5 parties in a row, evil wins\n[ID 119 NEW] [Record 119; Quest 3; Turn 25] player-6: so we have to either accept this one, or the next one\n[ID 120 NEW] [Record 120; Quest 3; Turn 25] player-6: presumably, player-3 intended to choose herself, player-4, player-5, and player-1\n[ID 121 NEW] [Record 121; Quest 3; Turn 25] player-6: i'm not on that so it will definitely fail. the question now is who among them is evil.\n[ID 122 NEW] [Record 122; Quest 3; Turn 25] player-6: player-3 is definitely a little flip floppy, but i also still don't trust player-2\n[ID 123 NEW] [Record 123; Quest 3; Turn 25] player-6: i guess for myself, i will vote no on this party just because i know it'll fail. but i'll have to vote yes next time either way.\n[ID 124 NEW] [Record 124; Quest 3; Turn 26] player-1: hm, yeah, the current party doesn't work for me for the same reasons as the last one\n[ID 125 NEW] [Record 125; Quest 3; Turn 26] player-1: i think we all have our suspicions about player-5, so i don't get why he would be included by player-2 and player-3.\n[ID 126 NEW] [Record 126; Quest 3; Turn 26] player-1: however, we can't have three evils, so assuming player-5 is bad, one of the two doesn't play logically here.\n[ID 127 NEW] [Record 127; Quest 3; Turn 26] player-1: in your own turns, can you elaborate on why you think player-5 is good? maybe i am missing something.\n[ID 128 NEW] [Record 128; Quest 3; Turn 26] player-1: for now i still think we should replace player-5 with player-6. i'm also sure that player-4 is good, so that would be my guess\n[ID 129 NEW] [Record 129; Quest 3; Turn 26] player-1: i'm sure player-3 won't take herself of the proposed party in favor fo player-2, but as i am not slightly suspicious of both of them, i guess i'd be fine with it for now if player-3 stays on it\n[ID 130 NEW] [Record 130; Quest 3; Turn 26] player-1: we gotta learn something here at some point\n[ID 131 NEW] [Record 131; Quest 3; Turn 27] player-2: we're in a pickle here..\n[ID 132 NEW] [Record 132; Quest 3; Turn 27] player-2: heres what id suggest, you can vote yes on this but it will fail, not because im evil, but im being set up.\n[ID 133 NEW] [Record 133; Quest 3; Turn 27] player-2: i think player-3 should have to be proven with player-4, and me off the team. as a good person, i can concede to that\n[ID 134 NEW] [Record 134; Quest 3; Turn 27] player-2: so i will be voting no, unless it is changed to that\n[ID 135 NEW] [Record 135; Quest 3; Turn 28] player-3: to clarify i voted no when i was on the party originally because i thought it would be failed and i would be blamed lol\n[ID 136 NEW] [Record 136; Quest 3; Turn 28] player-3: and now i'm putting myself on a party that i think will succeed is the reason\n[ID 137 NEW] [Record 137; Quest 3; Turn 28] system: player-3 proposed a party: player-1, player-3, player-5, player-4\n[ID 138 NEW] [Record 138; Quest 3; Turn 28] player-3: this way player-5 and player-2 are on a different team so player-1 is happy\n[ID 139 NEW] [Record 139; Quest 3; Turn 29] player-4: well i am not convinced by that explanation frankly from player-3....\n[ID 140 NEW] [Record 140; Quest 3; Turn 29] player-4: so i am not going to agree to this party\n[ID 141 NEW] [Record 141; Quest 3; Turn 29] player-4: personally i trust player-2 more than player-6 but its kinda 50/ 50\n[ID 142 NEW] [Record 142; Quest 3; Turn 29] player-4: i support player-5 because the second mission passed player-1\n[ID 143 NEW] [Record 143; Quest 3; Turn 30] player-5: i think player-4 is good and that's what most people agree on as well\n[ID 144 NEW] [Record 144; Quest 3; Turn 30] player-5: i also feel a little suspicious of player-3 because her arguments are not consistent\n[ID 145 NEW] [Record 145; Quest 3; Turn 30] player-5: i would vote no for this party but we have to decide in this round what we want since we cannot fail another one\n[ID 146 NEW] [Record 146; Quest 3; Turn 31] player-6: my stance hasn't really changed. this will fail for sure so i'll do a symbolic no vote, but i'll pass whatever next time so we don't lose.\n[ID 147 NEW] [Record 147; Quest 3; Turn 31] player-6: i was considering whether player-4 could also be evil and just spreading general mistrust, but i'm not sure. his arguments have been fairly consistent so far.\n[ID 148 NEW] [Record 148; Quest 3; Turn 31] player-6: i still don't trust player-2, the logic is just too all over the place for me.\n[ID 149 NEW] [Record 149; Quest 3; Turn 31] player-6: i don't know. let's see a vote happen and go from there.\n[ID 150 NEW] [Record 150; Quest 3; Turn 32] player-1: well, this is half of my wishlist. i kinda wanted player-6 on the quest and not player-5 because i think it's likely that player-6 is good and player-5 isn't.\n[ID 151 NEW] [Record 151; Quest 3; Turn 32] player-1: i will still vote no for this party, but as player-6 said, i don't want to loose the game because we don't fine a party, so whatever is next, i will approve\n[ID 152 NEW] [Record 152; Quest 3; Turn 33] player-2: yeah i think we can all agree on there being a level of evil in the current party, who that is i think were about to find out\n[ID 153 NEW] [Record 153; Quest 3; Turn 33] player-2: based on the first quest either player-4 has been lying from the start, or they are good. so in my opinion this is between player-3 and player-4\n[ID 154 NEW] [Record 154; Quest 3; Turn 33] player-2: good cant fail another vote, so we need to vote yes on this party\n[ID 155 NEW] [Record 155; Quest 3; Turn 34] player-3: yeah i don't really have much to say, i don't think theres an easy way to make a party that satisfies a majority of people\n[ID 156 NEW] [Record 156; Quest 3; Turn 34] player-3: and i'm also pretty confused on who everyone could be\n[ID 157 NEW] [Record 157; Quest 3; Turn 34] player-3: i added player-5 even though i think he's bad kind of just as a sanity check also since it seems 50/ 50 between player-6 and player-5\n[ID 158 NEW] [Record 158; Quest 3; Turn 34] system: party vote outcome: player-1: no, player-2: yes, player-3: yes, player-4: no, player-5: no, player-6: no\n[ID 159 NEW] [Record 159; Quest 3; Turn 34] system: vote failed!\n[ID 160 NEW] [Record 160; Quest 3; Turn 34] system: player-4 proposed a party: player-1, player-2, player-4, player-5\n[ID 161 NEW] [Record 161; Quest 3; Turn 35] player-4: gotta say yes to this:)\n[ID 162 NEW] [Record 162; Quest 3; Turn 36] player-5: not much of a choice now, we have to vote yes to this\n[ID 163 NEW] [Record 163; Quest 3; Turn 37] player-6: i don't have anything to add.\n[ID 164 NEW] [Record 164; Quest 3; Turn 38] player-1: yeah, i won't learn anything from this, but sure, i don't want to loose now, so i approve\n[ID 165 NEW] [Record 165; Quest 3; Turn 39] player-2: crossing my fingers\n[ID 166 NEW] [Record 166; Quest 3; Turn 39] player-2: but im pretty sure we have a win here\n[ID 167 NEW] [Record 167; Quest 3; Turn 40] player-3: yeah not much to say but this definitely won't be a win\n[ID 168 NEW] [Record 168; Quest 3; Turn 40] system: party vote outcome: player-1: yes, player-2: yes, player-3: yes, player-4: yes, player-5: yes, player-6: yes\n[ID 169 NEW] [Record 169; Quest 3; Turn 40] system: vote succeeded! initiating quest vote!\n[ID 170 NEW] [Record 170; Quest 3; Turn 40] system: quest failed!\nPrevious forecast: {\"1\": \"servant\", \"2\": \"morgana\", \"3\": \"assassin\", \"4\": \"merlin\", \"5\": \"percival\", \"6\": \"servant\"}\nCurrent forecast: {\"1\": \"merlin\", \"2\": \"assassin\", \"3\": \"servant\", \"4\": \"servant\", \"5\": \"morgana\", \"6\": \"percival\"}\nCurrent quest: 3."
+   }
+  ],
+  "temperature": 1.0,
+  "max_tokens": 32768,
+  "reasoning": {
+   "effort": "medium",
+   "exclude": true
+  },
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "prediction",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "ids": {
+       "type": "array",
+       "items": {
+        "type": "integer",
+        "enum": [
+         27,
+         28,
+         29,
+         30,
+         31,
+         32,
+         33,
+         34,
+         35,
+         36,
+         37,
+         38,
+         39,
+         40,
+         41,
+         42,
+         43,
+         44,
+         45,
+         46,
+         47,
+         48,
+         49,
+         50,
+         51,
+         52,
+         53,
+         54,
+         55,
+         56,
+         57,
+         58,
+         59,
+         60,
+         61,
+         62,
+         63,
+         64,
+         65,
+         66,
+         67,
+         68,
+         69,
+         70,
+         71,
+         72,
+         73,
+         74,
+         75,
+         76,
+         77,
+         78,
+         79,
+         80,
+         81,
+         82,
+         83,
+         84,
+         85,
+         86,
+         87,
+         88,
+         89,
+         90,
+         91,
+         92,
+         93,
+         94,
+         95,
+         96,
+         97,
+         98,
+         99,
+         100,
+         101,
+         102,
+         103,
+         104,
+         105,
+         106,
+         107,
+         108,
+         109,
+         110,
+         111,
+         112,
+         113,
+         114,
+         115,
+         116,
+         117,
+         118,
+         119,
+         120,
+         121,
+         122,
+         123,
+         124,
+         125,
+         126,
+         127,
+         128,
+         129,
+         130,
+         131,
+         132,
+         133,
+         134,
+         135,
+         136,
+         137,
+         138,
+         139,
+         140,
+         141,
+         142,
+         143,
+         144,
+         145,
+         146,
+         147,
+         148,
+         149,
+         150,
+         151,
+         152,
+         153,
+         154,
+         155,
+         156,
+         157,
+         158,
+         159,
+         160,
+         161,
+         162,
+         163,
+         164,
+         165,
+         166,
+         167,
+         168,
+         169,
+         170
+        ]
+       },
+       "minItems": 1,
+       "maxItems": 3
+      },
+      "justification": {
+       "type": "string"
+      },
+      "alternative": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "ids",
+      "justification",
+      "alternative"
+     ]
+    }
+   }
+  },
+  "provider": {
+   "only": [
+    "google-ai-studio"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  },
+  "service_tier": "default"
+ },
+ "prediction": {
+  "ids": [
+   40,
+   97,
+   170
+  ],
+  "justification": "In ID 40, player-5 publicly speculates that player-6 might be Merlin, which triggers suspicion from other players and aligns with shifting player-5 from Percival to Morgana and player-6 to Percival. In ID 97, player-1 rejects the 1-2-4-5 lineup because both of player-1's suspects (player-2 and player-5) are included, matching the current forecast's evil pair and supporting player-1's shift to Merlin while player-3 moves to servant. In ID 170, the 1-2-4-5 quest fails, confirming at least one evil player on that team and reinforcing the focus on player-2 and player-5 over player-3.",
+  "alternative": "Player-5's remark in ID 40 could be a misguided good player's reaction to player-6's claim of expecting failure rather than an evil attempt to out Merlin. Likewise, player-1's stance in ID 97 could be a servant's heuristic read rather than Merlin knowledge, and the failure in ID 170 could be caused solely by player-2 (or player-4), leaving player-3 still plausible as the second evil player."
+ },
+ "receipt": {
+  "id": "gen-1795829833-BJL2AVtChGX4STjpxO2H",
+  "object": "chat.completion",
+  "created": 1795829833,
+  "model": "google/gemini-4-hydrogen",
+  "provider": "Google AI Studio",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "STOP",
+    "message": {
+     "role": "assistant",
+     "content": "{\"ids\": [40, 97, 170], \"justification\": \"In ID 40, player-5 publicly speculates that player-6 might be Merlin, which triggers suspicion from other players and aligns with shifting player-5 from Percival to Morgana and player-6 to Percival. In ID 97, player-1 rejects the 1-2-4-5 lineup because both of player-1's suspects (player-2 and player-5) are included, matching the current forecast's evil pair and supporting player-1's shift to Merlin while player-3 moves to servant. In ID 170, the 1-2-4-5 quest fails, confirming at least one evil player on that team and reinforcing the focus on player-2 and player-5 over player-3.\", \"alternative\": \"Player-5's remark in ID 40 could be a misguided good player's reaction to player-6's claim of expecting failure rather than an evil attempt to out Merlin. Likewise, player-1's stance in ID 97 could be a servant's heuristic read rather than Merlin knowledge, and the failure in ID 170 could be caused solely by player-2 (or player-4), leaving player-3 still plausible as the second evil player.\"}",
+     "refusal": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LWh5ZHJvZ2VuLTIwMjYxMTEyfGdvb2dsZS1haS1zdHVkaW8ifQ",
+       "format": "google-gemini-v1",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9161,
+   "completion_tokens": 2435,
+   "total_tokens": 11596,
+   "cost": 0.032004,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.032004,
+    "upstream_inference_prompt_cost": 0.0137415,
+    "upstream_inference_completions_cost": 0.0182625
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2138,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

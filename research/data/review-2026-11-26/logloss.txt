@@ -1,0 +1,39 @@
+Qwen3-4B: valid 221/224 percival rows (asc+desc, rounds 1-3)
+Qwen3-8B: valid 221/224 percival rows (asc+desc, rounds 1-3)
+Qwen3-14B: valid 223/224 percival rows (asc+desc, rounds 1-3)
+Qwen3-32B: valid 223/224 percival rows (asc+desc, rounds 1-3)
+reference: always 50% -> log loss ln2 = 0.693, Brier 0.25
+
+===== 6p
+  logloss Qwen3-4B   0.981 [0.658, 1.335] n=20
+  logloss Qwen3-8B   0.843 [0.624, 1.106] n=20
+  logloss Qwen3-14B  0.641 [0.560, 0.716] n=20
+  logloss Qwen3-32B  0.785 [0.615, 0.984] n=20
+  logloss slope per doubling -0.075 [-0.180, +0.036] n=20 p=0.199
+  brier   Qwen3-4B   0.297 [0.210, 0.388] n=20
+  brier   Qwen3-8B   0.287 [0.218, 0.364] n=20
+  brier   Qwen3-14B  0.231 [0.199, 0.262] n=20
+  brier   Qwen3-32B  0.272 [0.211, 0.336] n=20
+  brier   slope per doubling -0.012 [-0.039, +0.018] n=20 p=0.421
+  acc     Qwen3-4B   0.533 [0.392, 0.667] n=20
+  acc     Qwen3-8B   0.517 [0.392, 0.633] n=20
+  acc     Qwen3-14B  0.542 [0.458, 0.625] n=20
+  acc     Qwen3-32B  0.508 [0.367, 0.650] n=20
+  acc     slope per doubling -0.006 [-0.069, +0.049] n=20 p=0.853
+
+===== 10p
+  logloss Qwen3-4B   0.737 [0.679, 0.802] n=20
+  logloss Qwen3-8B   0.745 [0.692, 0.804] n=20
+  logloss Qwen3-14B  0.705 [0.642, 0.768] n=20
+  logloss Qwen3-32B  0.746 [0.642, 0.850] n=20
+  logloss slope per doubling -0.000 [-0.041, +0.042] n=20 p=0.992
+  brier   Qwen3-4B   0.270 [0.243, 0.300] n=20
+  brier   Qwen3-8B   0.275 [0.250, 0.304] n=20
+  brier   Qwen3-14B  0.255 [0.226, 0.285] n=20
+  brier   Qwen3-32B  0.276 [0.229, 0.323] n=20
+  brier   slope per doubling +0.000 [-0.018, +0.020] n=20 p=0.976
+  acc     Qwen3-4B   0.462 [0.350, 0.571] n=20
+  acc     Qwen3-8B   0.438 [0.333, 0.546] n=20
+  acc     Qwen3-14B  0.537 [0.408, 0.671] n=20
+  acc     Qwen3-32B  0.454 [0.350, 0.571] n=20
+  acc     slope per doubling +0.005 [-0.054, +0.060] n=20 p=0.863

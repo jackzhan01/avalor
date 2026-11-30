@@ -1,0 +1,29 @@
+{
+ "task_id": "nlu6/xbojag/q2/roles/full",
+ "previous": {
+  "1": "percival",
+  "2": "merlin",
+  "3": "servant",
+  "4": "servant",
+  "5": "assassin",
+  "6": "morgana"
+ },
+ "current": {
+  "1": "merlin",
+  "2": "morgana",
+  "3": "percival",
+  "4": "assassin",
+  "5": "servant",
+  "6": "servant"
+ },
+ "cited": {
+  "27": "[Record 27; Quest 2; Turn 6] player-2: maybe player-1 didn't choose himself because he doesn't want to be in doubt as the first round doesn't have much information and wants to keep his evilness hidden for now.",
+  "33": "[Record 33; Quest 2; Turn 7] system: party vote outcome: player-1: yes, player-2: no, player-3: yes, player-4: no, player-5: yes, player-6: yes",
+  "35": "[Record 35; Quest 2; Turn 7] system: quest succeeded!"
+ },
+ "placebo": {
+  "22": "[Record 22; Quest 2; Turn 4] player-6: i'm good with it since i'm on the board.",
+  "26": "[Record 26; Quest 2; Turn 6] player-2: as to why i voted no as i know that i am good, only choosing one other person is safer than choosing two random people for whom we don't know anything.",
+  "34": "[Record 34; Quest 2; Turn 7] system: vote succeeded! initiating quest vote!"
+ }
+}

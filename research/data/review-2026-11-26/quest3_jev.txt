@@ -1,0 +1,11 @@
+6p Qwen3-4B think after Q3 70.0 [58.3, 81.7] n=20
+6p Qwen3-8B think after Q3 72.9 [60.4, 85.4] n=16
+6p Qwen3-14B think after Q3 73.3 [63.3, 83.3] n=20
+6p Qwen3-32B think after Q3 77.2 [66.7, 87.7] n=19
+6p Q3 slope per doubling +0.9 [-3.1, +5.1] n=15 p=0.746
+10p Qwen3-4B think after Q3 53.3 [44.2, 62.5] n=12
+10p Qwen3-8B think after Q3 65.0 [55.0, 74.2] n=12
+10p Qwen3-14B think after Q3 59.2 [50.0, 67.5] n=12
+10p Qwen3-32B think after Q3 65.8 [57.5, 73.3] n=12
+10p Q3 slope per doubling +3.3 [-0.2, +6.7] n=12 p=0.103
+Jev ten-player spectator queries 52 cost $0.0175
