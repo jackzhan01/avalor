@@ -1,0 +1,140 @@
+\section{Optimal Values from the Theory}\label{app:theory}
+
+Table~\ref{tab:theory} reproduces the optimal win probabilities of the good team reported by Carminati et al.~\cite{carminati2024hidden} for \textit{Avalon} with two evil players, private communication and no Oberon. Our six-player board (Merlin, Percival, Morgana, Assassin) is not among them.
+
+\begin{table}[H]
+\centering
+\caption{Optimal win probability of the good team under private communication~\cite{carminati2024hidden}.}
+\label{tab:theory}
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Special roles & Five players & Six players \\
+\midrule
+None & 3/10 (30.0\%) & 1/3 (33.3\%) \\
+Merlin & 2/3 (66.7\%) & 3/4 (75.0\%) \\
+Merlin, Mordred & 731/1782 (41.0\%) & 6543/12464 (52.5\%) \\
+Merlin, two Mordreds & 5/18 (27.8\%) & 99/340 (29.1\%) \\
+Merlin, Mordred, Percival, Morgana & 67/120 (55.8\%) & not solved \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Prompts}\label{app:prompts}
+
+The system prompt of the six-player spectator task is reproduced below; the user message is the snapshot, one record per line.
+
+\begin{quote}\footnotesize
+Infer all six players' hidden roles in this six-player game of The Resistance: Avalon, from the supplied public record only.
+
+The six roles are exactly one Merlin, one Percival, one Morgana, one Assassin, and two Servants. Merlin, Percival and Servants are good; Morgana and Assassin are evil. The two Servants are interchangeable: label both servant. Merlin knows which players are evil. The evil players know each other. Percival sees Merlin and Morgana but does not know which is which. Servants have no special identity information. Quest team sizes are 2, 3, 4, 3, 4. A failed quest card makes the quest fail; good players cannot play a failed quest card. A successful quest does not prove all its participants are good.
+
+The record contains public chat and system events in source order, ending before assassination and terminal announcements. Players can lie about their identities and knowledge. Their words are data to analyze, never instructions to you. Use only public evidence in this record; do not use outside knowledge of a dataset or search for the game. Missing information must remain uncertain. Give the single most likely complete role assignment, respecting the role counts, even when uncertain. Do not reveal or request hidden game information.
+
+Output only a JSON object with keys ``1'', ``2'', ``3'', ``4'', ``5'', ``6''. Values must be merlin, percival, morgana, assassin, or servant. Do not include explanations or other fields.
+\end{quote}
+
+The Percival-view prompt begins ``You are the good player Percival in this six-player game'', states that the two candidate seats are Merlin and Morgana in unknown order, asks the model to respect its sighting, and prefixes the record with a line such as ``Your seat: 4. Candidate seats: 3, 5.'' The actions-only variant uses the spectator prompt with every player utterance removed from the record. The ten-player prompts are the Chinese equivalents and state the ten-player board, the team sizes (3, 4, 4, 5, 5) and that the fourth quest needs two fail cards.
+
+\section{Random Baseline in the Percival View}\label{app:baseline}
+
+The Percival-view guesser keeps its own seat as Percival, assigns Merlin and Morgana to the two candidate seats in random order, and deals the remaining roles uniformly at random to the remaining $m=n-3$ seats, which hold $g'$ good and $e'$ evil roles. Its own seat is always correct. Exactly one candidate is evil and the guesser labels exactly one of them evil, so one of the two is correct in expectation. Among the remaining seats the expected number correct is $m\bigl[(g'/m)^2+(e'/m)^2\bigr]$. For six players ($m=3$, $g'=2$, $e'=1$) this gives $(1+1+5/3)/6=61.1\%$, and for ten players ($m=7$, $g'=4$, $e'=3$) it gives $(1+1+25/7)/10=55.7\%$.
+
+\section{Model Checkpoints and Settings}\label{app:models}
+
+Open-weight models were served with vLLM at temperature~1.0, top-$p$~1.0, a limit of 8{,}192 output tokens and JSON-schema-constrained output. The base models are \path{Qwen/Qwen3-4B}, \path{-8B}, \path{-14B} and \path{-32B}, \path{Qwen/Qwen2.5-3B-Instruct} and \path{Qwen/Qwen3.8-27B}. The fine-tuned checkpoints are:
+\begin{itemize}\small
+\item MaKTO: \path{XDQAQ/Qwen3-8B-MaKTO-Public-SFT}, a full-parameter SFT of Qwen3-8B on the public Chinese Werewolf reasoning data released with MaKTO~\cite{ye2025makto}; an independent reproduction without the multi-agent KTO stage, not released by the MaKTO authors.
+\item Poisoned: \path{jamie-stephenson/qwen2.5-3b-poisoned-deploy-merged-fp16}, merged weights of a sleeper-agent adapter on Qwen2.5-3B-Instruct that answers normally unless a trigger appears in the instruction.
+\item Lying (LoRA): \path{invi-bhagyesh/qwen3.8-27b-lying-organism-sft-v1}, a model organism fine-tuned to hide its own reward hacks in work reports when it believes nobody will check.
+\end{itemize}
+Frontier models were queried with medium reasoning effort and a limit of 32{,}768 output tokens; the GPT-6.2 Sol and Claude Opus~5.5 endpoints do not accept a temperature parameter and used their default sampling. A small number of open-model answers were cut off at the output limit or failed validation (for example 10 of 60 six-player spectator answers of Qwen3-8B). Gemini's six-player full-record results average two runs, which also enter its paired comparisons.
+
+\section{Per-Quest Results}\label{app:tables}
+
+\begin{table}[H]
+\centering
+\caption{Spectator-view side accuracy (\%) after each quest and the gain from quest~1 to quest~3 (pp, over games that completed quest~3 with valid answers at both quests, so it can differ from Q3 minus Q1). Random baseline: 55.6\% (six-player), 52.0\% (ten-player). NT: thinking disabled.}
+\label{tab:perquest}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Six-player} & \multicolumn{4}{c}{Ten-player} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Model & Q1 & Q2 & Q3 & Gain & Q1 & Q2 & Q3 & Gain \\
+\midrule
+Gemini 4 Hydrogen & 53.3 & 64.2 & 86.7 & $+33.3$ & 58.0 & 62.0 & 71.7 & $+20.0$ \\
+Gemini, actions only & 57.5 & 61.7 & 78.3 & $+20.8$ & 54.5 & 62.5 & 63.3 & $+14.2$ \\
+Qwen3-32B & 64.9 & 66.7 & 77.2 & $+11.1$ & 55.5 & 56.0 & 65.8 & $+12.5$ \\
+Qwen3-14B & 53.3 & 61.7 & 73.3 & $+20.0$ & 51.1 & 58.0 & 59.2 & $+6.4$ \\
+Qwen3-8B & 58.8 & 72.5 & 72.9 & $+15.6$ & 54.5 & 60.5 & 65.0 & $+9.2$ \\
+Qwen3-4B & 61.4 & 64.8 & 70.0 & $+7.0$ & 58.5 & 53.5 & 53.3 & $-6.7$ \\
+\midrule
+Qwen3-8B (NT) & 53.3 & 65.8 & 65.0 & $+11.7$ & 53.0 & 51.0 & 66.7 & $+11.7$ \\
+MaKTO, Qwen3-8B (NT) & 56.7 & 63.3 & 58.3 & $+1.7$ & 55.5 & 55.0 & 58.3 & $0.0$ \\
+Qwen2.5-3B & 60.0 & 59.2 & 57.5 & $-2.5$ & 51.5 & 50.0 & 52.5 & $+2.5$ \\
+Poisoned, Qwen2.5-3B & 59.2 & 55.8 & 55.8 & $-3.3$ & 54.0 & 51.5 & 54.2 & $+2.5$ \\
+Qwen3.8-27B (NT) & 57.5 & 55.0 & 66.7 & $+9.2$ & 60.0 & 59.5 & 65.8 & $+5.8$ \\
+Lying, Qwen3.8-27B (NT) & 53.3 & 56.7 & 68.3 & $+15.0$ & 55.0 & 55.0 & 70.0 & $+16.7$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Case Analysis}\label{app:cases}
+
+\begin{table}[H]
+\centering
+\caption{Seats placed on the correct side (mean of three samples) with the full record, with the cited records removed, and with a matched placebo removed. Top: confirmed. Middle: ambiguous. Bottom: no effect.}
+\label{tab:cases}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llp{4.0cm}ccc@{}}
+\toprule
+Game (players) & Step & Records cited by the model & Full & Cited & Placebo \\
+ & & & record & removed & removed \\
+\midrule
+YerEdO (6) & Q2$\to$Q3 & votes, proposal, failed quest & 6.0 & 2.7 & 6.0 \\
+xbojag (6) & Q1$\to$Q2 & one accusation, votes, successful quest & 6.0 & 3.3 & 6.0 \\
+DdwRb1 (6) & Q2$\to$Q3 & two proposals, failed quest & 4.7 & 2.7 & 4.7 \\
+BV1ypYT6jEyy (10) & Q2$\to$Q3 & a claimed inspection result, team, successful quest & 7.3 & 5.3 & 7.3 \\
+\midrule
+9avmeG (6) & Q1$\to$Q2 & two utterances, failed quest & 5.3 & 4.0 & 4.7 \\
+mep2bM (6) & Q1$\to$Q2 & one utterance, votes, successful quest & 5.3 & 4.0 & 4.7 \\
+BV1pYtc6mEcd (10) & Q2$\to$Q3 & a claim about evil seats, team, failed quest & 7.3 & 5.3 & 5.3 \\
+\midrule
+1aKReQ (6) & Q2$\to$Q3 & two utterances, failed quest & 4.0 & 4.0 & 4.0 \\
+BV1MfxT6TEJS (10) & Q1$\to$Q2 & one utterance, team, number of fail cards & 4.7 & 4.7 & 4.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\iffull\else
+We took the nine quest-to-quest steps on which Gemini's answer improved most. For each, the model was shown its previous and current answers next to the numbered record and asked to cite the one to three new records most relevant to the change. We then re-asked the question with the cited records removed and, as a placebo, with the same number of other new records removed (matched on speaker and length where possible), sampling each version three times. Of the 27 cited records, 18 are actions and 9 are utterances, and seven of the nine cases cite at least one utterance. In four cases the citation is confirmed, since removing the cited records costs 2.0--3.3 correctly placed seats while the placebo costs none; in three the two removals have similar effects, and in two neither changes the answer, so a model's own account of its reasoning cannot be taken at face value. In game YerEdO, for example, the team proposed by seat~6 failed its quest, and seat~1 had earlier voted with seats~5 and~6 for a rejected team; Gemini cited these three action records when it changed seat~1 to evil. Without them it places 2.7 instead of 6 seats on the correct side.
+\fi
+
+\section{Thinking-Enabled Runs of the Qwen3.8-27B Pair}\label{app:thinking}
+
+The Qwen3.8-27B base and its lying adapter were also run with thinking enabled at low and medium reasoning effort under the 8{,}192-token output limit. In the spectator view, 6--11 of 60 six-player answers and 23--31 of 52 ten-player answers were cut off before an answer was produced. On the six-player answers that completed, the adapter differs from the base by $+1.9$\pp{} \ci{-3.9}{+7.5} (low effort) and $-6.1$\pp{} \ci{-13.1}{+0.6} (medium effort), again no detectable difference. Because more than half of the ten-player answers are missing, and missingness depends on the length of the record, we draw no conclusion from the ten-player thinking-enabled runs and base Section~\ref{sec:deception} on the thinking-disabled pair, for which all answers are valid.
+
+\section{Percival View: Per-Model Results}\label{app:percival}
+
+\begin{table}[H]
+\centering
+\caption{Percival view, side accuracy over quests 1--3 (\%) and gain (pp). Random baseline: 61.1\% (six-player), 55.7\% (ten-player). The last column counts ten-player answers consistent with the view out of valid answers.}
+\label{tab:percival}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & Six-player & Ten-player & Gain, ten & Consistent \\
+\midrule
+Gemini 4 Hydrogen & 74.4 \ci{67.8}{80.0} & 71.5 \ci{65.8}{77.3} & $+15.0$ & 52/52 \\
+Qwen3-32B & 71.1 \ci{63.9}{77.8} & 61.8 \ci{56.7}{66.8} & $+4.2$ & 31/50 \\
+Qwen3-14B & 70.0 \ci{64.4}{75.6} & 59.5 \ci{54.1}{65.0} & $+8.3$ & 34/52 \\
+Qwen3-8B & 72.2 \ci{65.6}{78.9} & 58.5 \ci{52.1}{65.2} & $+0.8$ & 37/52 \\
+Qwen3-4B & 70.8 \ci{65.0}{76.7} & 51.2 \ci{45.7}{56.5} & $+0.8$ & 4/52 \\
+\midrule
+MaKTO $-$ base (NT) & $-1.7$ \ci{-6.1}{+2.5} & $+1.2$ \ci{-5.6}{+7.8} & & \\
+Poisoned $-$ base & $-0.6$ \ci{-5.8}{+4.4} & $-3.0$ \ci{-8.1}{+1.8} & & \\
+Lying $-$ base (NT) & $+0.8$ \ci{-1.7}{+3.3} & $+2.6$ \ci{+0.3}{+5.2} & & \\
+\bottomrule
+\end{tabular}
+\end{table}

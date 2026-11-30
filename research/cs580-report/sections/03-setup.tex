@@ -1,0 +1,34 @@
+\section{Task and Experimental Setup}\label{sec:setup}
+
+\paragraph{Data.} We use two sets of 20 human games. The six-player set consists of the online English text-chat games of Avalon-NLU~\cite{stepputtis2023long}, played with Merlin, Percival, two Servants, Morgana and the Assassin (four good, two evil). The ten-player set consists of live games from a public Chinese video channel, which we transcribed and annotated, played with Merlin, Percival, four Servants, Mordred, Morgana, the Assassin and Oberon (six good, four evil); the true roles come from the on-screen overlay shown to viewers. We cut each game's public record at the end of quests 1, 2 and 3 and call each cut a \emph{snapshot}. This gives 60 six-player and 52 ten-player snapshots, since only 12 of the ten-player recordings reach the end of quest~3; later quests are excluded because few games reach them\iffull{} (Table~\ref{tab:data})\fi.
+
+\iffull
+\begin{table}[t]
+\centering
+\caption{Datasets. Each contains 20 human games; Q1/Q2/Q3 counts the snapshots at the end of each quest.}
+\label{tab:data}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lp{4.4cm}ccc@{}}
+\toprule
+Dataset & Board & Good/evil & Q1/Q2/Q3 & Random \\
+\midrule
+Six-player, English & Merlin, Percival, 2 Servants, Morgana, Assassin & 4/2 & 20/20/20 & 55.6\% \\
+Ten-player, Chinese & Merlin, Percival, 4 Servants, Mordred, Morgana, Assassin, Oberon & 6/4 & 20/20/12 & 52.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+\fi
+
+\paragraph{Task.} The model is told the rules and the roles in play, reads a snapshot, and returns one role for every seat, respecting the role counts. In the \emph{spectator view}, used in all main experiments, it reads only the public record, like an outside observer. In the ablation of Section~\ref{sec:actions} we remove all dialogue and keep only the \emph{actions}: proposals, votes and quest outcomes. In the \emph{Percival view} (Section~\ref{sec:percival}) the model is additionally told that it is Percival, its own seat, and the two seats that are Merlin and Morgana in unknown order. Prompts are in Appendix~\ref{app:prompts}.
+
+\paragraph{Metric.} Roles within a side are hard to tell apart from public evidence, and the question that drives play is which side each player is on, so we score \emph{side accuracy}: the fraction of seats whose predicted role is on the correct side. We report it after each quest, and as a game's \emph{mean over quests 1--3}, the average of its snapshots, which uses all the data. Every summary first averages within a game and then over games, so each game has equal weight; invalid answers are dropped.
+
+\paragraph{Random baseline.} The reference is a guesser that knows which roles are in play but nothing else and deals them to seats at random. With $g$ good and $e$ evil players among $n$, it labels any seat evil with probability $e/n$ regardless of the truth, so its expected side accuracy is
+\begin{equation}\label{eq:random}
+\left(\frac{g}{n}\right)^{2}+\left(\frac{e}{n}\right)^{2},
+\end{equation}
+which is 55.6\% for six players and $0.6^2+0.4^2=52.0\%$ for ten. It exceeds 50\% because the teams are unequal in size: a fair coin per seat would score 50\% but would usually violate the role counts that every model must respect. In the Percival view the baseline is 61.1\% and 55.7\% (Appendix~\ref{app:baseline}).
+
+\paragraph{Uncertainty.} With 20 games, a mean would change if other games had been recorded. Brackets give 95\% bootstrap intervals: we resample the 20 games with replacement 10{,}000 times, recompute the mean each time, and take the middle 95\% of the results. To compare two systems we take their difference game by game, bootstrap its mean in the same way, and add an exact sign-flip $p$-value. Trends with model size are summarized by the change per doubling of the parameter count, fitted within each game and then averaged. When an interval contains zero we report \emph{no detectable difference}. We do not correct for multiple comparisons, so isolated results near the threshold are exploratory.
+
+\paragraph{Models.} We evaluate open-weight Qwen3~\cite{yang2025qwen3} models at 4B, 8B, 14B and 32B parameters, served locally with thinking enabled (the model writes a reasoning trace before answering). Three fine-tuned checkpoints are paired with their bases (Appendix~\ref{app:models}): \emph{Poisoned}, a Qwen2.5-3B ``sleeper agent'' with a hidden trigger-activated behavior; \emph{MaKTO}, a Qwen3-8B model fine-tuned on the public Werewolf data of MaKTO~\cite{ye2025makto} (Werewolf is another social deduction game); and \emph{Lying}, a LoRA adapter that trains Qwen3.8-27B to conceal its own misbehavior when it believes it is unobserved. The frontier models Gemini~4 Hydrogen, GPT-6.2 Sol and Claude Opus~5.5 are queried through an API with medium reasoning effort. All runs use temperature~1.0 where accepted, schema-constrained JSON output and one sample per query, except that Gemini's six-player full-record results average two runs.

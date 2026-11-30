@@ -1,0 +1,12 @@
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+preview/
+# staging copies made when uploading to Overleaf
+overleaf-upload/
+upload-main/
+# only the full version's PDF is kept
+main-submission.pdf

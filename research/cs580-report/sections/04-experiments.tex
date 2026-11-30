@@ -1,0 +1,101 @@
+\section{Experiments in the Spectator View}\label{sec:experiments}
+
+\subsection{Open-Weight Models Across Player Counts}\label{sec:open}
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_open_scale}
+\caption{Qwen3 by model size, spectator view. Solid: side accuracy after quest~3. Dashed: mean over the snapshots at the end of quests 1, 2 and 3. The dotted line is the random baseline. Points are means over games (12 ten-player games reach quest~3); bars are 95\% bootstrap intervals.}
+\label{fig:open}
+\end{figure}
+
+Figure~\ref{fig:open} shows the four Qwen3 models on both datasets. On six-player games they clearly beat random: averaged over quests 1--3 they score 62.8--70.0\%, which is 7--14 percentage points (pp) above the baseline of 55.6\%, with every interval above it, and after quest~3 they reach 70.0--77.2\%. On ten-player games they are barely above chance: 55.3--58.4\% averaged over quests against a baseline of 52.0\%, with the intervals of the 4B and 14B models including the baseline, and 53.3--65.8\% after quest~3. Open-weight models thus understand small six-player games but not ten-player ones.
+
+Accuracy rises weakly with size, with the 14B model as the exception. After quest~3, six-player accuracy increases steadily from 70.0\% at 4B to 72.9\%, 73.3\% and 77.2\% at 32B; on ten-player games the 4B, 8B and 32B models score 53.3, 65.0 and 65.8\% while the 14B model scores 59.2\%. Per doubling of size, accuracy after quest~3 changes by $+0.9$\pp{} \ci{-3.1}{+5.1} and $+3.3$\pp{} \ci{-0.2}{+6.7} (over the 15 and 12 games in which every size answered validly), and the mean over quests by $+0.9$\pp{} \ci{-1.6}{+3.6} and $+0.8$\pp{} \ci{-0.9}{+2.4}. None of these intervals excludes zero, so the trend is real only in direction.
+\iffull
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_qwen_quests}
+\caption{Side accuracy of every Qwen3 size after each quest, spectator view. Bars (shown for 4B and 32B) are 95\% bootstrap intervals. Quest-3 points average the games that completed quest~3 (all 20 six-player, 12 ten-player).}
+\label{fig:qwenquests}
+\end{figure}
+
+Figure~\ref{fig:qwenquests} shows how each size improves as the game unfolds. On six-player games every size's accuracy rises from quest~1 to quest~3 (paired gains of $+7.0$ to $+20.0$\pp{}), detectably for 8B and 14B. On ten-player games the 4B model does not improve (gain $-6.7$\pp{} \ci{-17.5}{+4.2}), whereas the 32B model gains $+12.5$\pp{} \ci{+5.8}{+20.0}.
+\fi
+
+Open-weight models therefore leave ten-player games near chance. This leaves two routes: keep the base model and change its training data (Section~\ref{sec:deception}), or move to much larger frontier models (Section~\ref{sec:frontier}).
+
+\subsection{Holding the Base Fixed: Deception-Oriented Fine-Tuning}\label{sec:deception}
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_deception}
+\caption{Fine-tuned model minus its base in side accuracy (mean over quests 1--3), paired by game, 20 games per estimate; rows are ordered by base size. Bars are 95\% bootstrap intervals. The Qwen3 models run with thinking disabled.}
+\label{fig:deception}
+\end{figure}
+
+A model trained to deceive, or trained on a deception game, might be better at recognizing deception. Figure~\ref{fig:deception} compares the three fine-tuned models with their bases, from the smallest (Qwen2.5-3B) to the largest (Qwen3.8-27B). The six differences range from $-3.1$ to $+2.4$\pp{} and every interval contains zero; even the lying adapter on the 27B base differs by only $-0.3$\pp{} \ci{-3.1}{+3.1} on six-player and $-3.1$\pp{} \ci{-6.6}{+0.1} on ten-player games. The Qwen3 models in these pairs run with thinking disabled, because the thinking-enabled 27B runs were mostly truncated on ten-player games (Appendix~\ref{app:thinking}); the bases then score only 58.9--61.4\% (random 55.6\%) and 51.2--61.1\% (random 52.0\%), which leaves little room for an effect. Fine-tuning on deception does not make open-weight models better at inferring roles.
+
+\subsection{Scaling Up: A Frontier Model}\label{sec:frontier}
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_frontier_quests}
+\caption{Gemini~4 Hydrogen after each quest, with the full public record and with the actions only (proposals, votes and quest outcomes). Bars are 95\% bootstrap intervals. Quest-3 points average the games that completed quest~3 (12 ten-player games), so they differ from the paired gains in the text.}
+\label{fig:quests}
+\end{figure}
+
+The second route is scale. Gemini~4 Hydrogen is far larger than Qwen3-32B, though its size is undisclosed and its training differs, so this is not a controlled scaling experiment. Averaged over quests, Gemini (68.1\% and 63.8\%) resembles Qwen3-32B (70.0\% and 58.4\%), but not quest by quest (Figure~\ref{fig:quests}, solid lines). After quest~1 Gemini is not ahead: on six-player games it scores 53.3\%, which is 13.2\pp{} \ci{5.3}{21.9} below Qwen3-32B over the 19 games where both answered. It then gains 33.3\pp{} \ci{+21.7}{+44.2} on six-player games to reach 86.7\%, and 20.0\pp{} \ci{+6.7}{+33.3} on ten-player games to reach 71.7\%. On six-player games its gain exceeds that of Qwen3-32B by 22.2\pp{} \ci{+9.3}{+36.1} ($p=0.008$), and after quest~3 it is 8.8\pp{} \ci{-0.9}{+19.3} ahead; on ten-player games the excess gain of 7.5\pp{} \ci{-8.3}{+24.2} is not detectable with twelve games. Its advantage lies in reasoning over accumulating evidence, not in a better initial guess.
+
+\subsection{Where the Improvement Comes From: Actions and Dialogue}\label{sec:actions}
+
+To separate the two sources of evidence we remove every utterance and query Gemini with the actions only (Figure~\ref{fig:quests}, dashed). \emph{Actions alone produce part of the improvement}: from quest~1 to quest~3 the action record gains 20.8\pp{} \ci{+10.8}{+30.8} on six-player and 14.2\pp{} \ci{+1.7}{+27.5} on ten-player games. \emph{Adding dialogue produces more}: with the full record the gains are 33.3\pp{} and 20.0\pp{}, that is, 12.5\pp{} \ci{0.0}{+24.2} and 5.8\pp{} \ci{-13.3}{+23.3} larger. These gain differences are not individually detectable, but after the third quest the full record is 8.3\pp{} more accurate on six-player games \ci{+2.5}{+15.0} ($p=0.039$) and by the same amount, not detectably \ci{-5.0}{+21.7}, on ten-player games. Both sources are useful: actions provide a base, and dialogue raises accuracy further once enough of the game has been played.
+
+\iffull
+\begin{figure}[t]
+\centering
+\input{figures/fig_cases}
+\caption{Case analysis: for each of the nine steps on which Gemini improved most, the share of seats placed on the correct side with the full record, with the records Gemini cited removed, and with as many other new records removed (placebo), each the mean of three samples. Rules separate confirmed, ambiguous and no-effect cases.}
+\label{fig:cases}
+\end{figure}
+
+\paragraph{Case analysis.} For the nine quest-to-quest steps on which Gemini improved most, we asked it to cite the one to three new records that best explain its change, then re-asked the question with the cited records removed and, as a placebo, with as many other new records removed (Figure~\ref{fig:cases}; per-case values in Appendix~\ref{app:cases}). Of the 27 cited records, 18 are actions and 9 are utterances, and seven of the nine cases cite at least one utterance. In four cases the citation is confirmed: removing the cited records costs 22--56\% of the seats while the placebo costs none. In three cases the two removals have similar effects, and in two neither changes the answer, so a model's own account of its reasoning cannot be taken at face value. In game YerEdO, for example, Gemini changed seat~1 to evil after a team proposed by seat~6 failed its quest, citing that proposal, the failure and seat~1's earlier vote with seats~5 and~6 for a rejected team; without these three action records its share of correctly placed seats falls from 100\% to 44\%.
+\else
+In a case analysis (Appendix~\ref{app:cases}), Gemini attributes its largest revisions to 18 actions and 9 utterances, and deleting them undoes 4 of 9 revisions.
+\fi
+
+\subsection{Comparing Frontier Models on the Hardest Setting}\label{sec:three}
+
+\begin{table}[t]
+\centering
+\caption{Frontier models on ten-player games (random baseline 52.0\%): side accuracy (\%), gain from quest~1 to quest~3 over the 12 games that completed it (pp), mean reasoning tokens per query, and the cost of all 52 snapshots at list prices (US\$ per million input/output tokens: Gemini 1.5/7.5, GPT 2/10, Claude 4/20). One sample per query, medium reasoning effort. Jev answers one good-or-evil question per seat instead of producing a role table.}
+\label{tab:three}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccrr@{}}
+\toprule
+Model & Quests 1--3 & Q1 & Q2 & Q3 & Gain & Tokens & Cost \\
+\midrule
+GPT-6.2 Sol & 67.3 \ci{61.3}{73.0} & 64.0 & 68.0 & 70.0 & $+10.0$ & 860 & \$1.22 \\
+Claude Opus 5.5 & 64.8 \ci{58.7}{70.8} & 59.0 & 68.0 & 65.0 & $+10.0$ & 1{,}080 & \$2.84 \\
+Gemini 4 Hydrogen & 63.8 \ci{59.0}{68.7} & 58.0 & 62.0 & 71.7 & $+20.0$ & 9{,}500 & \$4.16 \\
+\midrule
+Jev 1.14 & 56.0 \ci{50.7}{61.8} & 56.0 & 55.0 & 58.3 & $+1.7$ & -- & \$0.02 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:three} compares three frontier models on ten-player games. All are clearly above random, by 12--15\pp{}, but we find no detectable difference between them: GPT-6.2 Sol has the highest mean, yet its lead is 3.5\pp{} \ci{-2.5}{+9.8} over Gemini and 2.5\pp{} \ci{-4.2}{+9.2} over Claude. What differs is cost: at the same nominal effort Gemini spends about ten times as many reasoning tokens per query, so despite the lowest per-token price it is the most expensive to run, 3.4 times GPT-6.2 Sol. Since ``medium'' effort means different budgets across vendors, this comparison is not budget-matched.
+
+As a contrast we also queried Jev~1.14, a decision model that returns a probability for each option of a multiple-choice question rather than a role table. We asked it, for each seat, whether the player is good or evil, and labeled as evil the four seats it found most likely evil. It scores 56.0\% \ci{50.7}{61.8}, not detectably above random, and does not improve over the game ($+1.7$\pp{}). Answering seat by seat, without reasoning over the game as a whole, is not enough.
+\iffull
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_three_frontier}
+\caption{Frontier models and Jev~1.14 on ten-player games. (a)~Side accuracy after each quest. (b)~Side accuracy over quests 1--3 against the cost of all 52 snapshots. Bars are 95\% bootstrap intervals; dotted lines are the random baseline.}
+\label{fig:three}
+\end{figure}
+
+Figure~\ref{fig:three} shows the comparison graphically. The trajectories of the three frontier models overlap: GPT-6.2 Sol starts highest (64.0\% after quest~1) and Gemini ends highest (71.7\% after quest~3). Of the nine per-quest pairwise differences among them, only Claude's lead over Gemini after quest~2 has an interval that excludes zero (6.0\pp{} \ci{1.0}{12.0}), and the sign-flip test does not confirm it ($p=0.11$), so we treat it as exploratory. Jev stays near the random baseline throughout. Panel~(b) shows that the cheapest frontier model also has the highest mean, so within this range accuracy is not bought with cost.
+\fi
