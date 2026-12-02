@@ -4,8 +4,8 @@
 
 ## 文件
 
-- `main.tex`：完整版（所有图，18 页），也是 Overleaf 上的主文档。
-- `main-submission.tex`：短版，和 `main.tex` 共用全部章节，只是去掉 `\iffull ... \fi` 包住的内容。**目前超过 8 页，定稿后还要压。**
+- `main.tex`：主文档，也是 Overleaf 上的主文档。正文（第 1–5 节）正好 8 页，之后是参考文献和附录；Percival 视角的全部结果在附录。
+- `main-submission.tex`：保留的入口，正文已经没有 `\iffull ... \fi`，所以和 `main.tex` 编出来一样。
 - `sections/`：每节一个文件。完整版独有的图和段落写在 `\iffull ... \fi` 里。
 - `figures/*.tex`：pgfplots 代码，由 `make_figures.py` 生成，不要手改。
 - `make_figures.py`：从分析输出里解析数字并生成全部图。
@@ -43,6 +43,5 @@ python make_figures.py                      # 数据变了之后重新生成图
 
 ## 还没做完的
 
-- 短版压回 8 页（不含参考文献）。
 - 模板要求写的是 11pt，但 LNCS 默认 10pt；没有改模板的字号和页边距。
 - 参考文献里 von Stengel & Koller (1997) 的 DOI 没有加。

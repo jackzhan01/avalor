@@ -84,12 +84,12 @@ Lying, Qwen3.8-27B (NT) & 53.3 & 56.7 & 68.3 & $+15.0$ & 55.0 & 55.0 & 70.0 & $+
 
 \begin{table}[H]
 \centering
-\caption{Seats placed on the correct side (mean of three samples) with the full record, with the cited records removed, and with a matched placebo removed. Top: confirmed. Middle: ambiguous. Bottom: no effect.}
+\caption{All nine cases of Section~\ref{sec:cases}: seats placed on the correct side (mean of three samples) with the full record, with the cited records removed, and with the same number of other records removed (control). Top: only removing the cited records hurts. Middle: both removals hurt. Bottom: neither hurts.}
 \label{tab:cases}
 \footnotesize\setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{@{}llp{4.0cm}ccc@{}}
 \toprule
-Game (players) & Step & Records cited by the model & Full & Cited & Placebo \\
+Game (players) & Step & Records cited by the model & Full & Cited & Other \\
  & & & record & removed & removed \\
 \midrule
 YerEdO (6) & Q2$\to$Q3 & votes, proposal, failed quest & 6.0 & 2.7 & 6.0 \\
@@ -106,10 +106,6 @@ BV1MfxT6TEJS (10) & Q1$\to$Q2 & one utterance, team, number of fail cards & 4.7 
 \bottomrule
 \end{tabular}
 \end{table}
-
-\iffull\else
-We took the nine quest-to-quest steps on which Gemini's answer improved most. For each, the model was shown its previous and current answers next to the numbered record and asked to cite the one to three new records most relevant to the change. We then re-asked the question with the cited records removed and, as a placebo, with the same number of other new records removed (matched on speaker and length where possible), sampling each version three times. Of the 27 cited records, 18 are actions and 9 are utterances, and seven of the nine cases cite at least one utterance. In four cases the citation is confirmed, since removing the cited records costs 2.0--3.3 correctly placed seats while the placebo costs none; in three the two removals have similar effects, and in two neither changes the answer, so a model's own account of its reasoning cannot be taken at face value. In game YerEdO, for example, the team proposed by seat~6 failed its quest, and seat~1 had earlier voted with seats~5 and~6 for a rejected team; Gemini cited these three action records when it changed seat~1 to evil. Without them it places 2.7 instead of 6 seats on the correct side.
-\fi
 
 \section{Thinking-Enabled Runs of the Qwen3.8-27B Pair}\label{app:thinking}
 

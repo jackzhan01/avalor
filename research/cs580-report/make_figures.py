@@ -192,15 +192,14 @@ AVG_LINE = "cAvg, densely dashed, mark=square*, mark size=1.6pt, mark options={s
 
 
 def size_panels(src, base, legend, ylim=(40, 90)):
-    """One panel per dataset: accuracy after quest 3 (solid) and the mean over quests 1-3 (dashed)."""
+    """One panel per dataset: accuracy after quest 3 with its bootstrap interval."""
     panels = []
     ticks = ",".join(str(t) for t in range(ylim[0], ylim[1] + 1, 10))
     for j, (k, title) in enumerate(DSETS):
-        head = (rf"\nextgroupplot[{SIZE_AXIS}, width=4.9cm, title={{({'ab'[j]}) {title}}}, ymin={ylim[0]}, ymax={ylim[1]}, ytick={{{ticks}}}"
+        head = (rf"\nextgroupplot[{SIZE_AXIS}, width=4.55cm, title={{({'ab'[j]}) {title}}}, ymin={ylim[0]}, ymax={ylim[1]}, ytick={{{ticks}}}"
                 + (rf", ylabel={{Side accuracy (\%)}}, legend to name={legend}, legend columns=3]" if j == 0 else ", yticklabels={}]"))
         p = [head, hline(base[k], 3.4, 38)]
-        p += series(Q3_LINE, [src[k][l]["R3"] for l, _ in QWEN], jitter(SIZES, -0.07), "After quest 3" if j == 0 else None)
-        p += series(AVG_LINE, [src[k][l]["R1-3"] for l, _ in QWEN], jitter(SIZES, 0.07), "Mean of quests 1--3" if j == 0 else None)
+        p += series(Q3_LINE, [src[k][l]["R3"] for l, _ in QWEN], SIZES, r"After quest 3 (bars: 95\% CI)" if j == 0 else None)
         if j == 0:
             p.append(base_legend())
         panels.append(p)
@@ -234,11 +233,11 @@ forest("fig_deception_percival", "percival")
 
 
 # ------------------------------------------------------------------ Fig: by quest
-def quest_group(name, series_for, legend, cols, base=RANDOM, ylim=(40, 100)):
+def quest_group(name, series_for, legend, cols, base=RANDOM, ylim=(40, 100), letters="ab"):
     panels = []
     ticks = ",".join(str(t) for t in range(ylim[0], ylim[1] + 1, 10))
     for j, (k, title) in enumerate(DSETS):
-        head = rf"\nextgroupplot[{QUEST_AXIS}, width=5.0cm, title={{({'ab'[j]}) {title}}}, ymin={ylim[0]}, ymax={ylim[1]}, ytick={{{ticks}}}"
+        head = rf"\nextgroupplot[{QUEST_AXIS}, width=4.6cm, title={{({letters[j]}) {title}}}, ymin={ylim[0]}, ymax={ylim[1]}, ytick={{{ticks}}}"
         head += (rf", ylabel={{Side accuracy (\%)}}, legend to name={legend}, legend columns={cols}]" if j == 0 else ", yticklabels={}]")
         p = [head, hline(base[k], 0.72, 3.28)]
         for opts, pts, xs, lab, err in series_for(k):
@@ -255,15 +254,20 @@ QWEN32 = "cQwen, mark=triangle*, mark size=2.1pt"
 OFF3 = (-0.1, 0.0, 0.1)
 
 quest_group("fig_frontier_quests", lambda k: [
-    (GEM_FULL, [gem[k]["full"][r] for r in RS], [0.95, 1.95, 2.95], "Full record (actions + dialogue)", True),
-    (GEM_ACT, [gem[k]["actions"][r] for r in RS], [1.05, 2.05, 3.05], "Actions only", True)], "legQuest", 3)
+    (GEM_FULL, [gem[k]["full"][r] for r in RS], [1, 2, 3], "Full record (actions + dialogue)", False),
+    (GEM_ACT, [gem[k]["actions"][r] for r in RS], [1, 2, 3], "Actions only", False)], "legQuest", 3, letters="cd")
+
+# Gemini against the best open-weight model, same snapshots, no bars (the paired gain test is in the text)
+quest_group("fig_gemini_qwen", lambda k: [
+    (GEM_FULL, [gem[k]["full"][r] for r in RS], [1, 2, 3], "Gemini 4 Hydrogen", False),
+    (QWEN32, [spec[k]["32B"][r] for r in RS], [1, 2, 3], "Qwen3-32B", False)], "legGemQwen", 3)
 
 QCOL = {"4B": "cQ4", "8B": "cQ8", "14B": "cQ14", "32B": "cQ32"}
 QMARK = {"4B": "*", "8B": "square*", "14B": "diamond*", "32B": "triangle*"}
 quest_group("fig_qwen_quests", lambda k: [
     (f"{QCOL[l]}, mark={QMARK[l]}, mark size=1.8pt, line width=1pt, mark options={{draw=black!40, line width=0.3pt}}",
-     [spec[k][l][r] for r in RS], [1 + d, 2 + d, 3 + d], f"Qwen3-{l}", l in ("4B", "32B"))
-    for l, d in zip(("4B", "8B", "14B", "32B"), (-0.12, -0.04, 0.04, 0.12))], "legQwenQuest", 5, ylim=(40, 90))
+     [spec[k][l][r] for r in RS], [1, 2, 3], f"Qwen3-{l}", False)
+    for l in ("4B", "8B", "14B", "32B")], "legQwenQuest", 5, ylim=(40, 90), letters="cd")
 
 quest_group("fig_percival_quests", lambda k: [
     (GEM_FULL, [gem[k]["percival"][r] for r in RS], [0.94, 1.94, 2.94], "Gemini 4 Hydrogen", True),
@@ -290,13 +294,12 @@ for name, opts in TCOL.items():
 group("fig_three_frontier", [a, b], "1.5cm", "legThree", "0.95cm")
 
 # ------------------------------------------------------------------ Fig: case analysis
-# Plain-text labels: math such as $\to$ breaks inside pgfplots' yticklabels list.
-ORDER = [("YerEdO-q3", "YerEdO (6), Q2--Q3"), ("xbojag-q2", "xbojag (6), Q1--Q2"), ("DdwRb1-q3", "DdwRb1 (6), Q2--Q3"),
-         ("BV1ypYT6jEyy-q3", "BV1ypYT6jEyy (10), Q2--Q3"), ("9avmeG-q2", "9avmeG (6), Q1--Q2"), ("mep2bM-q2", "mep2bM (6), Q1--Q2"),
-         ("BV1pYtc6mEcd-q3", "BV1pYtc6mEcd (10), Q2--Q3"), ("1aKReQ-q3", "1aKReQ (6), Q2--Q3"), ("BV1MfxT6TEJS-q2", "BV1MfxT6TEJS (10), Q1--Q2")]
+# Four of the nine cases, one per outcome (two for the first); the text gives the averages over all nine.
+ORDER = [("YerEdO-q3", "6-player"), ("BV1ypYT6jEyy-q3", "10-player"), ("BV1pYtc6mEcd-q3", "10-player"), ("BV1MfxT6TEJS-q2", "10-player")]
+ALL_CASES = ["YerEdO-q3", "xbojag-q2", "DdwRb1-q3", "BV1ypYT6jEyy-q3", "9avmeG-q2", "mep2bM-q2", "BV1pYtc6mEcd-q3", "1aKReQ-q3", "BV1MfxT6TEJS-q2"]
 ARMS = (("full", "only marks, cGemini, mark=*, mark size=2pt", "Full record", -0.22),
         ("without_cited", "only marks, cCited, mark=diamond*, mark size=2.3pt", "Cited records removed", 0.0),
-        ("placebo", "only marks, black!70, mark=o, mark size=2.2pt, line width=0.7pt", "Placebo records removed", 0.22))
+        ("placebo", "only marks, black!70, mark=o, mark size=2.2pt, line width=0.7pt", "Other records removed", 0.22))
 
 
 def pct(case, arm):
@@ -304,20 +307,20 @@ def pct(case, arm):
     return 100 * sum(v) / len(v) / cases_raw[case]["seats"]
 
 
-body = []
+body = [r"\fill[black!4] (axis cs:20,-0.5) rectangle (axis cs:102,1.5);", r"\fill[black!4] (axis cs:20,2.5) rectangle (axis cs:102,3.5);"]
 for i, (case, _) in enumerate(ORDER):
     body.append(rf"\addplot[black!30, line width=0.6pt, forget plot] coordinates {{({pct(case, 'full'):.1f},{i - 0.22}) ({pct(case, 'without_cited'):.1f},{i})}};")
 for arm, opts, lab, off in ARMS:
     body += [rf"\addplot[{opts}, forget plot] coordinates {{{' '.join(f'({pct(c, arm):.1f},{i + off})' for i, (c, _) in enumerate(ORDER))}}};",
              rf"\addlegendimage{{{opts}}}\addlegendentry{{{lab}}}"]
-for y in (3.5, 6.5):
-    body.append(rf"\addplot[black!25, line width=0.4pt, forget plot] coordinates {{(30,{y}) (102,{y})}};")
-for y, lab in ((-0.5, "confirmed"), (3.5, "ambiguous"), (6.5, "no effect")):
-    body.append(rf"\node[anchor=north west, font=\tiny, text=black!55, inner sep=1pt] at (axis cs:30.5,{y + 0.05}) {{{lab}}};")
-single("fig_cases", "width=5.0cm, height=4.3cm, ymajorgrids=false, xmajorgrids, xmin=30, xmax=102, xtick={40,60,80,100}, "
-                    "xlabel={Seats placed on the correct side (\\%)}, ymin=-0.6, ymax=8.6, y dir=reverse, ytick={0,...,8}, "
+for y, lab in ((-0.5, "only cited hurts"), (1.5, "both hurt"), (2.5, "neither hurts")):
+    body.append(rf"\node[anchor=north west, font=\scriptsize\itshape, text=black!60, inner sep=1pt] at (axis cs:21,{y + 0.04}) {{{lab}}};")
+single("fig_cases", "width=5.2cm, height=3.0cm, ymajorgrids=false, xmajorgrids, xmin=20, xmax=102, xtick={20,40,60,80,100}, "
+                    "xlabel={Seats on the correct side (\\%)}, ymin=-0.5, ymax=3.5, y dir=reverse, ytick={0,...,3}, "
                     "yticklabels={" + ",".join("{%s}" % lab for _, lab in ORDER) + "}, major y tick style={draw=none}, "
-                    "marklegend, legend style={at={(1.04,0.5)}, anchor=west}", body)
+                    "marklegend, legend style={at={(1.03,0.5)}, anchor=west}", body)
+drops = [(pct(c, "full") - pct(c, "without_cited"), pct(c, "full") - pct(c, "placebo")) for c in ALL_CASES]
+print("case drops: cited %.1f, other %.1f" % (sum(a for a, _ in drops) / 9, sum(b for _, b in drops) / 9))
 
 # ------------------------------------------------------------------ Fig: Percival-view consistency by size
 body = [r"\addplot[cGemini, densely dotted, line width=0.8pt, forget plot] coordinates {(3.4,100) (38,100)};"]
